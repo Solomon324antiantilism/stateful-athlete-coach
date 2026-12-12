@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "status": "candidate_on_import",
+  "nodes": [
+    {
+      "applicability": "Stimulus-role guidance; advertised weekly mileage is not a safe entry threshold or evidence for re-entry dose",
+      "authors": [
+        "VDOT O2",
+        "Jack Daniels"
+      ],
+      "content_hash": "605cb2844317c028c5cf1dfb1a9cb09ffaf238257652712584d7a2b6371f3252",
+      "id": "r6-daniels-middle",
+      "intake": {
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted.",
+        "processed_scope": "Publisher introduction line5 and stimulus discussion lines13–15",
+        "reading_state": "excerpt"
+      },
+      "layers": [
+        "practice"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "locator": "Publisher introduction line5 and stimulus discussion lines13–15",
+      "namespace": "public",
+      "population": [
+        "Publisher advertises 800–1500 m plans for runners logging 20–60 miles per week"
+      ],
+      "published": "2014-04-02",
+      "quality": "Direct author or institutional practice account, bounded to documented passages",
+      "redistribution": "metadata_only",
+      "retrieved_at": "2026-11-23T01:02:38.224060+08:00",
+      "source_type": "Publisher article quoting coach",
+      "statement": "Daniels uses Repetition work to train speed and economy while preserving mechanics. Interval work serves aerobic development and is described as supporting recovery during faster work.",
+      "statement_kind": "ai_extraction",
+      "tags": [
+        "source"
+      ],
+      "title": "Jack Daniels: Become a Faster Middle Distance Runner",
+      "uncertainty": [
+        "Author guidance, not a direct comparative trial or a complete race-specific plan.",
+        "No individual re-entry dose established; commercial plan audience cannot be generalized to an unassessed returning runner"
+      ],
+      "url": "https://news.vdoto2.com/2014/04/become-a-faster-middle-distance-runner/",
+      "version": 3
+    }
+  ]
+}
