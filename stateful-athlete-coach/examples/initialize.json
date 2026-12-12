@@ -1,0 +1,76 @@
+{
+  "request_id": "example-init",
+  "session_id": "synthetic-example",
+  "at": "2026-10-26T08:00:00+08:00",
+  "action": "initialize",
+  "payload": {
+    "soul": {
+      "athlete_id": "synthetic-runner",
+      "timezone": "Asia/Shanghai",
+      "goals": [
+        "Rebuild comfortable running continuity before considering a recreational 5 km goal"
+      ],
+      "statements": [
+        {
+          "id": "background",
+          "text": "Fictional adult returning after a break; no current performance test",
+          "basis": "user_statement",
+          "source": "synthetic intake",
+          "observed_at": "2026-10-26T08:00:00+08:00"
+        }
+      ],
+      "constraints": [
+        "Limited training time; no assumption of current elite capacity"
+      ],
+      "preferences": [
+        "Enjoys short easy outdoor sessions"
+      ],
+      "unknowns": [
+        "Current running tolerance",
+        "Response over multiple weeks"
+      ]
+    },
+    "decision": {
+      "id": "d-init",
+      "author": "synthetic fixture AI proposal; not a live model evaluation",
+      "rationale": "Rebuild consistency using current observations; historical performance does not establish current capacity.",
+      "alternatives": [
+        {
+          "option": "Short easy run-walk practice with recovery monitoring",
+          "disposition": "adopt",
+          "reason": "Provides an adjustable exposure while preserving the long-term continuity goal."
+        },
+        {
+          "option": "Elite-style dense hard sessions",
+          "disposition": "reject",
+          "reason": "Current tolerance is unverified; overlapping stress and recovery cost are incompatible with re-entry."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "soul:background",
+          "role": "supports",
+          "locator": "declared background / indexed source"
+        }
+      ],
+      "uncertainty": [
+        "Individual response is not yet established"
+      ],
+      "safety_checks": [
+        "Do not proceed through concerning symptoms; current readiness overrides optional stimulus"
+      ],
+      "coherence": "Separate exposure from progression; observations can revise the hypothesis at a phase review.",
+      "input_snapshot": {
+        "as_of": "2026-10-26T08:00:00+08:00",
+        "heads": {
+          "soul": null,
+          "data": null,
+          "model": null,
+          "plan": null
+        },
+        "record_ids": [],
+        "references": []
+      }
+    }
+  }
+}
