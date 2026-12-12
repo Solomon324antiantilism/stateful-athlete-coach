@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stateful Athlete Coach"
+  short_description: "Persistent training plans and evidence-aware coaching"
+  default_prompt: "Use $stateful-athlete-coach to review my current training state and maintain an auditable plan."
