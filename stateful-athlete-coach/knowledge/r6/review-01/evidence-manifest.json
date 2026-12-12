@@ -1,0 +1,37 @@
+{
+  "before": {
+    "ok": true,
+    "events": 444,
+    "last_hash": "f1e20c4adcdcdae0f59f0f7a568d7cc4b27c4a891dff917236c7c6fa03f6ee08"
+  },
+  "after": {
+    "ok": true,
+    "events": 454,
+    "last_hash": "89b6f632c74a0ff608e8ad41794c93b93af4921353874a8442ba39b8720c1c8c"
+  },
+  "assessed_node_count": 7,
+  "node_sha256": {
+    "r6-epmc-med-18460997@2": "4a02f062e7ac7595b42b02613a147685e389eb6d2227f8d31c14c6960d275a02",
+    "r6-epmc-med-10233114@2": "2fcddf7f0fcc35924f908772ed0cdcbe76364aa38f73f6d30fc49023022d7363",
+    "r6-epmc-med-23558389@2": "356c99a1502d9fb8ed9c9b726134c1114956ceca746df324344a2c593e77394d",
+    "r6-epmc-med-34749417@2": "1aa4ec5242a6f49c55d0c93841133cff9c326749f980e0ea3be02bc1bc98f2eb",
+    "r6-epmc-med-39390310@2": "9dd5dc25c2ab7b3184cb734f9682c3b75ecde8bd6a20a2a167d3bdd47a896637",
+    "r6-villanova-repost@2": "e063a9afa1f4d9551769c41b20c4e00bdb7021f9c67901a7c47a729bffbde9d2",
+    "r6-hangzhou-video@3": "43469bfb29b8e59f3b01967f62a3a474f6eba67312a30fd381af8469586578d4"
+  },
+  "practice_responses": [
+    {
+      "file": "additional/a5-school-4-response.json",
+      "sha256": "b2039c31844b1fd4bfbb0bbc5c89e5ab384631a2feecd48ba5a39944e71dc346"
+    },
+    {
+      "file": "additional/a5-school-5-response.json",
+      "sha256": "e3c91ca13a4835c01fc141e655c8f1f42ac51008357d27f30e2fef944362135d"
+    }
+  ],
+  "limitations": [
+    "No full-text or correction status check; all seven new versions remain candidates",
+    "Science source identity checked against retained API response, not independent publisher confirmation",
+    "School history supports an attributed report, not filming-date ability or uploader identity"
+  ]
+}

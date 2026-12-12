@@ -1,0 +1,152 @@
+{
+  "id": "r6-review-01",
+  "author": "Codex host AI",
+  "scope": "Retained source reading; no new network requests",
+  "source_quality_approval": false,
+  "science": [
+    {
+      "key": "public:r6-epmc-med-18460997@2",
+      "previous_key": "public:r6-epmc-med-18460997@1",
+      "doi": "10.1249/mss.0b013e318168da2f",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/18460997/",
+      "status": "abstract_extraction_complete_quality_review_pending",
+      "reviewer": "Codex host AI",
+      "assessed_at": "2026-11-21T21:28:05.293266+08:00",
+      "reading_scope": "Complete retained Europe PMC abstractText; full paper, tables and underlying studies not read",
+      "design": "Randomized parallel-group intervention; 17 well-trained runners (9 men, 8 women); intervention n=8, control n=9. Abstract allocation counts do not establish completing counts.",
+      "exposure": "Eight weeks of supplementary half-squat maximal-strength training versus usual endurance training.",
+      "findings": [
+        "Abstract reports improved running economy and time to exhaustion at maximal aerobic speed in the intervention group; no VO2max or body-weight change."
+      ],
+      "limitations": [
+        "Small sample; allocation concealment, adherence, attrition and adverse events not reported in abstract.",
+        "Time to exhaustion is not race performance; no safe individual dose or sex-specific response established."
+      ],
+      "retained_file": "additional/a4-core-18460997-response.json",
+      "retained_file_sha256": "ddc5eb0e88deee85cab0c41bc3f847fee6ea37958c72999ead6de0abaebf01de",
+      "decoded_response_sha256": "c7a0b7122964a48c4bfe7fd964455e6875e5b1ecbca232c60f25ba9cc3b5ce94",
+      "provenance": "Retained API response identity, DOI and abstract matched locally; no new external source/correction check",
+      "next_step": "Read original methods, assess bias and applicability, check corrections before source-quality approval"
+    },
+    {
+      "key": "public:r6-epmc-med-10233114@2",
+      "previous_key": "public:r6-epmc-med-10233114@1",
+      "doi": "10.1152/jappl.1999.86.5.1527",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/10233114/",
+      "status": "abstract_extraction_complete_quality_review_pending",
+      "reviewer": "Codex host AI",
+      "assessed_at": "2026-11-21T21:28:05.293266+08:00",
+      "reading_scope": "Complete retained Europe PMC abstractText; full paper, tables and underlying studies not read",
+      "design": "Nine-week controlled comparison: experimental n=10, control n=8. Random allocation is not established by the abstract.",
+      "exposure": "Equal total training volume; different proportions replaced with explosive-type strength training. This is substitution, not simply adding sessions.",
+      "findings": [
+        "Experimental group improved 5-km trial performance and economy without VO2max improvement; the control improved VO2max."
+      ],
+      "limitations": [
+        "Allocation, attrition, sex composition and harms require full methods.",
+        "Pooled change correlations and authors’ mechanistic interpretation do not isolate a causal mediator."
+      ],
+      "retained_file": "additional/a4-core-10233114-response.json",
+      "retained_file_sha256": "62bfc0a0c0c039cd3904c6ba6553985ac1ab4d27b097016bac0b849591df4ffd",
+      "decoded_response_sha256": "af4deefdd1288ef6862fb726821a1f1a5cae9cdf476738ba5b2b49094feccc6b",
+      "provenance": "Retained API response identity, DOI and abstract matched locally; no new external source/correction check",
+      "next_step": "Read original methods, assess bias and applicability, check corrections before source-quality approval"
+    },
+    {
+      "key": "public:r6-epmc-med-23558389@2",
+      "previous_key": "public:r6-epmc-med-23558389@1",
+      "doi": "10.1152/japplphysiol.00043.2013",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/23558389/",
+      "status": "abstract_extraction_complete_quality_review_pending",
+      "reviewer": "Codex host AI",
+      "assessed_at": "2026-11-21T21:28:05.294266+08:00",
+      "reading_scope": "Complete retained Europe PMC abstractText; full paper, tables and underlying studies not read",
+      "design": "Acute physiological comparison of six trained and six untrained men, with repeated bouts and a lactate-clamp condition in trained subjects; not a randomized training intervention.",
+      "exposure": "Sixty-minute exercise bouts at lactate threshold, with additional below-threshold conditions in trained participants.",
+      "findings": [
+        "Reported clearance differs with training status and exercise conditions; the authors place peak metabolic clearance below threshold."
+      ],
+      "limitations": [
+        "Training-status groups cannot alone establish what caused group differences.",
+        "No comparison of single versus double threshold sessions, race outcomes, or universal blood-lactate target."
+      ],
+      "retained_file": "additional/a4-core-23558389-response.json",
+      "retained_file_sha256": "3bae53ecdd90ec8557add63080f922fee54b58dd35d570092f40862bb3560990",
+      "decoded_response_sha256": "320ad79600bdc18b26366fa95d538ddba28196555496782d71ac8820fbcd3b57",
+      "provenance": "Retained API response identity, DOI and abstract matched locally; no new external source/correction check",
+      "next_step": "Read original methods, assess bias and applicability, check corrections before source-quality approval"
+    },
+    {
+      "key": "public:r6-epmc-med-34749417@2",
+      "previous_key": "public:r6-epmc-med-34749417@1",
+      "doi": "10.1055/a-1559-3623",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34749417/",
+      "status": "abstract_extraction_complete_quality_review_pending",
+      "reviewer": "Codex host AI",
+      "assessed_at": "2026-11-21T21:28:05.295266+08:00",
+      "reading_scope": "Complete retained Europe PMC abstractText; full paper, tables and underlying studies not read",
+      "design": "Systematic review of 20 articles, including training-intensity distribution characterization and comparisons of quantification methods.",
+      "exposure": "Methods include perceived exertion, heart rate, lactate, pace and speed; these need not produce equivalent distributions.",
+      "findings": [
+        "The abstract favors distributions with more low-intensity work over threshold-focused distributions in the included evidence."
+      ],
+      "limitations": [
+        "Full risk-of-bias, population, denominator and protocol details not read.",
+        "Its suggested volume split is an author recommendation, not an individual rule.",
+        "A threshold distribution is not automatically equivalent to lactate-guided double-threshold scheduling; overlap with other reviews needs checking."
+      ],
+      "retained_file": "additional/a4-core-34749417-response.json",
+      "retained_file_sha256": "4c521d4bc29f028b9ab0d5cbd76f2978ad0685c12ca9c0e9150b487cf20ae268",
+      "decoded_response_sha256": "83cacd8f72ffa382c881c69bbd0bfd9de304d7028ac3116a19cc980536198a12",
+      "provenance": "Retained API response identity, DOI and abstract matched locally; no new external source/correction check",
+      "next_step": "Read original methods, assess bias and applicability, check corrections before source-quality approval"
+    },
+    {
+      "key": "public:r6-epmc-med-39390310@2",
+      "previous_key": "public:r6-epmc-med-39390310@1",
+      "doi": "10.1007/s40279-024-02120-2",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39390310/",
+      "status": "abstract_extraction_complete_quality_review_pending",
+      "reviewer": "Codex host AI",
+      "assessed_at": "2026-11-21T21:28:05.295266+08:00",
+      "reading_scope": "Complete retained Europe PMC abstractText; full paper, tables and underlying studies not read",
+      "design": "Systematic review/meta-regression; search cutoff 2 February 2022. Abstract reports mitochondrial and capillary syntheses of 353 and 131 articles and 5,973 participants overall; do not assume independent, disjoint samples.",
+      "exposure": "Compares continuous endurance, high-intensity and sprint-interval approaches with covariate adjustment.",
+      "findings": [
+        "Initial fitness is associated with adaptation magnitude. Mitochondrial content, capillaries per fiber and capillaries per area are distinct endpoints."
+      ],
+      "limitations": [
+        "Adjusted meta-regression is not random assignment to training frequency.",
+        "Per-hour efficiency does not establish lower total recovery cost or race superiority.",
+        "Elite runners, exercise modality, marker comparability and newer evidence require full-text review."
+      ],
+      "retained_file": "additional/a4-core-39390310-response.json",
+      "retained_file_sha256": "c94b971d650f6cde5467a05f087c819cf2bf5f07a9dc07dee7735d76972b5229",
+      "decoded_response_sha256": "9bb83fb30a5dde8445fed1a95b99baad8288b71498acc4a7c0885dca11455ac8",
+      "provenance": "Retained API response identity, DOI and abstract matched locally; no new external source/correction check",
+      "next_step": "Read original methods, assess bias and applicability, check corrections before source-quality approval"
+    }
+  ],
+  "practice": [
+    {
+      "key": "public:r6-villanova-repost@2",
+      "qid": "r6-school-cn",
+      "status": "numeric_prescription_withheld_pending_original",
+      "finding": "转载简介将300米配为27.9秒、200米配为38.4秒；两者换算平均速度约10.75与5.21米/秒。该不一致是核查信号，不能据此确定距离或时间应交换。",
+      "evidence": "a5-school-4-response.json, Villanova search result description",
+      "limitation": "可能是距离、时间、单位、翻译或记录的错误，也可能混合不同运动员；尚无原视频时间戳。训练目的和补剂使用仍仅是转载者陈述。",
+      "previous_key": "public:r6-villanova-repost@1"
+    },
+    {
+      "key": "public:r6-hangzhou-video@3",
+      "qid": "r6-school-cn",
+      "status": "historical_context_supported_identity_and_filming_level_unresolved",
+      "finding": "学校2024-07-23报道支持同名人物在当年大学生甲组800米与1500米夺冠这一历史陈述。视频页面署名与该人物的同一性未独立核验；2025-11-03是发布日，不能作为训练发生日。",
+      "evidence": "a5-school-4-response.json video metadata; a5-school-5-response.json school article search passage; public:r6-hznu-wang-results@1",
+      "limitation": "学校报道和视频简介不能构成拍摄时成绩、原始执行或训练目的的双重佐证；没有比赛正式成绩单、视频画面或字幕。",
+      "previous_key": "public:r6-hangzhou-video@2"
+    }
+  ],
+  "formal_relations_added": [],
+  "release_created": false
+}

@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "status": "candidate_on_import",
+  "nodes": [
+    {
+      "applicability": "Bounded source finding only; no individual prescription, clinical clearance or independent protocol validation",
+      "authors": [
+        "Støren O, Helgerud J, Støa EM, Hoff J."
+      ],
+      "content_hash": "4a02f062e7ac7595b42b02613a147685e389eb6d2227f8d31c14c6960d275a02",
+      "id": "r6-epmc-med-18460997",
+      "intake": {
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original notes only; no source text or media redistribution permission asserted",
+        "processed_scope": "Complete retained Europe PMC abstractText; full paper, tables and underlying studies not read",
+        "reading_state": "abstract"
+      },
+      "layers": [
+        "mechanisms"
+      ],
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "locator": "Complete retained Europe PMC abstractText; full paper, tables and underlying studies not read",
+      "namespace": "public",
+      "population": [
+        "Randomized parallel-group intervention; 17 well-trained runners (9 men, 8 women); intervention n=8, control n=9. Abstract allocation counts do not establish completing counts."
+      ],
+      "published": "2008-06-01",
+      "quality": "Host AI abstract-level extraction completed; methods/bias and external provenance verification remain pending",
+      "redistribution": "metadata_only",
+      "retrieved_at": "2026-11-21T21:28:05.293266+08:00",
+      "source_type": "Europe PMC indexed randomized controlled trial; journal article",
+      "statement": "A small randomized trial reports improved economy and time to exhaustion after supplementary strength training, with no VO2max change. Race performance and individual tolerability were not established by this abstract.",
+      "statement_kind": "ai_extraction",
+      "tags": [
+        "source"
+      ],
+      "title": "Maximal strength training improves running economy in distance runners.",
+      "uncertainty": [
+        "Small sample; allocation concealment, adherence, attrition and adverse events not reported in abstract.",
+        "Time to exhaustion is not race performance; no safe individual dose or sex-specific response established."
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18460997/",
+      "version": 2
+    },
+    {
+      "applicability": "Bounded source finding only; no individual prescription, clinical clearance or independent protocol validation",
+      "authors": [
+        "Paavolainen L, Häkkinen K, Hämäläinen I, Nummela A, Rusko H."
+      ],
+      "content_hash": "2fcddf7f0fcc35924f908772ed0cdcbe76364aa38f73f6d30fc49023022d7363",
+      "id": "r6-epmc-med-10233114",
+      "intake": {
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original notes only; no source text or media redistribution permission asserted",
+        "processed_scope": "Complete retained Europe PMC abstractText; full paper, tables and underlying studies not read",
+        "reading_state": "abstract"
+      },
+      "layers": [
+        "mechanisms"
+      ],
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "locator": "Complete retained Europe PMC abstractText; full paper, tables and underlying studies not read",
+      "namespace": "public",
+      "population": [
+        "Nine-week controlled comparison: experimental n=10, control n=8. Random allocation is not established by the abstract."
+      ],
+      "published": "1999-05-01",
+      "quality": "Host AI abstract-level extraction completed; methods/bias and external provenance verification remain pending",
+      "redistribution": "metadata_only",
+      "retrieved_at": "2026-11-21T21:28:05.293266+08:00",
+      "source_type": "Europe PMC indexed controlled clinical trial; clinical trial; research support, non-u.s. gov't; journal article",
+      "statement": "A controlled nine-week training-substitution study reports improved 5-km trial performance and economy in the experimental group. Abstract-level information does not establish randomization or a unique causal mechanism.",
+      "statement_kind": "ai_extraction",
+      "tags": [
+        "source"
+      ],
+      "title": "Explosive-strength training improves 5-km running time by improving running economy and muscle power.",
+      "uncertainty": [
+        "Allocation, attrition, sex composition and harms require full methods.",
+        "Pooled change correlations and authors’ mechanistic interpretation do not isolate a causal mediator."
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10233114/",
+      "version": 2
+    },
+    {
+      "applicability": "Bounded source finding only; no individual prescription, clinical clearance or independent protocol validation",
+      "authors": [
+        "Messonnier LA, Emhoff CA, Fattor JA, Horning MA, Carlson TJ, Brooks GA."
+      ],
+      "content_hash": "356c99a1502d9fb8ed9c9b726134c1114956ceca746df324344a2c593e77394d",
+      "id": "r6-epmc-med-23558389",
+      "intake": {
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original notes only; no source text or media redistribution permission asserted",
+        "processed_scope": "Complete retained Europe PMC abstractText; full paper, tables and underlying studies not read",
+        "reading_state": "abstract"
+      },
+      "layers": [
+        "mechanisms"
+      ],
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "locator": "Complete retained Europe PMC abstractText; full paper, tables and underlying studies not read",
+      "namespace": "public",
+      "population": [
+        "Acute physiological comparison of six trained and six untrained men, with repeated bouts and a lactate-clamp condition in trained subjects; not a randomized training intervention."
+      ],
+      "published": "2013-04-04",
+      "quality": "Host AI abstract-level extraction completed; methods/bias and external provenance verification remain pending",
+      "redistribution": "metadata_only",
+      "retrieved_at": "2026-11-21T21:28:05.294266+08:00",
+      "source_type": "Europe PMC indexed research support, non-u.s. gov't; research-article; journal article",
+      "statement": "A small acute study compares lactate kinetics across training status and exercise conditions. It does not test double-threshold scheduling or prove that a fixed blood concentration optimizes training.",
+      "statement_kind": "ai_extraction",
+      "tags": [
+        "source"
+      ],
+      "title": "Lactate kinetics at the lactate threshold in trained and untrained men.",
+      "uncertainty": [
+        "Training-status groups cannot alone establish what caused group differences.",
+        "No comparison of single versus double threshold sessions, race outcomes, or universal blood-lactate target."
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23558389/",
+      "version": 2
+    },
+    {
+      "applicability": "Bounded source finding only; no individual prescription, clinical clearance or independent protocol validation",
+      "authors": [
+        "Campos Y, Casado A, Vieira JG, Guimarães M, Sant'Ana L, Leitão L, da Silva SF, Silva Marques de Azevedo PH, Vianna J, Domínguez R."
+      ],
+      "content_hash": "1aa4ec5242a6f49c55d0c93841133cff9c326749f980e0ea3be02bc1bc98f2eb",
+      "id": "r6-epmc-med-34749417",
+      "intake": {
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original notes only; no source text or media redistribution permission asserted",
+        "processed_scope": "Complete retained Europe PMC abstractText; full paper, tables and underlying studies not read",
+        "reading_state": "abstract"
+      },
+      "layers": [
+        "mechanisms"
+      ],
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "locator": "Complete retained Europe PMC abstractText; full paper, tables and underlying studies not read",
+      "namespace": "public",
+      "population": [
+        "Systematic review of 20 articles, including training-intensity distribution characterization and comparisons of quantification methods."
+      ],
+      "published": "2021-11-08",
+      "quality": "Host AI abstract-level extraction completed; methods/bias and external provenance verification remain pending",
+      "redistribution": "metadata_only",
+      "retrieved_at": "2026-11-21T21:28:05.295266+08:00",
+      "source_type": "Europe PMC indexed systematic review; journal article",
+      "statement": "The review emphasizes both low-intensity volume and measurement-method differences. Its abstract cannot establish a universal intensity split or directly adjudicate modern double-threshold practice.",
+      "statement_kind": "ai_extraction",
+      "tags": [
+        "source"
+      ],
+      "title": "Training-intensity Distribution on Middle- and Long-distance Runners: A Systematic Review.",
+      "uncertainty": [
+        "Full risk-of-bias, population, denominator and protocol details not read.",
+        "Its suggested volume split is an author recommendation, not an individual rule.",
+        "A threshold distribution is not automatically equivalent to lactate-guided double-threshold scheduling; overlap with other reviews needs checking."
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34749417/",
+      "version": 2
+    },
+    {
+      "applicability": "Bounded source finding only; no individual prescription, clinical clearance or independent protocol validation",
+      "authors": [
+        "Mølmen KS, Almquist NW, Skattebo Ø."
+      ],
+      "content_hash": "9dd5dc25c2ab7b3184cb734f9682c3b75ecde8bd6a20a2a167d3bdd47a896637",
+      "id": "r6-epmc-med-39390310",
+      "intake": {
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original notes only; no source text or media redistribution permission asserted",
+        "processed_scope": "Complete retained Europe PMC abstractText; full paper, tables and underlying studies not read",
+        "reading_state": "abstract"
+      },
+      "layers": [
+        "mechanisms"
+      ],
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "locator": "Complete retained Europe PMC abstractText; full paper, tables and underlying studies not read",
+      "namespace": "public",
+      "population": [
+        "Systematic review/meta-regression; search cutoff 2 February 2022. Abstract reports mitochondrial and capillary syntheses of 353 and 131 articles and 5,973 participants overall; do not assume independent, disjoint samples."
+      ],
+      "published": "2024-10-10",
+      "quality": "Host AI abstract-level extraction completed; methods/bias and external provenance verification remain pending",
+      "redistribution": "metadata_only",
+      "retrieved_at": "2026-11-21T21:28:05.295266+08:00",
+      "source_type": "Europe PMC indexed meta-analysis; systematic review; review-article; journal article",
+      "statement": "The synthesis distinguishes mitochondrial and capillary outcomes and links adaptation magnitude to initial fitness. It does not establish an elite runner’s optimal frequency, recovery cost or race-performance prescription.",
+      "statement_kind": "ai_extraction",
+      "tags": [
+        "source"
+      ],
+      "title": "Effects of Exercise Training on Mitochondrial and Capillary Growth in Human Skeletal Muscle: A Systematic Review and Meta-Regression.",
+      "uncertainty": [
+        "Adjusted meta-regression is not random assignment to training frequency.",
+        "Per-hour efficiency does not establish lower total recovery cost or race superiority.",
+        "Elite runners, exercise modality, marker comparability and newer evidence require full-text review."
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39390310/",
+      "version": 2
+    },
+    {
+      "applicability": "Unknown; not an individual prescription",
+      "authors": [
+        "Unknown uploader; identity pending"
+      ],
+      "content_hash": "e063a9afa1f4d9551769c41b20c4e00bdb7021f9c67901a7c47a729bffbde9d2",
+      "id": "r6-villanova-repost",
+      "intake": {
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted.",
+        "processed_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "reading_state": "metadata_only"
+      },
+      "layers": [
+        "practice"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "locator": "Search-returned publisher text only; page body, video and linked materials not fully read",
+      "namespace": "public",
+      "population": [
+        "Uploader attributes material to Villanova; athlete identity unverified"
+      ],
+      "practice": {
+        "items": [
+          {
+            "topic": "background",
+            "text": "转载简介将300米配为27.9秒、200米配为38.4秒；两者换算平均速度约10.75与5.21米/秒。该不一致是核查信号，不能据此确定距离或时间应交换。",
+            "basis": "ai_inference",
+            "locator": "a5-school-4-response.json, Villanova search result description",
+            "attributed_to": "Codex host AI consistency check"
+          }
+        ],
+        "kind": "video",
+        "reading_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "unknowns": [
+          "可能是距离、时间、单位、翻译或记录的错误，也可能混合不同运动员；尚无原视频时间戳。训练目的和补剂使用仍仅是转载者陈述。"
+        ]
+      },
+      "published": "unknown",
+      "quality": "Host AI checked retained metadata consistency only; original content and identity remain unresolved",
+      "redistribution": "metadata_only",
+      "retrieved_at": "2026-11-21T21:28:05.295266+08:00",
+      "source_type": "Primary publisher or uploader search-returned metadata",
+      "statement": "转载简介将300米配为27.9秒、200米配为38.4秒；两者换算平均速度约10.75与5.21米/秒。该不一致是核查信号，不能据此确定距离或时间应交换。",
+      "statement_kind": "ai_extraction",
+      "tags": [
+        "source"
+      ],
+      "title": "Villanova 800m 爆发乳酸训练 — 待核查转载",
+      "uncertainty": [
+        "可能是距离、时间、单位、翻译或记录的错误，也可能混合不同运动员；尚无原视频时间戳。训练目的和补剂使用仍仅是转载者陈述。"
+      ],
+      "url": "https://www.bilibili.com/en/video/BV1VPVb6gEyi/",
+      "version": 2
+    },
+    {
+      "applicability": "Research candidate only; no personal prescription or clinical clearance",
+      "authors": [
+        "王加淳（搜索返回的页面署名；账号身份尚未独立核验）"
+      ],
+      "content_hash": "43469bfb29b8e59f3b01967f62a3a474f6eba67312a30fd381af8469586578d4",
+      "id": "r6-hangzhou-video",
+      "intake": {
+        "hash_basis": "metadata",
+        "permission_basis": "Only citation metadata and original notes; search-returned page expressly disallows unauthorized reposting",
+        "processed_scope": "Search title/description only; no frames or transcript watched",
+        "reading_state": "metadata_only"
+      },
+      "layers": [
+        "practice"
+      ],
+      "license": "Uploader page states no repost without authorization; metadata and original notes only",
+      "locator": "Search title/description only; no frames or transcript watched",
+      "namespace": "public",
+      "population": [
+        "Description mentions Hangzhou Normal University distance training; affiliation unverified"
+      ],
+      "practice": {
+        "items": [
+          {
+            "topic": "background",
+            "text": "学校2024-07-23报道支持同名人物在当年大学生甲组800米与1500米夺冠这一历史陈述。视频页面署名与该人物的同一性未独立核验；2025-11-03是发布日，不能作为训练发生日。",
+            "basis": "ai_inference",
+            "locator": "a5-school-4-response.json video metadata; a5-school-5-response.json school article search passage; public:r6-hznu-wang-results@1",
+            "attributed_to": "Codex host AI consistency check"
+          }
+        ],
+        "kind": "video",
+        "reading_scope": "Search title/description only; no frames or transcript watched",
+        "unknowns": [
+          "学校报道和视频简介不能构成拍摄时成绩、原始执行或训练目的的双重佐证；没有比赛正式成绩单、视频画面或字幕。"
+        ]
+      },
+      "published": "2025-11-03",
+      "quality": "Host AI checked retained metadata consistency only; original content and identity remain unresolved",
+      "redistribution": "metadata_only",
+      "retrieved_at": "2026-11-21T21:28:05.296266+08:00",
+      "source_type": "Video discovery metadata",
+      "statement": "学校2024-07-23报道支持同名人物在当年大学生甲组800米与1500米夺冠这一历史陈述。视频页面署名与该人物的同一性未独立核验；2025-11-03是发布日，不能作为训练发生日。",
+      "statement_kind": "ai_extraction",
+      "tags": [
+        "source"
+      ],
+      "title": "冬训日常跑动技术课分享",
+      "uncertainty": [
+        "学校报道和视频简介不能构成拍摄时成绩、原始执行或训练目的的双重佐证；没有比赛正式成绩单、视频画面或字幕。"
+      ],
+      "url": "https://www.bilibili.com/video/BV1RP1vBiEiy/",
+      "version": 3
+    }
+  ]
+}
