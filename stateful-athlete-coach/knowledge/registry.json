@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "release": "seed-1",
+  "status": "candidate_on_import",
+  "nodes": [
+    {
+      "version": 1,
+      "namespace": "public",
+      "retrieved_at": "2026-10-22T17:00:00+08:00",
+      "license": "Third-party source rights retained; citation metadata and original short paraphrase only",
+      "redistribution": "metadata_only",
+      "statement_kind": "ai_extraction",
+      "id": "nhs-c25k",
+      "tags": [
+        "source",
+        "protocol"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "NHS Couch to 5K running plan",
+      "authors": [
+        "NHS"
+      ],
+      "published": "date not specified on inspected page",
+      "url": "https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan/",
+      "source_type": "public health beginner running programme",
+      "population": [
+        "beginner adult runners"
+      ],
+      "locator": "Programme introduction and week-by-week plan",
+      "statement": "The beginner programme combines walking and running with rest days between running sessions.",
+      "quality": "Traceable institutional practice guidance; not a controlled individual-response experiment",
+      "applicability": "A practice component to consider for beginner/re-entry planning; not an elite framework",
+      "uncertainty": [
+        "Does not determine this athlete's starting dose or readiness"
+      ],
+      "content_hash": "af1823cf8a0001b416ffe88126889f30f81e51c03f854bf184cee0b458459f17"
+    },
+    {
+      "version": 1,
+      "namespace": "public",
+      "retrieved_at": "2026-10-22T17:00:00+08:00",
+      "license": "Third-party source rights retained; citation metadata and original short paraphrase only",
+      "redistribution": "metadata_only",
+      "statement_kind": "ai_extraction",
+      "id": "ioc-load",
+      "tags": [
+        "source",
+        "claim"
+      ],
+      "layers": [
+        "mechanisms",
+        "practice"
+      ],
+      "title": "How much is too much? (Part 1) IOC consensus statement on load in sport and risk of injury",
+      "authors": [
+        "Torbjorn Soligard",
+        "Martin Schwellnus",
+        "Juan-Manuel Alonso",
+        "et al."
+      ],
+      "published": "2016",
+      "url": "https://doi.org/10.1136/bjsports-2016-096581",
+      "source_type": "consensus statement",
+      "population": [
+        "sport athletes; much evidence from elite settings"
+      ],
+      "locator": "Abstract; BJSM 50, pages 1030-1041",
+      "statement": "Load management considers training and non-training stress alongside athlete well-being and injury monitoring.",
+      "quality": "Expert synthesis; heterogeneous underlying evidence, not a causal individual threshold",
+      "applicability": "Supports asking about response and recovery; does not set a universal safe load ratio",
+      "uncertainty": [
+        "Transfer from elite settings to a returning recreational runner needs justification",
+        "2016 source requires checking for newer evidence before substantial prescriptions"
+      ],
+      "content_hash": "4201ba55d609fab1cdcca1f28030cfb3602bbca4cc083c6874e2d0bb80f24d3d"
+    }
+  ]
+}
