@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "status": "candidate_on_import",
+  "nodes": [
+    {
+      "applicability": "Elite adult distance runner; retrospective first-person practice",
+      "authors": [
+        "Marius Bakken"
+      ],
+      "content_hash": "1fe202b423459b050fd02f64f979767f2bd4114006a65b65e2899f9c06af9152",
+      "id": "r6-bakken-revisited",
+      "intake": {
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted.",
+        "processed_scope": "Article prose: winter evolution, 2004 example and competition preparation",
+        "reading_state": "excerpt"
+      },
+      "layers": [
+        "practice"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "locator": "Article prose: winter evolution, 2004 example and competition preparation",
+      "namespace": "public",
+      "population": [
+        "Elite adult distance runner; retrospective first-person practice"
+      ],
+      "published": "2025-04-21",
+      "quality": "Direct author or institutional practice account, bounded to documented passages",
+      "redistribution": "metadata_only",
+      "retrieved_at": "2026-11-22T10:50:53.387691+08:00",
+      "source_type": "Coach-athlete retrospective",
+      "statement": "Bakken describes replacing harder winter threshold work with more controlled lactate-guided sessions, sometimes split in a day. Competition preparation introduces faster work and considers muscular recovery.",
+      "statement_kind": "ai_extraction",
+      "tags": [
+        "source"
+      ],
+      "title": "Bakken: The Norwegian Model Revisited",
+      "uncertainty": [
+        "Handwritten diaries and causal effects remain unverified. The example dose and lactate concentration cannot be generalized."
+      ],
+      "url": "https://www.mariusbakken.com/norwegian-model-revisited.html",
+      "version": 2
+    },
+    {
+      "applicability": "Experienced post-collegiate middle-distance runners",
+      "authors": [
+        "Joe Rubio"
+      ],
+      "content_hash": "2f8e7e86d0761afb299cb60d11d7a7537be99b3cb12012b3767e67a26cf00465",
+      "id": "r6-rubio-guide",
+      "intake": {
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted.",
+        "processed_scope": "Manual pp. 1–15, 45–52, 60–66; competition progression and race priorities",
+        "reading_state": "excerpt"
+      },
+      "layers": [
+        "practice"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "locator": "Manual pp. 1–15, 45–52, 60–66; competition progression and race priorities",
+      "namespace": "public",
+      "population": [
+        "Experienced post-collegiate middle-distance runners"
+      ],
+      "published": "unknown",
+      "quality": "Direct author or institutional practice account, bounded to documented passages",
+      "redistribution": "metadata_only",
+      "retrieved_at": "2026-11-22T10:50:53.474016+08:00",
+      "source_type": "Coaching manual excerpts",
+      "statement": "Rubio builds aerobic capacity while retaining speed, then changes the balance toward race-specific work. Competition preparation rotates work around race pace and progresses repetition length, with recovery before prioritized meets.",
+      "statement_kind": "ai_extraction",
+      "tags": [
+        "source"
+      ],
+      "title": "Joe Rubio: Middle Distance Guide",
+      "uncertainty": [
+        "Unread pages and historical physiology and treatment claims are outside approval. This is coaching guidance for experienced runners."
+      ],
+      "url": "https://img.runningwarehouse.com.au/lc/middle_distance_guide.pdf",
+      "version": 2
+    },
+    {
+      "applicability": "Foundation account of Lydiard coaching for distance running; individual prerequisites vary",
+      "authors": [
+        "Lydiard Foundation",
+        "Lorraine Moller"
+      ],
+      "content_hash": "16a0937ad9c5bc555281c521a25afa60700dc9222db50a2426790f71541446b2",
+      "id": "r6-lydiard-principles",
+      "intake": {
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted.",
+        "processed_scope": "Lorraine Moller, Principles I–V, especially sequential development and correct timing",
+        "reading_state": "excerpt"
+      },
+      "layers": [
+        "practice"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "locator": "Lorraine Moller, Principles I–V, especially sequential development and correct timing",
+      "namespace": "public",
+      "population": [
+        "Foundation account of Lydiard coaching for distance running; individual prerequisites vary"
+      ],
+      "published": "unknown",
+      "quality": "Direct author or institutional practice account, bounded to documented passages",
+      "redistribution": "metadata_only",
+      "retrieved_at": "2026-11-22T10:50:53.560421+08:00",
+      "source_type": "Foundation interpretation",
+      "statement": "The framework moves through aerobic preparation, hill strength, anaerobic development, integration, taper and racing. Planning works backward from the goal race and exercises are adjusted to recovery response.",
+      "statement_kind": "ai_extraction",
+      "tags": [
+        "source"
+      ],
+      "title": "Lydiard Foundation: principles",
+      "uncertainty": [
+        "Foundation interpretation; historical extreme mileage and fixed adaptation timelines are outside the reviewed claim. No individual transition dose established."
+      ],
+      "url": "https://www.lydiardfoundation.org/about-us/",
+      "version": 2
+    },
+    {
+      "applicability": "800–1500 m runners discussed by Daniels",
+      "authors": [
+        "VDOT O2",
+        "Jack Daniels"
+      ],
+      "content_hash": "ad186a0df03cf525296ba88986b0a5ce54a44a33fb1c84cfb4b1013d90a5f3c7",
+      "id": "r6-daniels-middle",
+      "intake": {
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted.",
+        "processed_scope": "Daniels middle-distance article, paragraphs on Repetition and Interval",
+        "reading_state": "excerpt"
+      },
+      "layers": [
+        "practice"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "locator": "Daniels middle-distance article, paragraphs on Repetition and Interval",
+      "namespace": "public",
+      "population": [
+        "800–1500 m runners discussed by Daniels"
+      ],
+      "published": "2014-04-02",
+      "quality": "Direct author or institutional practice account, bounded to documented passages",
+      "redistribution": "metadata_only",
+      "retrieved_at": "2026-11-22T10:50:53.650781+08:00",
+      "source_type": "Publisher article quoting coach",
+      "statement": "Daniels uses Repetition work to train speed and economy while preserving mechanics. Interval work serves aerobic development and is described as supporting recovery during faster work.",
+      "statement_kind": "ai_extraction",
+      "tags": [
+        "source"
+      ],
+      "title": "Jack Daniels: Become a Faster Middle Distance Runner",
+      "uncertainty": [
+        "Author guidance, not a direct comparative trial or a complete race-specific plan."
+      ],
+      "url": "https://news.vdoto2.com/2014/04/become-a-faster-middle-distance-runner/",
+      "version": 2
+    },
+    {
+      "applicability": "Runners in an author Q&A; event-specific population of the excerpt remains incomplete",
+      "authors": [
+        "Jack Daniels",
+        "VDOT O2"
+      ],
+      "content_hash": "443d54d17004a835eaac238ea7c82ca417e8b48b0c2c520484533c811c1485d1",
+      "id": "r6-daniels-phase",
+      "intake": {
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted.",
+        "processed_scope": "Ask Dr. Jack Daniels — Crowdsourced Edition, returned passage on early preparation and Reps",
+        "reading_state": "excerpt"
+      },
+      "layers": [
+        "practice"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "locator": "Ask Dr. Jack Daniels — Crowdsourced Edition, returned passage on early preparation and Reps",
+      "namespace": "public",
+      "population": [
+        "Runners in an author Q&A; event-specific population of the excerpt remains incomplete"
+      ],
+      "published": "2018-06",
+      "quality": "Direct author or institutional practice account, bounded to documented passages",
+      "redistribution": "metadata_only",
+      "retrieved_at": "2026-11-22T10:50:53.723910+08:00",
+      "source_type": "Publisher article quoting coach",
+      "statement": "Daniels describes early preparation followed by an emphasis on short Repetition work, then retaining occasional Repetition work when Interval and Threshold become priorities.",
+      "statement_kind": "ai_extraction",
+      "tags": [
+        "source"
+      ],
+      "title": "Ask Dr. Jack Daniels – Crowdsourced Edition",
+      "uncertainty": [
+        "Scope is the returned Q&A passage. A complete periodized prescription, athlete-specific doses and all Running Formula editions remain outside scope."
+      ],
+      "url": "https://news.vdoto2.com/2018/06/ask-dr-jack-daniels-crowdsourced-edition/",
+      "version": 1
+    }
+  ]
+}

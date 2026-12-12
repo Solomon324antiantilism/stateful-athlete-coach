@@ -1,0 +1,73 @@
+{
+  "keys": [
+    "public:r6-bakken-revisited@2",
+    "public:r6-rubio-guide@2",
+    "public:r6-lydiard-principles@2",
+    "public:r6-daniels-middle@2",
+    "public:r6-daniels-phase@1"
+  ],
+  "relations": [
+    {
+      "id": "r6-speed-retention",
+      "origin": "public:r6-rubio-guide@2",
+      "target": "public:r6-daniels-phase@1",
+      "kind": "compatible-with",
+      "rationale": "Rubio keeps speed exposure through seasonal changes. Daniels explicitly retains occasional Repetitions after focus shifts to Interval and Threshold.",
+      "context": "Compatibility of training organization only. Population, dose, threshold definition and comparative effects remain distinct.",
+      "evidence": [
+        {
+          "id": "ref:public:r6-rubio-guide@2",
+          "role": "supports",
+          "locator": "Both endpoints: bounded practice accounts and the stated progression passages"
+        },
+        {
+          "id": "ref:public:r6-daniels-phase@1",
+          "role": "supports",
+          "locator": "Both endpoints: bounded practice accounts and the stated progression passages"
+        }
+      ]
+    },
+    {
+      "id": "r6-aerobic-context",
+      "origin": "public:r6-bakken-revisited@2",
+      "target": "public:r6-lydiard-principles@2",
+      "kind": "compatible-with",
+      "rationale": "Both accounts preserve aerobic development across preparation. Bakken places controlled threshold work within winter preparation, while the Foundation describes sequential phase dependencies.",
+      "context": "Compatibility of training organization only. Population, dose, threshold definition and comparative effects remain distinct.",
+      "evidence": [
+        {
+          "id": "ref:public:r6-bakken-revisited@2",
+          "role": "supports",
+          "locator": "Both endpoints: bounded practice accounts and the stated progression passages"
+        },
+        {
+          "id": "ref:public:r6-lydiard-principles@2",
+          "role": "supports",
+          "locator": "Both endpoints: bounded practice accounts and the stated progression passages"
+        }
+      ]
+    }
+  ],
+  "release": {
+    "registry_version": 1,
+    "diff": {
+      "added": [
+        "public:r6-bakken-revisited@2",
+        "public:r6-daniels-middle@2",
+        "public:r6-daniels-phase@1",
+        "public:r6-lydiard-principles@2",
+        "public:r6-rubio-guide@2"
+      ],
+      "removed": []
+    },
+    "safety_alert": false,
+    "strategic_action": "evaluate at phase review",
+    "model_changed": false,
+    "plan_changed": false
+  },
+  "audit": {
+    "ok": true,
+    "events": 487,
+    "last_hash": "41feb93104cbc3f00229e0556ad8a3da9bba6ea7c71ee5186584f2aa0594d275"
+  }
+}
