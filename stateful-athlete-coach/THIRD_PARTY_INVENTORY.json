@@ -1,0 +1,1455 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-12",
+  "review_scope": "Local file inventory and rights declarations only; external permissions/currency not independently reverified; not legal clearance or scientific approval. Authors and exact reading scopes remain in linked node records.",
+  "files": [
+    {
+      "path": "knowledge/r6/additional-candidates.json",
+      "sha256": "1fe50b7a0184c1a81f51ac424312a144b952562dd4f3d72e8c6cf2ce1f9cda40"
+    },
+    {
+      "path": "knowledge/r6/additional-rounds-manifest.json",
+      "sha256": "835b1d93af4ea6e06431863ea8f935423e313b93fd7072da814c37d5a9513a90"
+    },
+    {
+      "path": "knowledge/r6/additional-screening.json",
+      "sha256": "7d91c9ead84bf4016a5793258289bac1284a27a6e52c4cec3620d132819b3a4b"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-cn-youth-syllabus-v1.md",
+      "sha256": "fea70ffbd3604fcf46b1777deda7b6f67eb2584ed078486830e8964cbdb60dcf"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-11509506-v1.md",
+      "sha256": "7d6ba5214a611e4acdfe66e4af10200e925b64aa59c3f9f1b6e17e94d62b2225"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-24055781-v1.md",
+      "sha256": "c09f0dec744cfd980f1be158d7f4a4ed6ca402fcef48a1fe060d1dfac75cb274"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-29617642-v1.md",
+      "sha256": "9e146aaf7b9ab93aa4aaa06f30fa1fdcf6fc1a900d8ed9a48462727e74e6349c"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-29952662-v1.md",
+      "sha256": "d46bf1e3d36079384713676d3c4950f5e64de72396d57debcae49f902053a389"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-30374943-v1.md",
+      "sha256": "32bd7b0af3e2d8afd34a74430233230d1cbc78b7a20d71f899d80d0b63a3fd7e"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-30702359-v1.md",
+      "sha256": "d1cfb2c39d1adbbca6037a1d06938692a953023cf97e6711181c13de0d9220ae"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-30838211-v1.md",
+      "sha256": "fc012554ff52bf4a1cecae87eb79045c5eb6c05c33bc63bab77b954918762c05"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-32103643-v1.md",
+      "sha256": "30f216aa880db3118944b882ba5c70eb92de36f71ce5d8a23ee9e6820b60f011"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-33480444-v1.md",
+      "sha256": "2ec56f2adde1f8763adaf17c85c9f0fa146c301c47eb2b46c5a2f8aa45a1bf19"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-35201416-v1.md",
+      "sha256": "b75ea512651402a94d85690d72044ee4b3d602c6c48d725ecdc0958f959f5105"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-35837015-v1.md",
+      "sha256": "3838a36e9d1d84747145f065cafdef322b8dde109f50423a35c3b103593dae79"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-36237652-v1.md",
+      "sha256": "b1a95a80b3a1add93e0c7806b96b129e9b277a121365f9ed12c52256d020cb3c"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-36370207-v1.md",
+      "sha256": "34256e43d9b118661d527d9cadb730d8ca283a269907946e4732155c8e387e38"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-36554486-v1.md",
+      "sha256": "d48859ef179b140e8fb84eb6264573a4e4bdf9baf3d59066f5beabc4e2114482"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-36900796-v1.md",
+      "sha256": "eb046b808e9c4f3a7341e7485d3e835b6d83f14034341b5a1eed15fcf389a255"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-37163550-v1.md",
+      "sha256": "4c820c922e9766d1fd8de94578ae557ed36e049339181b07177888f3845ed68d"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-37752011-v1.md",
+      "sha256": "8b574ab638f29b23ec874b4068e423bdeee40912b857934336a522df41fc082b"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-37949516-v1.md",
+      "sha256": "1971364123a9cfddc030c86098abae5cfa28af7c4840c45b5e1270b04cff528d"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-39209526-v1.md",
+      "sha256": "0358e3d70492eb4d032d3f328c445a6555382adf95ec181ab8ccba7c96d2d748"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-40643403-v1.md",
+      "sha256": "8b5df95778df7d90ff9d6adff9414110bd05130ad7fbc993af7446fa73f8c09e"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-40705076-v1.md",
+      "sha256": "d889f8148da50d7597ceeeb8ceacaf20a5cc82acc24f876eeaeccd9d72fbd741"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-41312139-v1.md",
+      "sha256": "f7b41a182442a61c6e64506ffe8680261a3b08b7c374c63d7e1a6349d54a7791"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-41474493-v1.md",
+      "sha256": "3e672fd14887a07f9b12c6bf3847ce6125315c15b4b93d57ce9edd47dd8eda86"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-41634956-v1.md",
+      "sha256": "c04f19ac16e74fb56880c3bb2e5a45191bee984659755f25998a2ffae60d9a6d"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-41768138-v1.md",
+      "sha256": "9327eeb3e5aeff3340d2785906792f0cc6032299defa7dc5fe5fd2851123b232"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-41992483-v1.md",
+      "sha256": "061d165a8293a06d37953d1176fff87222eff513e5f51d9f82a7e59d6960626c"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-42056640-v1.md",
+      "sha256": "eab3cdf0ed59ef3e0797e33a300241e11fd4870444a745ebee48fc82e03f562c"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-42071214-v1.md",
+      "sha256": "fcdd2995ee18339e736a439e840624d473824d12307496de5398f9b059ba4a06"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-42105036-v1.md",
+      "sha256": "62d86d47855c4bcb0f5a2384cd6262f37a373deb7172aea397d696d4ce982e52"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-42267259-v1.md",
+      "sha256": "31521ed99a794b89f19c13b9b642447c381922436b578a50442b8d01b9cbca8a"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-42500255-v1.md",
+      "sha256": "9025c53136c929f48e500fdec4b52f089af1541fbf1223382c65ca2fcbd85cc9"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-42586158-v1.md",
+      "sha256": "97231ff2283dd758c626fe16e04a1c6068c8f0dc28339f81dcbffeef86ead02c"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-med-42969971-v1.md",
+      "sha256": "e75ce51c549dd31cd416e4b925ef48bbf30cd0e97fbf5745bff4cadd7a0c910e"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-epmc-ppr-PPR1371837-v1.md",
+      "sha256": "1090802c6247124d65329ca91c228b9c1fd41af2250e856f292c2423957c1838"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-hangzhou-video-v2.md",
+      "sha256": "aaa7c8d2339a4233d0ac4cf1030018e2a07991db1e371a41813d656931d400e6"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-hznu-wang-results-v1.md",
+      "sha256": "8ba31acca434e08fd7dbc1f7da2eaa5df6dcf1a477ddc77ed4016111b3d92ec8"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-jay-johnson-xc-v1.md",
+      "sha256": "1e961fb99d4896f1d730e06183a48a212c696bcecba9a0787e173dd4b57638ed"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-michigan-glossary-v1.md",
+      "sha256": "88a3f20c2cbceda2116bd6da5745c0955e9e459755b74dda8b129ddf522727dc"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-michigan-willis-v1.md",
+      "sha256": "cb2a32a2ea30ae5c29a3d04a811e5cc0e8646c16270cfcd4408201a7a6bfc369"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-nfhs-week-v1.md",
+      "sha256": "c69aff8bacf63c5c029cf51baf483756feb33323e8460fa96d50d340a87f2523"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-stanford-santos-v1.md",
+      "sha256": "fd5ef8e4b41304ba218d0d9724ae35a202d90dc0afc08dba13fc6e8ee4de6a52"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-tribble-clinic-v1.md",
+      "sha256": "b7a042679540474f37a6febf07dbc71920d218fc49257fc594d964739775febf"
+    },
+    {
+      "path": "knowledge/r6/additional-source-cards/r6-villanova-repost-v1.md",
+      "sha256": "6199f7a28001fd3b5e249c3014600567d99a454001b415903f20208bd277fbdd"
+    },
+    {
+      "path": "knowledge/r6/ADDITIONAL_INDEX.md",
+      "sha256": "3f3d6c9b3f74057f514c620bbebf039e28228ab32b344c9c56d890c35a7ddeff"
+    },
+    {
+      "path": "knowledge/r6/candidates.json",
+      "sha256": "8b4c520d56ed9b32d1ff5f19522e236d31c168b7cfe99b91df4df75b055cac58"
+    },
+    {
+      "path": "knowledge/r6/expanded-candidates.json",
+      "sha256": "6bd9db67375a38a2eebeeb213b72218ee22196d5e61975df3b66571a36838e85"
+    },
+    {
+      "path": "knowledge/r6/expansion-screening.json",
+      "sha256": "f439ce8857fb7e501bf2f7c579108342f251a1ba757bc5b11b1a8224981828c9"
+    },
+    {
+      "path": "knowledge/r6/INDEX.md",
+      "sha256": "fb9535ada5759af761cb0c2cbe0b46f530f3be880a72739ada6da0ade3248941"
+    },
+    {
+      "path": "knowledge/r6/README.md",
+      "sha256": "c49d50fcfbeb7f3237f8885663bd9e58bf66d3a93ec5f572ce75e972d230e0a4"
+    },
+    {
+      "path": "knowledge/r6/research-manifest.json",
+      "sha256": "bf0bad079c7fcf7798a3c61cc49279bd2d6139afb2433726b91a044c163e80ea"
+    },
+    {
+      "path": "knowledge/r6/review-01/assessment.json",
+      "sha256": "b9632dfe4fd658b2ad0c9945e3849de042389eb5786dff548f7ebd92e9e4f150"
+    },
+    {
+      "path": "knowledge/r6/review-01/evidence-manifest.json",
+      "sha256": "187f9963969811f8c4010ebe034d74f13ac8478299ed7a74227835d92794d7a7"
+    },
+    {
+      "path": "knowledge/r6/review-01/nodes.json",
+      "sha256": "b6933330302a914182cb8b4080c7cca2875c248ab6047438dbe525e081a53ebb"
+    },
+    {
+      "path": "knowledge/r6/review-01/README.md",
+      "sha256": "f96f2f4f942beccff26658d75771a7d82ae1847842a9b16b810938a7648fd322"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-bakken-revisited.md",
+      "sha256": "76ae25f30aa6fb97d5309bcaea605cb3e654f0c28c22d07c65255486ce3393f2"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-cctv-keep-running.md",
+      "sha256": "9b4cc3d1e57c785b9ab5b10cb92b20c0e9c4d5d3f01967ee05fc1eee8b5da2b0"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-cn-precompetition.md",
+      "sha256": "5ad8b0f96b36cf7604bd25722a8e0f69d8e15209bd1ca22cc7ee8d20c61da693"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-daniels-middle.md",
+      "sha256": "491eb15797ca33ee9dcd02f8d90de3d6878c937af972f99baec52f918395344e"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-10233114.md",
+      "sha256": "38a63dff7ccf300afc832356aba9b1111da7e515650c0e4acb6d3bfa5fc05d7b"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-18460997.md",
+      "sha256": "44c78e9bc1a0e896b88c593a9d216920c63cc105599f195cdaa8c80854e2be9a"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-23247672.md",
+      "sha256": "5cbc3649d6f892e5369db18d9e6eee89a433ca044c4daec517b86d70d124fea8"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-23558389.md",
+      "sha256": "68a1396d90f9266fe5016bf69323a671f4da3779c88022922f811ef503936a59"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-31343520.md",
+      "sha256": "73082d369b943f74f3069207f0fdc94a964481b8481675c6815ae8eea8482651"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-31594711.md",
+      "sha256": "13b19faba7236f804c0882a1ec9fc4d8dfb16e037e20b4bc55c3d7cc3d92846f"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-33784785.md",
+      "sha256": "f47f860f82cee344e90ddd292107604e71ad3fec21e201d104cac650de9bbd7d"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-34021488.md",
+      "sha256": "f83f6d30ea601272cfcc9e5424ffd2a3dbc431ff82b52ac45e14be529969ff08"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-34749417.md",
+      "sha256": "3ac536f6708a40663e4cab5b3efae5adf15fcbda1fb80a7d55d1e84b579d18c6"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-38388706.md",
+      "sha256": "4b95e9930c6ff58f76b2d86d588639745deb3fdb917236f98a697d4b77eb6015"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-38489659.md",
+      "sha256": "ab5d393da411ae98fd271e7bdd7ec5dd4fc121037cd3790fbd49934a2dc6925a"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-38761193.md",
+      "sha256": "4a253d6b716f018db1f774d2f557575aefcacbca6d86255b6f330a998d59157c"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-39390310.md",
+      "sha256": "ed866aaa4f8d1a74c1db379f48c643c497c4c50ddbf8b96f3b7668109f58312d"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-40012007.md",
+      "sha256": "7063abebe77d0dff6ffc55c3eee60262fb2c3ca0620b7209d9acfdb9cf0b104d"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-40016936.md",
+      "sha256": "f8fdb357b4578112d62880c55ce50433e83abcf11aaefb5c9b695e81cc3784d2"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-41765005.md",
+      "sha256": "4f107dd6e21aec44f9baf0197ea9072aa40668f5433be93960feeb777b823fef"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-41924955.md",
+      "sha256": "7172a5e98d3bc77bfd211d9eb65d9f479d0a7e75ae7e44c22c15471d119d7fb7"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-41951345.md",
+      "sha256": "4b9773cbc158fbd7559be224c34c7123e07ce672a2055a520f19c5642c0b7191"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-41994354.md",
+      "sha256": "4ff87bf7a7c54524133c6bbe8ae815be2ac18e5adb805fef4bed8c09be0b8c66"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-42070893.md",
+      "sha256": "069d91a635248eb52891f88379572444bb0286d01091a8bcea2286855662597a"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-42120287.md",
+      "sha256": "96b7f08cb9860922e00483e0db26afbe9c628f381bc0b880b958b58f28a65da8"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-42127094.md",
+      "sha256": "7ee4a10d7053f955431f5d7ee774eae2b63268e476dbcc9f1bcbd6b6b6cb000e"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-42157436.md",
+      "sha256": "27ae0bf84623255837ab8549fbfad06dfd4504ca88cc1527230c834143f24ace"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-42173680.md",
+      "sha256": "a88fc419bed328d50cac35ce80dc20ea6923eab8f64a1b59fe602b5027f90b18"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-42290027.md",
+      "sha256": "fa978ec5626ebd292af83e36ba1e125271f2231be6cf0b56fc7643bdf721d207"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-42732577.md",
+      "sha256": "38b01edf374302de6f29d4f9f3af087e6c1bf7625222070b4ea456e9cc2d61ac"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-42735372.md",
+      "sha256": "4d27654e2e499e7623e860d1640be34df987eeab2456c3fe6f676d65f4da5a8d"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-42829517.md",
+      "sha256": "581f111c24aa04882846caa65f42edaef56caa71f777e307225d10470072ef8b"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-42942955.md",
+      "sha256": "c1d3da48da5ad234496dbd359e756eecb821350cd70ce223d1ef6c9e0b79c382"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-42952497.md",
+      "sha256": "cde0819e6701e7caa21aecd4782ad2a0919a67d163d79a39fd2325cb6d2af18f"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-epmc-med-43061232.md",
+      "sha256": "d35ee82b7fb21f2f26e69247b3fad3143940373fa89cab480d81ddc96db769bf"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-hangzhou-video.md",
+      "sha256": "093db751ca053d7bddc9d379f50657d184bd7f62945299cfaf0723af4ecc470b"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-lactate-disposal.md",
+      "sha256": "2ffe3cbf048f84f55a65e0a82ec17ef50a29a39554ae150c2d514d6fefdf26a3"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-lactate-emhoff.md",
+      "sha256": "cd657eca2878131ede2a8189b3ecc56fc4ff441d508ea3e6e18463b672bc0859"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-lydiard-principles.md",
+      "sha256": "1c59605da6f2665914dfc8c5cabeb8220a625275a57e5d38e8a41d78d68722d0"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-mcdonogh-hengst.md",
+      "sha256": "6971d16aba4188a29b211b7599b7826b82ad0ff23ac1dfbefcec93fd53aeb14b"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-nau-hill-loops.md",
+      "sha256": "a98a20f644ed591af89b9360bc0a16337471ebfbf8e973e4745165f9bc64f18a"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-nau-subthreshold.md",
+      "sha256": "a418da1bd22cc263984ae36ec813cca7909a4f7c6121338bf0d05a680f51522c"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-newbury-camp-video.md",
+      "sha256": "e02bb7fbf7fc8f2310d9fc9503807944ee9592c42b777f8b602517eab63d31fb"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-newbury-school.md",
+      "sha256": "2946e9546f136da08792018f3dde2d0ca90feca419c0eca245370862dd3409ee"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-painter-interview.md",
+      "sha256": "cda7501ff86f053e79c3dcb7518d0f81c03612e98501a574e6159b6458f5ef00"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-painter-team-ea.md",
+      "sha256": "8c4521548f392295748c94e31539cdaef236a4f362504f9ed53218c04a3671e4"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-rubio-guide.md",
+      "sha256": "3480653a67e755120c1be49faa021d8c32aeedc063a3ec92ab252ce2c5609f69"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-school-core-video.md",
+      "sha256": "4e5f6d1813f0b4b2ba605c75444f248654232ea64bbf52d224fc633be44a55f1"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-strength-economy.md",
+      "sha256": "7fd9c36316c8ff28cbd867f869c2f35febafc6c197993a9b47af4bd702598f30"
+    },
+    {
+      "path": "knowledge/r6/source-cards/r6-youth-consensus.md",
+      "sha256": "cdb3f65a82035edb36a7fc8d46f6a5c67855eab4d29dadeceb841cdc1de6ffe6"
+    },
+    {
+      "path": "knowledge/r6/systems/nodes.json",
+      "sha256": "060d55491df79288c8dfe38e1ba42fa5e97af05179a62c606b506a589034858b"
+    },
+    {
+      "path": "knowledge/r6/systems/validation.json",
+      "sha256": "8ad2c7212b45ff109ce294a330a2fe951ff191b23e70b11d252091365cdd5510"
+    },
+    {
+      "path": "knowledge/r6/three-round-manifest.json",
+      "sha256": "103c0132b7e3bc2101d5c667840846f90d61f02eb7cf4133144ccd7b48ed6323"
+    },
+    {
+      "path": "knowledge/r7/daniels-population.json",
+      "sha256": "636a8907fccbc494c1970fa0c6cfe61674c76d5a772c6031c4b323013e37e7cc"
+    },
+    {
+      "path": "knowledge/reference.md",
+      "sha256": "0b185da0d0027b9226a6f10806de3f740983fd77ba3f61f25f8aa3a6c74e18d3"
+    },
+    {
+      "path": "knowledge/registry.json",
+      "sha256": "259ec5168599d22376f2f352d24968e573c639cfe03f4c91f99800bfb21100d0"
+    }
+  ],
+  "nodes": [
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-29617642",
+      "version": 1,
+      "title": "The Science and Translation of Lactate Shuttle Theory.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29617642/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-33480444",
+      "version": 1,
+      "title": "Contributions by the Cologne group to the development of lactate exercise testing and anaerobic threshold concepts in the 1970s and 1980s.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33480444/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-42586158",
+      "version": 1,
+      "title": "Comparison of Modelled Maximal Lactate Steady State with Critical Power in Elite Cyclists.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42586158/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-42267259",
+      "version": 1,
+      "title": "Cross-training between running and cycling: effects on VO<sub>2</sub>max and running performance-a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42267259/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-30702359",
+      "version": 1,
+      "title": "Implementing Anaerobic Speed Reserve Testing in the Field: Validation of vVO2max Prediction From 1500-m Race Performance in Elite Middle-Distance Runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30702359/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-29952662",
+      "version": 1,
+      "title": "Polarized Versus High-Intensity Multimodal Training in Recreational Runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29952662/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-42071214",
+      "version": 1,
+      "title": "Emerging sports footwear technologies and their effects on running economy, biomechanics, and performance: a systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42071214/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-36370207",
+      "version": 1,
+      "title": "Heavy Resistance Training Versus Plyometric Training for Improving Running Economy and Running Time Trial Performance: A Systematic Review and Meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36370207/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-40643403",
+      "version": 1,
+      "title": "Strength training for middle-distance running: a neuromuscular pathway to breaking the women's sub-4-min mile.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40643403/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-41768138",
+      "version": 1,
+      "title": "Effects of lower extremity neuromuscular and mechanical characteristics on running economy and sports performance of long-distance runners under different relative paces.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41768138/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-37752011",
+      "version": 1,
+      "title": "2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37752011/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-41474493",
+      "version": 1,
+      "title": "2025 Update to the Female Athlete Triad Coalition Consensus Statement Part 1: State of the Science and Introduction of a New Adolescent Model.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41474493/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-37949516",
+      "version": 1,
+      "title": "Sleep in the Athlete.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37949516/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-30838211",
+      "version": 1,
+      "title": "Sport Nutrigenomics: Personalized Nutrition for Athletic Performance.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30838211/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-42105036",
+      "version": 1,
+      "title": "Iron Deficiency in Vegetarian Athletes: A Narrative Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42105036/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-36237652",
+      "version": 1,
+      "title": "A Comparison of Factors Associated with Running-Related Injuries between Adult and Adolescent Runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36237652/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-39209526",
+      "version": 1,
+      "title": "Associations between growth, maturation and injury in youth athletes engaged in elite pathways: a scoping review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39209526/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-37163550",
+      "version": 1,
+      "title": "Effects of tapering on performance in endurance athletes: A systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37163550/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-40705076",
+      "version": 1,
+      "title": "Maximizing muscle deoxygenation during interval training in middle-distance runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40705076/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-36900796",
+      "version": 1,
+      "title": "Does Lactate-Guided Threshold Interval Training within a High-Volume Low-Intensity Approach Represent the \"Next Step\" in the Evolution of Distance Running Training?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36900796/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-42969971",
+      "version": 1,
+      "title": "Physiological adaptations to controlled work rate heat acclimation do not differ between highly trained male and female endurance runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42969971/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-11509506",
+      "version": 1,
+      "title": "\"Living high-training low\" altitude training improves sea level performance in male and female elite runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11509506/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-42056640",
+      "version": 1,
+      "title": "The Effects of Shoe Sole Thickness on Running Biomechanics and Economy: A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42056640/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-35837015",
+      "version": 1,
+      "title": "Not Lower-Limb Joint Strength and Stiffness but Vertical Stiffness and Isometric Force-Time Characteristics Correlate With Running Economy in Recreational Male Runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35837015/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-41992483",
+      "version": 1,
+      "title": "Classifying Endurance Runners by Kinematics Strengthens Relationships of Muscle-Tendon Unit Function with Running Economy and Performance.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41992483/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-24055781",
+      "version": 1,
+      "title": "Position statement on youth resistance training: the 2014 International Consensus.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24055781/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-35201416",
+      "version": 1,
+      "title": "Acute intense fatigue does not modify the effect of EVA and TPU custom foot orthoses on running mechanics, running economy and perceived comfort.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35201416/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-30374943",
+      "version": 1,
+      "title": "Maximal Sprint Speed and the Anaerobic Speed Reserve Domain: The Untapped Tools that Differentiate the World's Best Male 800 m Runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30374943/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-32103643",
+      "version": 1,
+      "title": "Bone Stress Injuries in Runners: a Review for Raising Interest in Stress Fractures in Korea.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32103643/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-41634956",
+      "version": 1,
+      "title": "Carbohydrate restriction drives greater perturbations in circulating metabolites than low energy availability in elite male athletes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41634956/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-36554486",
+      "version": 1,
+      "title": "High Prevalence of Iron Deficiency Exhibited in Internationally Competitive, Non-Professional Female Endurance Athletes-A Case Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36554486/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-42500255",
+      "version": 1,
+      "title": "Acute caffeine ingestion and exercise performance in women: a systematic review and meta-analysis of menstrual-cycle phase and hormonal contraceptive status.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42500255/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-ppr-PPR1371837",
+      "version": 1,
+      "title": "Youth Running Performance Foreshadows Senior Outcomes in Males and Females",
+      "url": "https://europepmc.org/article/PPR/PPR1371837",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-epmc-med-41312139",
+      "version": 1,
+      "title": "Effect of complex training on lower limb strength and running economy in adolescent distance runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41312139/",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-nfhs-week",
+      "version": 1,
+      "title": "Structuring the 14-Workout Week in High School Cross Country",
+      "url": "https://nfhs.org/stories/structuring-the-14-workout-week-in-high-school-cross-country",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-jay-johnson-xc",
+      "version": 1,
+      "title": "The Best High School Cross Country Workouts",
+      "url": "https://www.coachjayjohnson.com/blog/cross-country-workouts",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-tribble-clinic",
+      "version": 1,
+      "title": "Coaching High School Cross Country — Joe Tribble",
+      "url": "https://ncacoach.org/wp-content/uploads/2024/07/CC-Joe-Tribble.pdf",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-stanford-santos",
+      "version": 1,
+      "title": "Stanford 2025 staff: Ricardo Santos",
+      "url": "https://gostanford.com/sports/cross-country/roster/season/2025/staff/ricardo-santos",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-michigan-glossary",
+      "version": 1,
+      "title": "The Road to Athens: Training Glossary",
+      "url": "https://mgoblue.com/news/2004/5/4/the_road_to_athens_training_glossary",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-michigan-willis",
+      "version": 1,
+      "title": "The Road to Athens — Ask the Athlete",
+      "url": "https://mgoblue.com/news/2004/8/3/The_Road_to_Athens_Ask_the_Athlete",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-hznu-wang-results",
+      "version": 1,
+      "title": "校友王加淳在第22届全国大学生田径锦标赛中斩获两金",
+      "url": "https://hise.hznu.edu.cn/c/2024-07-23/2987738.shtml",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-cn-youth-syllabus",
+      "version": 1,
+      "title": "2013年中国青少年田径中长跑训练教学大纲培训班",
+      "url": "https://www.sport.gov.cn/qss/n5014/c640291/content.html",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-villanova-repost",
+      "version": 1,
+      "title": "Villanova 800m 爆发乳酸训练 — 待核查转载",
+      "url": "https://www.bilibili.com/en/video/BV1VPVb6gEyi/",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/additional-candidates.json",
+      "id": "r6-hangzhou-video",
+      "version": 2,
+      "title": "冬训日常跑动技术课分享",
+      "url": "https://www.bilibili.com/video/BV1RP1vBiEiy/",
+      "license": "Uploader page states no repost without authorization; metadata and original notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/candidates.json",
+      "id": "r6-bakken-revisited",
+      "version": 1,
+      "title": "Bakken: The Norwegian Model Revisited",
+      "url": "https://www.mariusbakken.com/norwegian-model-revisited.html",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/candidates.json",
+      "id": "r6-rubio-guide",
+      "version": 1,
+      "title": "Joe Rubio: Middle Distance Guide",
+      "url": "https://img.runningwarehouse.com.au/lc/middle_distance_guide.pdf",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/candidates.json",
+      "id": "r6-lydiard-principles",
+      "version": 1,
+      "title": "Lydiard Foundation: principles",
+      "url": "https://www.lydiardfoundation.org/about-us/",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/candidates.json",
+      "id": "r6-daniels-middle",
+      "version": 1,
+      "title": "Jack Daniels: Become a Faster Middle Distance Runner",
+      "url": "https://news.vdoto2.com/2014/04/become-a-faster-middle-distance-runner/",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/candidates.json",
+      "id": "r6-painter-interview",
+      "version": 1,
+      "title": "Trevor Painter and Keely Hodgkinson: interview account",
+      "url": "https://www.runblogrun.com/2024/08/keely-on-keely-keely-hodgkinson-in-her-own-words-and-those-of-her-coach-trevor-painter.html",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/candidates.json",
+      "id": "r6-newbury-school",
+      "version": 1,
+      "title": "Newbury Park: Cross Country welcomes new coach",
+      "url": "https://pantherprowler.org/cross-country-welcomes-new-coach/",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/candidates.json",
+      "id": "r6-newbury-camp-video",
+      "version": 1,
+      "title": "Newbury Park 2021 altitude camp video",
+      "url": "https://www.youtube.com/watch?v=xpMZ_dT8dME",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/candidates.json",
+      "id": "r6-school-core-video",
+      "version": 1,
+      "title": "每天5分钟，美国中长跑运动员的核心训练！",
+      "url": "https://www.bilibili.com/video/BV1C44y1o79M/",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/candidates.json",
+      "id": "r6-school-core-video",
+      "version": 2,
+      "title": "每天5分钟，美国中长跑运动员的核心训练！",
+      "url": "https://www.bilibili.com/video/BV1C44y1o79M/",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/candidates.json",
+      "id": "r6-hangzhou-video",
+      "version": 1,
+      "title": "冬训日常跑动技术课分享",
+      "url": "https://www.bilibili.com/video/BV1RP1vBiEiy/",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/candidates.json",
+      "id": "r6-lactate-disposal",
+      "version": 1,
+      "title": "Disposal of blood [1-13C]lactate in humans during rest and exercise",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3080398/",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/candidates.json",
+      "id": "r6-lactate-emhoff",
+      "version": 1,
+      "title": "Direct and indirect lactate oxidation in trained and untrained men",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23788576/",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/candidates.json",
+      "id": "r6-strength-economy",
+      "version": 1,
+      "title": "Effects of strength training on running economy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18975259/",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/candidates.json",
+      "id": "r6-youth-consensus",
+      "version": 1,
+      "title": "Youth running consensus: minimising risk of injury and illness",
+      "url": "https://bjsm.bmj.com/content/55/6/305",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-38388706",
+      "version": 1,
+      "title": "Enteric and systemic postprandial lactate shuttle phases and dietary carbohydrate carbon flow in humans.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38388706/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-23558389",
+      "version": 1,
+      "title": "Lactate kinetics at the lactate threshold in trained and untrained men.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23558389/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-42290027",
+      "version": 1,
+      "title": "Exercise-Induced Extracellular Vesicles as Mediators of Mitochondrial Biogenesis and Insulin Sensitivity in Metabolic Adaptation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42290027/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-41765005",
+      "version": 1,
+      "title": "Training Intensity Distribution, Load Management, and Performance in Recreational Long-Distance Runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41765005/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-34021488",
+      "version": 1,
+      "title": "Crossing the Golden Training Divide: The Science and Practice of Training World-Class 800- and 1500-m Runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34021488/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-42120287",
+      "version": 1,
+      "title": "Agreement between lactate threshold and critical speed in trained, highly trained, and World Class runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42120287/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-18460997",
+      "version": 1,
+      "title": "Maximal strength training improves running economy in distance runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18460997/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-10233114",
+      "version": 1,
+      "title": "Explosive-strength training improves 5-km running time by improving running economy and muscle power.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10233114/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-42732577",
+      "version": 1,
+      "title": "Systematic review of the effects of concurrent training on maximal oxygen uptake and skeletal muscle mitochondrial adaptation: A meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42732577/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-40016936",
+      "version": 1,
+      "title": "Strength Training Improves Running Economy Durability and Fatigued High-Intensity Performance in Well-Trained Male Runners: A Randomized Control Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40016936/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-42952497",
+      "version": 1,
+      "title": "Effects of twelve-week inspiratory muscle vs. plyometric training on pulmonary function and pupillary light reflex in youth middle-distance runners-a three-arm randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42952497/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-33784785",
+      "version": 1,
+      "title": "Effect of Achilles Tendon Mechanics on the Running Economy of Elite Endurance Athletes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33784785/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-41951345",
+      "version": 1,
+      "title": "Epidemiology of bone stress injury in Division I National Collegiate Athletic Association Athletes from 2016 to 2022.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41951345/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-42173680",
+      "version": 1,
+      "title": "Potential Usefulness of Urinary Hepcidin Measurement for Iron Deficiency Anemia in Female Athletes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42173680/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-23247672",
+      "version": 1,
+      "title": "Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23247672/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-40012007",
+      "version": 1,
+      "title": "Epidemiology of adolescent runners: non-rearfoot strike is associated with the Achilles tendon and lower leg injury.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40012007/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-34749417",
+      "version": 1,
+      "title": "Training-intensity Distribution on Middle- and Long-distance Runners: A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34749417/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-38761193",
+      "version": 1,
+      "title": "Identifying physiological determinants of 800 m running performance using post-exercise blood lactate kinetics.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38761193/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-42157436",
+      "version": 1,
+      "title": "EPAS1 is associated with human muscle fiber composition and endurance phenotypes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42157436/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-39390310",
+      "version": 1,
+      "title": "Effects of Exercise Training on Mitochondrial and Capillary Growth in Human Skeletal Muscle: A Systematic Review and Meta-Regression.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39390310/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-31343520",
+      "version": 1,
+      "title": "Muscle Glycogen Content during Endurance Training under Low Energy Availability.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31343520/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-42070893",
+      "version": 1,
+      "title": "Does a low-carbohydrate diet impede endurance sports performance? Debate Consensus.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42070893/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-42829517",
+      "version": 1,
+      "title": "A Repeated-Measures Study: Does Acute Exposure to Simulated Moderate Altitude Alter Wingate Performance and Skeletal Muscle Oxygenation Differently in Sprinters and Middle- and Long-Distance Runners?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42829517/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-41994354",
+      "version": 1,
+      "title": "Repeated sprint training induces prolonged residual fatigue compared to other high-intensity interval training modalities in middle-distance runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41994354/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-42735372",
+      "version": 1,
+      "title": "Exploring Neuromuscular and Biomechanical Factors Associated with Improvements in Running Economy Following Plyometric Training in Male Master Endurance Runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42735372/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-31594711",
+      "version": 1,
+      "title": "Bone geometry and lower extremity bone stress injuries in male runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31594711/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-42127094",
+      "version": 1,
+      "title": "Screening for eating disorders and low energy availability in female trail runners: A cross-sectional study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42127094/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-42942955",
+      "version": 1,
+      "title": "Is Better Diet Quality Linked to Better Competitive Functioning? An Integrative Multi-Analytic Study of Sleep Difficulty and Subjective Vitality Among Chinese Collegiate Athletes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42942955/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-41924955",
+      "version": 1,
+      "title": "Effects of Iron Supplementation during the Menstrual Period on Hemoglobin Levels and Fatigue in Female Athletes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41924955/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-43061232",
+      "version": 1,
+      "title": "Training load, strength training, and perceived recovery in relation to injury occurrence among competitive middle- and long-distance runners: a secondary analysis of publicly available longitudinal training logs.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43061232/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-epmc-med-38489659",
+      "version": 1,
+      "title": "Effect of Strength and Plyometric Training on Kinematics in Female Novice Runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38489659/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-nau-subthreshold",
+      "version": 1,
+      "title": "NAU Men Sub-Threshold In Buffalo Park",
+      "url": "https://www.flotrack.org/video/6562440-workout-wednesday-nau-men-sub-threshold-in-buffalo-park",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-mcdonogh-hengst",
+      "version": 1,
+      "title": "Dalton Hengst Tackles NAU's Lumberjack Workout",
+      "url": "https://www.flotrack.org/video/6017809-workout-wednesday-dalton-hengst-tackles-naus-the-lumberjack-workout",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-nau-hill-loops",
+      "version": 1,
+      "title": "NAU Hill Loops At 7,000ft",
+      "url": "https://www.flotrack.org/video/6921820-workout-wednesday-nau-hill-loops-at-7000ft",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-painter-team-ea",
+      "version": 1,
+      "title": "Trevor Painter and Jenny Meadows: The importance of the team behind the athlete",
+      "url": "https://www.englandathletics.org/news/trevor-painter-and-jenny-meadows-the-importance-of-the-team-behind-the-athlete/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-cctv-keep-running",
+      "version": 1,
+      "title": "就是要跑 KEEP RUNNING 04: youth team injury and preparation documentary",
+      "url": "https://www.youtube.com/watch?v=aFQgp1guGKo",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/expanded-candidates.json",
+      "id": "r6-cn-precompetition",
+      "version": 1,
+      "title": "陈泽龙-郭宇-赛前强度课01",
+      "url": "https://www.bilibili.com/video/BV1kNPjeEEkY/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/review-01/nodes.json",
+      "id": "r6-epmc-med-18460997",
+      "version": 2,
+      "title": "Maximal strength training improves running economy in distance runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18460997/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/review-01/nodes.json",
+      "id": "r6-epmc-med-10233114",
+      "version": 2,
+      "title": "Explosive-strength training improves 5-km running time by improving running economy and muscle power.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10233114/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/review-01/nodes.json",
+      "id": "r6-epmc-med-23558389",
+      "version": 2,
+      "title": "Lactate kinetics at the lactate threshold in trained and untrained men.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23558389/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/review-01/nodes.json",
+      "id": "r6-epmc-med-34749417",
+      "version": 2,
+      "title": "Training-intensity Distribution on Middle- and Long-distance Runners: A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34749417/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/review-01/nodes.json",
+      "id": "r6-epmc-med-39390310",
+      "version": 2,
+      "title": "Effects of Exercise Training on Mitochondrial and Capillary Growth in Human Skeletal Muscle: A Systematic Review and Meta-Regression.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39390310/",
+      "license": "Third-party rights retained; citation metadata and original short notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/review-01/nodes.json",
+      "id": "r6-villanova-repost",
+      "version": 2,
+      "title": "Villanova 800m 爆发乳酸训练 — 待核查转载",
+      "url": "https://www.bilibili.com/en/video/BV1VPVb6gEyi/",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/review-01/nodes.json",
+      "id": "r6-hangzhou-video",
+      "version": 3,
+      "title": "冬训日常跑动技术课分享",
+      "url": "https://www.bilibili.com/video/BV1RP1vBiEiy/",
+      "license": "Uploader page states no repost without authorization; metadata and original notes only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/systems/nodes.json",
+      "id": "r6-bakken-revisited",
+      "version": 2,
+      "title": "Bakken: The Norwegian Model Revisited",
+      "url": "https://www.mariusbakken.com/norwegian-model-revisited.html",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/systems/nodes.json",
+      "id": "r6-rubio-guide",
+      "version": 2,
+      "title": "Joe Rubio: Middle Distance Guide",
+      "url": "https://img.runningwarehouse.com.au/lc/middle_distance_guide.pdf",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/systems/nodes.json",
+      "id": "r6-lydiard-principles",
+      "version": 2,
+      "title": "Lydiard Foundation: principles",
+      "url": "https://www.lydiardfoundation.org/about-us/",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/systems/nodes.json",
+      "id": "r6-daniels-middle",
+      "version": 2,
+      "title": "Jack Daniels: Become a Faster Middle Distance Runner",
+      "url": "https://news.vdoto2.com/2014/04/become-a-faster-middle-distance-runner/",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r6/systems/nodes.json",
+      "id": "r6-daniels-phase",
+      "version": 1,
+      "title": "Ask Dr. Jack Daniels – Crowdsourced Edition",
+      "url": "https://news.vdoto2.com/2018/06/ask-dr-jack-daniels-crowdsourced-edition/",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/r7/daniels-population.json",
+      "id": "r6-daniels-middle",
+      "version": 3,
+      "title": "Jack Daniels: Become a Faster Middle Distance Runner",
+      "url": "https://news.vdoto2.com/2014/04/become-a-faster-middle-distance-runner/",
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/registry.json",
+      "id": "nhs-c25k",
+      "version": 1,
+      "title": "NHS Couch to 5K running plan",
+      "url": "https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan/",
+      "license": "Third-party source rights retained; citation metadata and original short paraphrase only",
+      "redistribution": "metadata_only"
+    },
+    {
+      "file": "knowledge/registry.json",
+      "id": "ioc-load",
+      "version": 1,
+      "title": "How much is too much? (Part 1) IOC consensus statement on load in sport and risk of injury",
+      "url": "https://doi.org/10.1136/bjsports-2016-096581",
+      "license": "Third-party source rights retained; citation metadata and original short paraphrase only",
+      "redistribution": "metadata_only"
+    }
+  ]
+}
