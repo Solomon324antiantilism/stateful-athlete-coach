@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+athlete-workspace/
+private/
+.demo/
+.evaluation/
+dist/
+*.sqlite3*
+*.db*
+CODEX_TRAINING_SKILL_BUILD_GUIDE.md
