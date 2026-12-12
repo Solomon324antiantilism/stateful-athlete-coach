@@ -1,0 +1,353 @@
+{
+  "records": [
+    {
+      "key": "public:r6-epmc-med-29617642@1",
+      "request": "a4-api-01-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29617642/",
+      "status": "candidate",
+      "response_sha256": "02b3c4a4ef621013886fd4c5454a01b0e7cd0926b975b956c429c98791341477"
+    },
+    {
+      "key": "public:r6-epmc-med-33480444@1",
+      "request": "a4-api-03-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33480444/",
+      "status": "candidate",
+      "response_sha256": "289789b7c001b4f1797a1abb721d75ffd1b53933c28bf0448e8aa54e84cdfbf4"
+    },
+    {
+      "key": "public:r6-epmc-med-42586158@1",
+      "request": "a4-api-04-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42586158/",
+      "status": "candidate",
+      "response_sha256": "894d3143166318eb33238add9149c91117d0187f75b7c59d195ddb686e03dc5a"
+    },
+    {
+      "key": "public:r6-epmc-med-42267259@1",
+      "request": "a4-api-06-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42267259/",
+      "status": "candidate",
+      "response_sha256": "21ad463fa731c00b72d6928e2ddcaa4b859ae1b2fcc05ee555a057a23c6061ca"
+    },
+    {
+      "key": "public:r6-epmc-med-30702359@1",
+      "request": "a4-api-08-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30702359/",
+      "status": "candidate",
+      "response_sha256": "6a785774bab6e52f38375f7e1bc866a1c446c53833805cecac4a570f74658d6f"
+    },
+    {
+      "key": "public:r6-epmc-med-29952662@1",
+      "request": "a4-api-09-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29952662/",
+      "status": "candidate",
+      "response_sha256": "a5bbb601fafeff9b63f6f49fbe620f2e19af73bdc788bb78caad41f37708a6f9"
+    },
+    {
+      "key": "public:r6-epmc-med-42071214@1",
+      "request": "a4-api-11-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42071214/",
+      "status": "candidate",
+      "response_sha256": "d3e31d182d5ba76bc8a2ff5256dedcb1a703610f0eb51029e109901d27c9f007"
+    },
+    {
+      "key": "public:r6-epmc-med-36370207@1",
+      "request": "a4-api-12-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36370207/",
+      "status": "candidate",
+      "response_sha256": "abf6b60176f85457402e5c5e9def93acfc82bc92e9e74f7435c3d7bda2508e06"
+    },
+    {
+      "request": "a4-api-13-response",
+      "id": "42735372",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42735372/",
+      "status": "existing_identity_access_not_new_source",
+      "abstract_available": false
+    },
+    {
+      "key": "public:r6-epmc-med-40643403@1",
+      "request": "a4-api-14-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40643403/",
+      "status": "candidate",
+      "response_sha256": "79e0474767d1d3724639f71d4f41ae1a017a00c18f85f8f6a78934ee5d57a741"
+    },
+    {
+      "key": "public:r6-epmc-med-41768138@1",
+      "request": "a4-api-15-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41768138/",
+      "status": "candidate",
+      "response_sha256": "909449d01c3f5a7b5967a22b016119cb2aef03c8d58803e7c9f9c74483272890"
+    },
+    {
+      "key": "public:r6-epmc-med-37752011@1",
+      "request": "a4-api-18-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37752011/",
+      "status": "candidate",
+      "response_sha256": "1bd971b0e68cd64d860c3339a299e3baabe0b915df23023307128b53e78afb0b"
+    },
+    {
+      "key": "public:r6-epmc-med-41474493@1",
+      "request": "a4-api-19-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41474493/",
+      "status": "candidate",
+      "response_sha256": "c002f1951aa65082e44c2105b7ce95e067bb8cbc9a475bc8ff917a7900899520"
+    },
+    {
+      "key": "public:r6-epmc-med-37949516@1",
+      "request": "a4-api-20-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37949516/",
+      "status": "candidate",
+      "response_sha256": "50564ec8e2717380c442cb334e57dc054bb0e38c54158be5888f45473b3c49a9"
+    },
+    {
+      "key": "public:r6-epmc-med-30838211@1",
+      "request": "a4-api-21-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30838211/",
+      "status": "candidate",
+      "response_sha256": "41bb42b8e8035b760bfaa1722b8ce61e28c294f4a0fc5396a7c9898d6381e393"
+    },
+    {
+      "key": "public:r6-epmc-med-42105036@1",
+      "request": "a4-api-22-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42105036/",
+      "status": "candidate",
+      "response_sha256": "80355559cda22154d9eef1768effe474b3a4c83945c0f32a43d5f488a3217ffd"
+    },
+    {
+      "key": "public:r6-epmc-med-36237652@1",
+      "request": "a4-api-23-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36237652/",
+      "status": "candidate",
+      "response_sha256": "bf4ce6f2b06d8c77763dfee2c6f0783d0b4b7c86b74f34bfb115de994653da53"
+    },
+    {
+      "key": "public:r6-epmc-med-39209526@1",
+      "request": "a4-api-24-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39209526/",
+      "status": "candidate",
+      "response_sha256": "440ce6b2f5b6a4729d41106eb8bed029227d4b24b86d8294db5e7563a7871255"
+    },
+    {
+      "request": "a4-core-10233114-response",
+      "id": "10233114",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10233114/",
+      "status": "existing_identity_access_not_new_source",
+      "abstract_available": true
+    },
+    {
+      "request": "a4-core-18460997-response",
+      "id": "18460997",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18460997/",
+      "status": "existing_identity_access_not_new_source",
+      "abstract_available": true
+    },
+    {
+      "request": "a4-core-23558389-response",
+      "id": "23558389",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23558389/",
+      "status": "existing_identity_access_not_new_source",
+      "abstract_available": true
+    },
+    {
+      "request": "a4-core-34749417-response",
+      "id": "34749417",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34749417/",
+      "status": "existing_identity_access_not_new_source",
+      "abstract_available": true
+    },
+    {
+      "request": "a4-core-39390310-response",
+      "id": "39390310",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39390310/",
+      "status": "existing_identity_access_not_new_source",
+      "abstract_available": true
+    },
+    {
+      "key": "public:r6-epmc-med-37163550@1",
+      "request": "a5-api-01-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37163550/",
+      "status": "candidate",
+      "response_sha256": "16730fe00dacac74fd3f3b6c373cbd8a057c78c0a7fb958c1f0916ee792cfd99"
+    },
+    {
+      "key": "public:r6-epmc-med-40705076@1",
+      "request": "a5-api-02-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40705076/",
+      "status": "candidate",
+      "response_sha256": "e558f381c700b53d50fc6dd731e60e4c92f858d0f47d66714e8262694dcb7c7d"
+    },
+    {
+      "key": "public:r6-epmc-med-36900796@1",
+      "request": "a5-api-04-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36900796/",
+      "status": "candidate",
+      "response_sha256": "7fcf541a86c5544727170663b7c02a0224357d054b0c2d3bfbaecd8c34a886a5"
+    },
+    {
+      "key": "public:r6-epmc-med-42969971@1",
+      "request": "a5-api-06-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42969971/",
+      "status": "candidate",
+      "response_sha256": "020f920a549b7e09222c552d8e53072f6e736c4d72b58f3b7a2c1a00cdbde024"
+    },
+    {
+      "key": "public:r6-epmc-med-11509506@1",
+      "request": "a5-api-07-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11509506/",
+      "status": "candidate",
+      "response_sha256": "ccb7ebc8934f4a81d83e0b673becdf00110c42fcd3d00e66255c78e4d799c5ea"
+    },
+    {
+      "key": "public:r6-epmc-med-42056640@1",
+      "request": "a5-api-09-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42056640/",
+      "status": "candidate",
+      "response_sha256": "0e66a18cae07b8024db4e73157e8fad43b05f7dc7af4c2a1bdff2f03e3ce27e4"
+    },
+    {
+      "key": "public:r6-epmc-med-35837015@1",
+      "request": "a5-api-10-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35837015/",
+      "status": "candidate",
+      "response_sha256": "bd62178101b9dfcd97722567484bba6b1b9edd3d9e60c497c3f552fa45e0d775"
+    },
+    {
+      "key": "public:r6-epmc-med-41992483@1",
+      "request": "a5-api-11-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41992483/",
+      "status": "candidate",
+      "response_sha256": "7204780e5ee3c3fb7de7f151c25dfcfc8dc4b215c62b7cf222f132a6b31d6459"
+    },
+    {
+      "key": "public:r6-epmc-med-24055781@1",
+      "request": "a5-api-14-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24055781/",
+      "status": "candidate",
+      "response_sha256": "f7aa38b160caa5235fb0700a88600c9a09799d1760fbfb3cbef76ebd5c663fc7"
+    },
+    {
+      "key": "public:r6-epmc-med-35201416@1",
+      "request": "a5-api-15-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35201416/",
+      "status": "candidate",
+      "response_sha256": "90e88722570721a203ac030d2b276b0d05c8d24ca0e6de89075560e6603305bf"
+    },
+    {
+      "key": "public:r6-epmc-med-30374943@1",
+      "request": "a5-api-16-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30374943/",
+      "status": "candidate",
+      "response_sha256": "c14e379d19a743ff6293c9774c1187c544c715a764d7cfbff6c22c8e01faea81"
+    },
+    {
+      "key": "public:r6-epmc-med-32103643@1",
+      "request": "a5-api-17-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32103643/",
+      "status": "candidate",
+      "response_sha256": "b8bf62b6487234dee337985c138298bbaef991337df816d158188f00ba9a0aa2"
+    },
+    {
+      "key": "public:r6-epmc-med-41634956@1",
+      "request": "a5-api-18-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41634956/",
+      "status": "candidate",
+      "response_sha256": "a265bda01ec981f1697d2a2fb931e7828ca666346070151f83cc86fb6fcf55e7"
+    },
+    {
+      "key": "public:r6-epmc-med-36554486@1",
+      "request": "a5-api-19-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36554486/",
+      "status": "candidate",
+      "response_sha256": "1161c84f6141813388a8341ad5765372da64c36f2a54273f3865af0e2117c1eb"
+    },
+    {
+      "key": "public:r6-epmc-med-42500255@1",
+      "request": "a5-api-21-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42500255/",
+      "status": "candidate",
+      "response_sha256": "da3ad4ec49793265ada2fc4bcfdbb034cff36e0814488939ad3d6ed353fe3eba"
+    },
+    {
+      "key": "public:r6-epmc-ppr-PPR1371837@1",
+      "request": "a5-api-22-response",
+      "url": "https://europepmc.org/article/PPR/PPR1371837",
+      "status": "candidate",
+      "response_sha256": "731774841b34316a9e340215bc711b36c4f60b63073377a9f2dfe7b0aedb8166"
+    },
+    {
+      "key": "public:r6-epmc-med-41312139@1",
+      "request": "a5-api-24-response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41312139/",
+      "status": "candidate",
+      "response_sha256": "61e3ec5b1b5ff25a0ae7d8537c81c4730655e780ae5b13e1c07284ed853f98a0"
+    }
+  ],
+  "quarantine": [
+    {
+      "request": "a4-api-05-response",
+      "id": "42834639",
+      "title": "Physiological determinants of endurance capacity in individuals with cerebral palsy: a narrative review.",
+      "reason": "Cerebral-palsy endurance review outside this acquisition focus"
+    },
+    {
+      "request": "a4-api-07-response",
+      "id": "41808200",
+      "title": "Effects of oxygen uptake kinetics on 100-m and 800-m front crawl performance in pubertal swimmers.",
+      "reason": "800 m swimming, not 800 m running"
+    },
+    {
+      "request": "a4-api-10-response",
+      "id": "PPR1348732",
+      "title": "On-Water Prescribed Training Intensity Distribution and Ability-Related Training Composition in Elite Junior Male Canoe Sprint Athletes Preparing for the 2025 ICF Junior Canoe Sprint World Championships: An Observational Case Study",
+      "reason": "Canoe sprint preprint outside this running acquisition focus"
+    },
+    {
+      "request": "a4-api-17-response",
+      "id": "42947864",
+      "title": "Effects of repeated-sprint training on intermittent aerobic endurance, anaerobic performance, and repeated-sprint ability in female collegiate basketball players.",
+      "reason": "Basketball repeated-sprint study outside the current running focus"
+    },
+    {
+      "request": "a4-api-25-response",
+      "id": "42909112",
+      "title": "Building smarter surveillance: a framework for artificial intelligence-enabled monitoring of overuse injuries in youth sports.",
+      "reason": "AI surveillance framework, not direct running-training evidence"
+    },
+    {
+      "request": "a5-api-03-response",
+      "id": "PPR1290125",
+      "title": "Double-Threshold Cascade Dynamics on Random Hypergraphs",
+      "reason": "Mathematical hypergraph thresholds, not training"
+    },
+    {
+      "request": "a5-api-05-response",
+      "id": "39797513",
+      "title": "The Impact of Critical Speed and Lean Body Mass on Load Carriage Performance for Army Reserve Officers' Training Corps Cadets.",
+      "reason": "Military loaded carriage, outside running acquisition focus"
+    },
+    {
+      "request": "a5-api-08-response",
+      "id": "42858701",
+      "title": "Strength training attenuates hepatic inflammation and potentiates mitochondrial adaptations in IL-10-deficient mice.",
+      "reason": "Hepatic inflammation in immune-deficient mice, not current athletic adaptation question"
+    },
+    {
+      "request": "a5-api-13-response",
+      "id": "32848844",
+      "title": "Effects of Equal Volume Heavy-Resistance Strength Training Versus Strength Endurance Training on Physical Fitness and Sport-Specific Performance in Young Elite Female Rowers.",
+      "reason": "Female rowing intervention, not current running-focused comparison"
+    },
+    {
+      "request": "a5-api-20-response",
+      "id": "42373657",
+      "title": "Effects of acute, subacute, and chronic sleep deprivation on self-injury-like behavior in adolescent rats.",
+      "reason": "Adolescent rat self-injury, not athlete sleep/recovery evidence"
+    },
+    {
+      "request": "a5-api-23-response",
+      "id": "38100499",
+      "title": "Relationship between methods of monitoring training load and physiological indicators changes during 4 weeks cross-country skiing altitude training.",
+      "reason": "Cross-country skiing rather than running; not prioritized in this focused intake"
+    }
+  ],
+  "scope": "Identity and title screening only; core abstracts retained for subsequent host AI verification"
+}

@@ -1,0 +1,665 @@
+{
+  "date": "2026-11-21",
+  "status": "two_additional_acquisition_rounds_completed_review_pending",
+  "rounds": [
+    {
+      "number": 4,
+      "round_id": "3e8f1a933eb74d8af95acf781e55f1967cd541be88e3451695d45642bd6836d4",
+      "declared_questions": [
+        "r6-metabolism",
+        "r6-strength",
+        "r6-youth",
+        "r6-school-en",
+        "r6-school-cn"
+      ],
+      "queried_questions": [
+        "r6-metabolism",
+        "r6-strength",
+        "r6-youth"
+      ],
+      "requests_used": 30,
+      "accounted_bytes": 67417,
+      "estimated_tokens": 22419,
+      "budget": {
+        "bytes": 2000000,
+        "questions": 5,
+        "requests": 30,
+        "seconds": 900,
+        "tokens": 40000
+      },
+      "requests": [
+        {
+          "id": "a4-api-01",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22lactate+shuttle+theory%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 915,
+          "estimated_tokens": 305,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-02",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22Lactate%22+AND+TITLE%3A%22Signaling%22+AND+AUTH_LAST%3ABrooks%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 269,
+          "estimated_tokens": 90,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-03",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22Lactate%22+AND+TITLE%3A%22threshold%22+AND+TITLE%3A%22concepts%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1314,
+          "estimated_tokens": 438,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-04",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22maximal+lactate+steady+state%22+AND+TITLE%3A%22critical%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1251,
+          "estimated_tokens": 417,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-05",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22physiological%22+AND+TITLE%3A%22determinants%22+AND+TITLE%3A%22endurance%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1392,
+          "estimated_tokens": 464,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-06",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22VO2max%22+AND+TITLE%3A%22running+performance%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1410,
+          "estimated_tokens": 470,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-07",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22oxygen+uptake+kinetics%22+AND+TITLE%3A%22800%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1466,
+          "estimated_tokens": 486,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-08",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22anaerobic%22+AND+TITLE%3A%22middle-distance%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1375,
+          "estimated_tokens": 459,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-09",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22polarized%22+AND+TITLE%3A%22recreational+runners%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1261,
+          "estimated_tokens": 421,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-10",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22training+intensity+distribution%22+AND+TITLE%3A%22elite%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1415,
+          "estimated_tokens": 472,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-11",
+          "question_id": "r6-strength",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22running+economy%22+AND+TITLE%3A%22systematic+review%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1481,
+          "estimated_tokens": 494,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-12",
+          "question_id": "r6-strength",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22heavy+resistance%22+AND+TITLE%3A%22running%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1515,
+          "estimated_tokens": 505,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-13",
+          "question_id": "r6-strength",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22plyometric%22+AND+TITLE%3A%22running+economy%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1308,
+          "estimated_tokens": 436,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-14",
+          "question_id": "r6-strength",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22strength+training%22+AND+TITLE%3A%22middle-distance%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1297,
+          "estimated_tokens": 433,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-15",
+          "question_id": "r6-strength",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22neuromuscular%22+AND+TITLE%3A%22distance+runners%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1478,
+          "estimated_tokens": 493,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-16",
+          "question_id": "r6-strength",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22hill%22+AND+TITLE%3A%22running%22+AND+TITLE%3A%22training%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 266,
+          "estimated_tokens": 89,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-17",
+          "question_id": "r6-strength",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22sprint+training%22+AND+TITLE%3A%22endurance%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1401,
+          "estimated_tokens": 467,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-18",
+          "question_id": "r6-youth",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%222023%22+AND+TITLE%3A%22IOC+consensus%22+AND+TITLE%3A%22energy+deficiency%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1556,
+          "estimated_tokens": 519,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-19",
+          "question_id": "r6-youth",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22Female+Athlete+Triad%22+AND+TITLE%3A%22Consensus%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1627,
+          "estimated_tokens": 543,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-20",
+          "question_id": "r6-youth",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22Sleep+and+the+athlete%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1159,
+          "estimated_tokens": 387,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-21",
+          "question_id": "r6-youth",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22Nutrition+and+Athletic+Performance%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1354,
+          "estimated_tokens": 452,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-22",
+          "question_id": "r6-youth",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22Iron+deficiency%22+AND+TITLE%3A%22athletes%22+AND+TITLE%3A%22review%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1283,
+          "estimated_tokens": 428,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-23",
+          "question_id": "r6-youth",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22injuries%22+AND+TITLE%3A%22adolescent+runners%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1441,
+          "estimated_tokens": 481,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-24",
+          "question_id": "r6-youth",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22growth%22+AND+TITLE%3A%22youth+athletes%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1163,
+          "estimated_tokens": 388,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-api-25",
+          "question_id": "r6-youth",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22overuse+injuries%22+AND+TITLE%3A%22youth+sports%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1477,
+          "estimated_tokens": 493,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-core-10233114",
+          "question_id": "r6-strength",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A10233114+AND+SRC%3AMED&format=json&pageSize=1&resultType=core",
+          "outcome": "completed",
+          "accounted_bytes": 5838,
+          "estimated_tokens": 1940,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-core-18460997",
+          "question_id": "r6-strength",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A18460997+AND+SRC%3AMED&format=json&pageSize=1&resultType=core",
+          "outcome": "completed",
+          "accounted_bytes": 5012,
+          "estimated_tokens": 1669,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-core-23558389",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A23558389+AND+SRC%3AMED&format=json&pageSize=1&resultType=core",
+          "outcome": "completed",
+          "accounted_bytes": 6457,
+          "estimated_tokens": 2150,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-core-34749417",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A34749417+AND+SRC%3AMED&format=json&pageSize=1&resultType=core",
+          "outcome": "completed",
+          "accounted_bytes": 8459,
+          "estimated_tokens": 2811,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a4-core-39390310",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A39390310+AND+SRC%3AMED&format=json&pageSize=1&resultType=core",
+          "outcome": "completed",
+          "accounted_bytes": 9777,
+          "estimated_tokens": 3219,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "round_id": "2143bfae02c3d8b9a052208971af51fd0db85fa9024bb071d3c61797a4093d95",
+      "declared_questions": [
+        "r6-metabolism",
+        "r6-strength",
+        "r6-youth",
+        "r6-school-en",
+        "r6-school-cn"
+      ],
+      "queried_questions": [
+        "r6-metabolism",
+        "r6-school-cn",
+        "r6-school-en",
+        "r6-strength",
+        "r6-youth"
+      ],
+      "requests_used": 30,
+      "accounted_bytes": 123336,
+      "estimated_tokens": 33828,
+      "budget": {
+        "bytes": 2000000,
+        "questions": 5,
+        "requests": 30,
+        "seconds": 900,
+        "tokens": 40000
+      },
+      "requests": [
+        {
+          "id": "a5-api-01",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22tapering%22+AND+TITLE%3A%22endurance%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1446,
+          "estimated_tokens": 482,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-02",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22interval+training%22+AND+TITLE%3A%22middle-distance%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1415,
+          "estimated_tokens": 472,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-03",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22double+threshold%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1111,
+          "estimated_tokens": 371,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-04",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22lactate-guided%22+AND+TITLE%3A%22training%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1184,
+          "estimated_tokens": 395,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-05",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22critical+speed%22+AND+TITLE%3A%22training%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1365,
+          "estimated_tokens": 455,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-06",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22heat+acclimation%22+AND+TITLE%3A%22runners%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1388,
+          "estimated_tokens": 463,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-07",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22altitude+training%22+AND+TITLE%3A%22elite+runners%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 998,
+          "estimated_tokens": 333,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-08",
+          "question_id": "r6-metabolism",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22mitochondrial+adaptations%22+AND+TITLE%3A%22training%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1465,
+          "estimated_tokens": 489,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-09",
+          "question_id": "r6-strength",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22running+biomechanics%22+AND+TITLE%3A%22review%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1415,
+          "estimated_tokens": 472,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-10",
+          "question_id": "r6-strength",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22isometric%22+AND+TITLE%3A%22running+economy%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1456,
+          "estimated_tokens": 486,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-11",
+          "question_id": "r6-strength",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22tendon%22+AND+TITLE%3A%22endurance+runners%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1518,
+          "estimated_tokens": 506,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-12",
+          "question_id": "r6-strength",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22strength%22+AND+TITLE%3A%22adolescent+runners%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 258,
+          "estimated_tokens": 86,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-13",
+          "question_id": "r6-strength",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22strength+training%22+AND+TITLE%3A%22female%22+AND+TITLE%3A%22endurance%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1513,
+          "estimated_tokens": 505,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-14",
+          "question_id": "r6-strength",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22resistance+training%22+AND+TITLE%3A%22youth%22+AND+TITLE%3A%22consensus%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1181,
+          "estimated_tokens": 394,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-15",
+          "question_id": "r6-strength",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22running+economy%22+AND+TITLE%3A%22fatigue%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1455,
+          "estimated_tokens": 485,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-16",
+          "question_id": "r6-strength",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22sprint%22+AND+TITLE%3A%22800%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1287,
+          "estimated_tokens": 429,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-17",
+          "question_id": "r6-youth",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22bone+stress+injuries%22+AND+TITLE%3A%22runners%22+AND+TITLE%3A%22review%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1095,
+          "estimated_tokens": 365,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-18",
+          "question_id": "r6-youth",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22energy+availability%22+AND+TITLE%3A%22male+athletes%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1538,
+          "estimated_tokens": 513,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-19",
+          "question_id": "r6-youth",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22iron%22+AND+TITLE%3A%22endurance+athletes%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1485,
+          "estimated_tokens": 495,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-20",
+          "question_id": "r6-youth",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22sleep%22+AND+TITLE%3A%22injury%22+AND+TITLE%3A%22adolescent%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1269,
+          "estimated_tokens": 423,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-21",
+          "question_id": "r6-youth",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22menstrual+cycle%22+AND+TITLE%3A%22exercise+performance%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1490,
+          "estimated_tokens": 497,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-22",
+          "question_id": "r6-youth",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22youth+running%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1132,
+          "estimated_tokens": 377,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-23",
+          "question_id": "r6-youth",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22training+load%22+AND+TITLE%3A%22cross-country%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1471,
+          "estimated_tokens": 491,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-api-24",
+          "question_id": "r6-youth",
+          "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22adolescent%22+AND+TITLE%3A%22distance+runners%22%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-11-21%5D&format=json&pageSize=1&resultType=lite",
+          "outcome": "completed",
+          "accounted_bytes": 1337,
+          "estimated_tokens": 446,
+          "reading_scope": "API bibliographic metadata only, unless separately read and documented"
+        },
+        {
+          "id": "a5-school-1",
+          "question_id": "r6-school-en",
+          "source": "{\"search_query\":[{\"q\":\"site.youtube.com high school cross country workout coach training purpose\"}],\"response_length\":\"short\"}",
+          "outcome": "completed",
+          "accounted_bytes": 17296,
+          "estimated_tokens": 5694,
+          "reading_scope": "Returned search excerpts only; no frames or transcript watched"
+        },
+        {
+          "id": "a5-school-2",
+          "question_id": "r6-school-en",
+          "source": "{\"search_query\":[{\"q\":\"Stanford cross country workout training coach\",\"domains\":[\"gostanford.com\"]}],\"response_length\":\"short\"}",
+          "outcome": "completed",
+          "accounted_bytes": 15988,
+          "estimated_tokens": 5282,
+          "reading_scope": "Returned search excerpts only; no frames or transcript watched"
+        },
+        {
+          "id": "a5-school-3",
+          "question_id": "r6-school-en",
+          "source": "{\"search_query\":[{\"q\":\"Michigan workout Ron Warhurst cross country training\",\"domains\":[\"mgoblue.com\"]}],\"response_length\":\"short\"}",
+          "outcome": "completed",
+          "accounted_bytes": 15727,
+          "estimated_tokens": 5195,
+          "reading_scope": "Returned search excerpts only; no frames or transcript watched"
+        },
+        {
+          "id": "a5-school-4",
+          "question_id": "r6-school-cn",
+          "source": "{\"search_query\":[{\"q\":\"高中 中长跑 训练 教练 训练目的\",\"domains\":[\"bilibili.com\"]}],\"response_length\":\"short\"}",
+          "outcome": "completed",
+          "accounted_bytes": 12813,
+          "estimated_tokens": 2242,
+          "reading_scope": "Returned search excerpts only; no frames or transcript watched"
+        },
+        {
+          "id": "a5-school-5",
+          "question_id": "r6-school-cn",
+          "source": "{\"search_query\":[{\"q\":\"中长跑 王加淳 800 1500 训练\",\"domains\":[\"hznu.edu.cn\"]}],\"response_length\":\"short\"}",
+          "outcome": "completed",
+          "accounted_bytes": 14558,
+          "estimated_tokens": 2482,
+          "reading_scope": "Returned search excerpts only; no frames or transcript watched"
+        },
+        {
+          "id": "a5-school-6",
+          "question_id": "r6-school-cn",
+          "source": "{\"search_query\":[{\"q\":\"青少年 中长跑 训练 基层 教练\",\"domains\":[\"sport.gov.cn\"]}],\"response_length\":\"short\"}",
+          "outcome": "completed",
+          "accounted_bytes": 15682,
+          "estimated_tokens": 2503,
+          "reading_scope": "Returned search excerpts only; no frames or transcript watched"
+        }
+      ]
+    }
+  ],
+  "new_source_identities": 43,
+  "added_versions": 44,
+  "r6_source_identities": 93,
+  "r6_version_nodes": 95,
+  "source_card_sha256": {
+    "r6-epmc-med-29617642-v1": "9e146aaf7b9ab93aa4aaa06f30fa1fdcf6fc1a900d8ed9a48462727e74e6349c",
+    "r6-epmc-med-33480444-v1": "2ec56f2adde1f8763adaf17c85c9f0fa146c301c47eb2b46c5a2f8aa45a1bf19",
+    "r6-epmc-med-42586158-v1": "97231ff2283dd758c626fe16e04a1c6068c8f0dc28339f81dcbffeef86ead02c",
+    "r6-epmc-med-42267259-v1": "31521ed99a794b89f19c13b9b642447c381922436b578a50442b8d01b9cbca8a",
+    "r6-epmc-med-30702359-v1": "d1cfb2c39d1adbbca6037a1d06938692a953023cf97e6711181c13de0d9220ae",
+    "r6-epmc-med-29952662-v1": "d46bf1e3d36079384713676d3c4950f5e64de72396d57debcae49f902053a389",
+    "r6-epmc-med-42071214-v1": "fcdd2995ee18339e736a439e840624d473824d12307496de5398f9b059ba4a06",
+    "r6-epmc-med-36370207-v1": "34256e43d9b118661d527d9cadb730d8ca283a269907946e4732155c8e387e38",
+    "r6-epmc-med-40643403-v1": "8b5df95778df7d90ff9d6adff9414110bd05130ad7fbc993af7446fa73f8c09e",
+    "r6-epmc-med-41768138-v1": "9327eeb3e5aeff3340d2785906792f0cc6032299defa7dc5fe5fd2851123b232",
+    "r6-epmc-med-37752011-v1": "8b574ab638f29b23ec874b4068e423bdeee40912b857934336a522df41fc082b",
+    "r6-epmc-med-41474493-v1": "3e672fd14887a07f9b12c6bf3847ce6125315c15b4b93d57ce9edd47dd8eda86",
+    "r6-epmc-med-37949516-v1": "1971364123a9cfddc030c86098abae5cfa28af7c4840c45b5e1270b04cff528d",
+    "r6-epmc-med-30838211-v1": "fc012554ff52bf4a1cecae87eb79045c5eb6c05c33bc63bab77b954918762c05",
+    "r6-epmc-med-42105036-v1": "62d86d47855c4bcb0f5a2384cd6262f37a373deb7172aea397d696d4ce982e52",
+    "r6-epmc-med-36237652-v1": "b1a95a80b3a1add93e0c7806b96b129e9b277a121365f9ed12c52256d020cb3c",
+    "r6-epmc-med-39209526-v1": "0358e3d70492eb4d032d3f328c445a6555382adf95ec181ab8ccba7c96d2d748",
+    "r6-epmc-med-37163550-v1": "4c820c922e9766d1fd8de94578ae557ed36e049339181b07177888f3845ed68d",
+    "r6-epmc-med-40705076-v1": "d889f8148da50d7597ceeeb8ceacaf20a5cc82acc24f876eeaeccd9d72fbd741",
+    "r6-epmc-med-36900796-v1": "eb046b808e9c4f3a7341e7485d3e835b6d83f14034341b5a1eed15fcf389a255",
+    "r6-epmc-med-42969971-v1": "e75ce51c549dd31cd416e4b925ef48bbf30cd0e97fbf5745bff4cadd7a0c910e",
+    "r6-epmc-med-11509506-v1": "7d6ba5214a611e4acdfe66e4af10200e925b64aa59c3f9f1b6e17e94d62b2225",
+    "r6-epmc-med-42056640-v1": "eab3cdf0ed59ef3e0797e33a300241e11fd4870444a745ebee48fc82e03f562c",
+    "r6-epmc-med-35837015-v1": "3838a36e9d1d84747145f065cafdef322b8dde109f50423a35c3b103593dae79",
+    "r6-epmc-med-41992483-v1": "061d165a8293a06d37953d1176fff87222eff513e5f51d9f82a7e59d6960626c",
+    "r6-epmc-med-24055781-v1": "c09f0dec744cfd980f1be158d7f4a4ed6ca402fcef48a1fe060d1dfac75cb274",
+    "r6-epmc-med-35201416-v1": "b75ea512651402a94d85690d72044ee4b3d602c6c48d725ecdc0958f959f5105",
+    "r6-epmc-med-30374943-v1": "32bd7b0af3e2d8afd34a74430233230d1cbc78b7a20d71f899d80d0b63a3fd7e",
+    "r6-epmc-med-32103643-v1": "30f216aa880db3118944b882ba5c70eb92de36f71ce5d8a23ee9e6820b60f011",
+    "r6-epmc-med-41634956-v1": "c04f19ac16e74fb56880c3bb2e5a45191bee984659755f25998a2ffae60d9a6d",
+    "r6-epmc-med-36554486-v1": "d48859ef179b140e8fb84eb6264573a4e4bdf9baf3d59066f5beabc4e2114482",
+    "r6-epmc-med-42500255-v1": "9025c53136c929f48e500fdec4b52f089af1541fbf1223382c65ca2fcbd85cc9",
+    "r6-epmc-ppr-PPR1371837-v1": "1090802c6247124d65329ca91c228b9c1fd41af2250e856f292c2423957c1838",
+    "r6-epmc-med-41312139-v1": "f7b41a182442a61c6e64506ffe8680261a3b08b7c374c63d7e1a6349d54a7791",
+    "r6-nfhs-week-v1": "c69aff8bacf63c5c029cf51baf483756feb33323e8460fa96d50d340a87f2523",
+    "r6-jay-johnson-xc-v1": "1e961fb99d4896f1d730e06183a48a212c696bcecba9a0787e173dd4b57638ed",
+    "r6-tribble-clinic-v1": "b7a042679540474f37a6febf07dbc71920d218fc49257fc594d964739775febf",
+    "r6-stanford-santos-v1": "fd5ef8e4b41304ba218d0d9724ae35a202d90dc0afc08dba13fc6e8ee4de6a52",
+    "r6-michigan-glossary-v1": "88a3f20c2cbceda2116bd6da5745c0955e9e459755b74dda8b129ddf522727dc",
+    "r6-michigan-willis-v1": "cb2a32a2ea30ae5c29a3d04a811e5cc0e8646c16270cfcd4408201a7a6bfc369",
+    "r6-hznu-wang-results-v1": "8ba31acca434e08fd7dbc1f7da2eaa5df6dcf1a477ddc77ed4016111b3d92ec8",
+    "r6-cn-youth-syllabus-v1": "fea70ffbd3604fcf46b1777deda7b6f67eb2584ed078486830e8964cbdb60dcf",
+    "r6-villanova-repost-v1": "6199f7a28001fd3b5e249c3014600567d99a454001b415903f20208bd277fbdd",
+    "r6-hangzhou-video-v2": "aaa7c8d2339a4233d0ac4cf1030018e2a07991db1e371a41813d656931d400e6"
+  },
+  "audit": {
+    "ok": true,
+    "events": 444,
+    "last_hash": "f1e20c4adcdcdae0f59f0f7a568d7cc4b27c4a891dff917236c7c6fa03f6ee08"
+  },
+  "limitations": [
+    "All additional nodes remain candidates; core abstract responses were acquired for the next host review, not counted as read or approved.",
+    "No extra network setup calls outside these two rounds. All round questions were frozen before dispatch.",
+    "Previous three-round scope overruns remain historical facts and are not erased by these new rounds.",
+    "Local helper imposed a 600-second monotonic pre-request ceiling within the declared 900 seconds; wall-clock timestamps alone are not a timing proof."
+  ]
+}

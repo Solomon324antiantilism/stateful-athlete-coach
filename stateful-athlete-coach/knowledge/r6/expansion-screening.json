@@ -1,0 +1,371 @@
+{
+  "records": [
+    {
+      "key": "public:r6-epmc-med-38388706@1",
+      "request": "c1-api-01-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38388706/",
+      "retained_response_sha256": "957cfa7f6a975d3a84f52810c7cb2d5a8e380e249f93eaea3b1b6f00d3d811a4",
+      "doi": "10.1038/s42255-024-00993-1",
+      "status": "metadata_candidate"
+    },
+    {
+      "request": "c1-api-02-response",
+      "id": "23788576",
+      "status": "duplicate existing source identity"
+    },
+    {
+      "key": "public:r6-epmc-med-23558389@1",
+      "request": "c1-api-03-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/23558389/",
+      "retained_response_sha256": "308d8006e9a58dd87d5f6d0d233725b28ff26b2ed370a779afac16199650a899",
+      "doi": "10.1152/japplphysiol.00043.2013",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-42290027@1",
+      "request": "c1-api-04-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42290027/",
+      "retained_response_sha256": "cf1508f5110df6318c2cf6fc12ded8a5854c4552db95f14782c977706c9b7e31",
+      "doi": "10.1002/edm2.70257",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-41765005@1",
+      "request": "c1-api-05-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41765005/",
+      "retained_response_sha256": "44f323d54037115158c6096036a383973b3e1210d4975f3e3ee9fb0daa2126c5",
+      "doi": "10.1123/ijspp.2025-0348",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-34021488@1",
+      "request": "c1-api-07-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34021488/",
+      "retained_response_sha256": "9137a63ab463ca6513003979ef23b6db84873076bc4cb4ce5cdf5d2da0d45651",
+      "doi": "10.1007/s40279-021-01481-2",
+      "status": "abstract_read_candidate",
+      "abstract_request": "c3-api-golden-abstract",
+      "abstract_response_sha256": "d9112772bf5f6f7e8c0f655d22ec0c8447ecdeaa91237fd1e34b2d94dc812ea0"
+    },
+    {
+      "key": "public:r6-epmc-med-42120287@1",
+      "request": "c1-api-10-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42120287/",
+      "retained_response_sha256": "7021a8fc0cb285c83000024104d265ca13e6961fa92ee68c74b08b27499ca51f",
+      "doi": "10.1016/j.jsams.2026.04.020",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-18460997@1",
+      "request": "c1-api-11-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/18460997/",
+      "retained_response_sha256": "58a0318d58b4e583903816b4e7c61c59f1cd3cb3bd6ae375a8099a857c86baaf",
+      "doi": "10.1249/mss.0b013e318168da2f",
+      "status": "metadata_candidate"
+    },
+    {
+      "request": "c1-api-12-response",
+      "id": "18975259",
+      "status": "duplicate existing source identity"
+    },
+    {
+      "key": "public:r6-epmc-med-10233114@1",
+      "request": "c1-api-13-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/10233114/",
+      "retained_response_sha256": "ac2ac82b138fa9e8f0fb089a95e06d4ac14cee9b735523350b7c0de8734ca4e0",
+      "doi": "10.1152/jappl.1999.86.5.1527",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-42732577@1",
+      "request": "c1-api-14-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42732577/",
+      "retained_response_sha256": "4d3c376a8d37c52f36e3d5be151261accb7b79afd150826afb5dee350f06453e",
+      "doi": "10.1080/02640414.2026.2732611",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-40016936@1",
+      "request": "c1-api-15-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40016936/",
+      "retained_response_sha256": "6c1dbf2c85cca7bba2be59ad9168b0a190d821e0855b3e2c10bff18089997cbd",
+      "doi": "10.1249/mss.0000000000003685",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-42952497@1",
+      "request": "c1-api-16-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42952497/",
+      "retained_response_sha256": "855b88858003b04d5f5f0c91005298df46afb67a5ef5f39dcdd0ba6e88338b68",
+      "doi": "10.3389/fphys.2026.1781766",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-33784785@1",
+      "request": "c1-api-17-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33784785/",
+      "retained_response_sha256": "609d8f25f0760286f369c72d8646397c96b18b825e9d75b48a778fabfca83212",
+      "doi": "10.1055/a-1403-2606",
+      "status": "metadata_candidate"
+    },
+    {
+      "request": "c1-api-18-response",
+      "id": "33122252",
+      "status": "duplicate existing source identity"
+    },
+    {
+      "key": "public:r6-epmc-med-41951345@1",
+      "request": "c1-api-20-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41951345/",
+      "retained_response_sha256": "85fa6e3a2cc433d4838910527a91b89e02888fd520314795f9911ce17004af13",
+      "doi": "10.1136/bjsports-2025-110888",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-42173680@1",
+      "request": "c1-api-22-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42173680/",
+      "retained_response_sha256": "616a5fb652182ee07b8bf9f5876c4a28ac95ce9cbddb10d8f3381140992cbf65",
+      "doi": "10.1002/ejsc.70198",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-23247672@1",
+      "request": "c1-api-23-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/23247672/",
+      "retained_response_sha256": "36f3f637c01e6260e46dfa889f80765176674c5ea23c856117fe2ced708243fc",
+      "doi": "10.1249/mss.0b013e318279a10a",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-40012007@1",
+      "request": "c1-api-24-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40012007/",
+      "retained_response_sha256": "284b2800af071ec6c507ff32489efce403e5191d59a4022fd649804cef981db3",
+      "doi": "10.1186/s13102-024-01048-4",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-34749417@1",
+      "request": "c3-api-01-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34749417/",
+      "retained_response_sha256": "ccbb200e63625c9e41ab2273794cd673d1e1e6a7326cc00182f14caf0b41769a",
+      "doi": "10.1055/a-1559-3623",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-38761193@1",
+      "request": "c3-api-02-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38761193/",
+      "retained_response_sha256": "69ed2d2796f374d86b625019dfccb1eedbc273699951b5fb2073d52c1a172d5c",
+      "doi": "10.1007/s00421-024-05504-4",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-42157436@1",
+      "request": "c3-api-04-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42157436/",
+      "retained_response_sha256": "feced3a493469d5a44a3451ed38c8245a02843f6710d0cc1c453faa7f81e6d45",
+      "doi": "10.14814/phy2.70928",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-39390310@1",
+      "request": "c3-api-05-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39390310/",
+      "retained_response_sha256": "2f5551896f4a57a5939343f0869dc05a7b654a4ef4b487e1fd9adedd3bd91abe",
+      "doi": "10.1007/s40279-024-02120-2",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-31343520@1",
+      "request": "c3-api-06-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31343520/",
+      "retained_response_sha256": "701f64f79a8d3fe046ba8bc1cdd036a9343c2ef801e0345ba387036e67284927",
+      "doi": "10.1249/mss.0000000000002098",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-42070893@1",
+      "request": "c3-api-07-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42070893/",
+      "retained_response_sha256": "280e30cec1462d030402644b4cf8583d8d4943f84af6231c61d8f8d1589e3558",
+      "doi": "10.1016/j.ajcnut.2026.101271",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-42829517@1",
+      "request": "c3-api-08-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42829517/",
+      "retained_response_sha256": "e43483210f3c2161cbddfd01da01c09b0fc17a09720fc92288049767d2b57040",
+      "doi": "10.7759/cureus.115683",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-41994354@1",
+      "request": "c3-api-09-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41994354/",
+      "retained_response_sha256": "d471ee22930f01c47b7f7e3f1ff3670b247c43ba74bf3669e9b81de55d2f575c",
+      "doi": "10.5114/biolsport.2026.156227",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-42735372@1",
+      "request": "c3-api-10-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42735372/",
+      "retained_response_sha256": "7c5d8954f99f13183b26701e2d6a0cfda57bb1e18c25c3d1a79dbd88ca7ba2fe",
+      "doi": "10.1249/mss.0000000000004145",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-31594711@1",
+      "request": "c3-api-12-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31594711/",
+      "retained_response_sha256": "f3a9864ab89dd072dd2f91af0ffa362497f9532c792bf6892deb518aa33f7b89",
+      "doi": "10.1016/j.jsams.2019.09.009",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-42127094@1",
+      "request": "c3-api-13-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42127094/",
+      "retained_response_sha256": "f2dd5db1538ee5eb32f7899f2f95f09fe414c904f9c7b32fa609a5d1ad7af9b4",
+      "doi": "10.1371/journal.pone.0348896",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-42942955@1",
+      "request": "c3-api-16-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42942955/",
+      "retained_response_sha256": "598fc38ef5c2c0060255d56c7828dc12fbd84ab27c913a1c84a862b66e53473c",
+      "doi": "10.3390/nu18203385",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-41924955@1",
+      "request": "c3-api-17-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41924955/",
+      "retained_response_sha256": "b5df1daacfffa0792ef047048a81839e4cb922bbd6a0c6fb969311fcf9c5c903",
+      "doi": "10.4103/ejpi.ejpi-d-25-00077",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-epmc-med-43061232@1",
+      "request": "c3-api-19-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43061232/",
+      "retained_response_sha256": "5136c82f99484a2f7e41a67149af06536e6895927a37a75fee2bf0af8add4b69",
+      "doi": "10.3389/fpubh.2026.1990002",
+      "status": "metadata_candidate"
+    },
+    {
+      "request": "c3-api-golden-abstract-response",
+      "id": "34021488",
+      "status": "duplicate existing source identity"
+    },
+    {
+      "key": "public:r6-epmc-med-38489659@1",
+      "request": "c3-api-women-strength-response",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38489659/",
+      "retained_response_sha256": "d86b07ef6b85d223525ddc1e3d92ecaf39a11d3315daf21351c9be7317402d03",
+      "doi": "10.1519/jsc.0000000000004757",
+      "status": "metadata_candidate"
+    },
+    {
+      "key": "public:r6-nau-subthreshold@1",
+      "request": "c1-school",
+      "source_url": "https://www.flotrack.org/video/6562440-workout-wednesday-nau-men-sub-threshold-in-buffalo-park",
+      "status": "practice_candidate"
+    },
+    {
+      "key": "public:r6-mcdonogh-hengst@1",
+      "request": "c1-school",
+      "source_url": "https://www.flotrack.org/video/6017809-workout-wednesday-dalton-hengst-tackles-naus-the-lumberjack-workout",
+      "status": "practice_candidate"
+    },
+    {
+      "key": "public:r6-nau-hill-loops@1",
+      "request": "c1-school",
+      "source_url": "https://www.flotrack.org/video/6921820-workout-wednesday-nau-hill-loops-at-7000ft",
+      "status": "practice_candidate"
+    },
+    {
+      "key": "public:r6-painter-team-ea@1",
+      "request": "c1-painter",
+      "source_url": "https://www.englandathletics.org/news/trevor-painter-and-jenny-meadows-the-importance-of-the-team-behind-the-athlete/",
+      "status": "practice_candidate"
+    },
+    {
+      "key": "public:r6-cctv-keep-running@1",
+      "request": "c1-cn",
+      "source_url": "https://www.youtube.com/watch?v=aFQgp1guGKo",
+      "status": "practice_candidate"
+    },
+    {
+      "key": "public:r6-cn-precompetition@1",
+      "request": "c1-cn",
+      "source_url": "https://www.bilibili.com/video/BV1kNPjeEEkY/",
+      "status": "practice_candidate"
+    }
+  ],
+  "quarantine": [
+    {
+      "request": "c1-api-08-response",
+      "id": "42395198",
+      "title": "Preventing Post-induction Hypotension During General Anaesthesia: A Dose-Response Study of Ringer's Lactate Guided by the Inferior Vena Cava Collapsibility Index.",
+      "reason": "Anaesthesia fluid dosing, not athletic lactate training"
+    },
+    {
+      "request": "c1-api-09-response",
+      "id": "42688525",
+      "title": "Effects of 8-week polarized vs. threshold training on cardiorespiratory fitness, post-exercise heart-rate recovery, and target accuracy under fatigue in table tennis players.",
+      "reason": "Table tennis intervention; not prioritized for running corpus"
+    },
+    {
+      "request": "c1-api-19-response",
+      "id": "40769574",
+      "title": "An athlete's note on the IOC consensus statement on relative energy deficiency in sport: the need for coach education.",
+      "reason": "Editorial response, not the requested underlying REDs consensus"
+    },
+    {
+      "request": "c1-api-21-response",
+      "id": "42470603",
+      "title": "From GPT-4 to Expert-Endorsed Athlete Guidance: A Delphi Consensus on Sleep and Jet Lag.",
+      "reason": "AI-generated guidance Delphi; not prioritized over direct sleep research"
+    },
+    {
+      "request": "c1-api-25-response",
+      "id": "42562364",
+      "title": "Menstrual Cycle Effects on Performance Parameters in Female Football Players: A Systematic Review.",
+      "reason": "Football-specific review; running transfer not examined"
+    },
+    {
+      "request": "c3-api-03-response",
+      "id": "36304572",
+      "title": "Overestimation of maximal aerobic speed by the Université de Montréal track test and a 1500-m-time trial in soccer.",
+      "reason": "1500 m test in soccer; not evidence from distance runners"
+    },
+    {
+      "request": "c3-api-11-response",
+      "id": "39249539",
+      "title": "Effects of minute oscillation stretching training on muscle and tendon stiffness and walking capability in people with type 2 diabetes.",
+      "reason": "Stretching and walking in type 2 diabetes; not prioritized for athletic tendon training"
+    },
+    {
+      "request": "c3-api-14-response",
+      "id": "42134782",
+      "title": "Effects of Training Load on Sleep Characteristics, Hormonal, and Immune Responses of Adolescent Female Water Polo Athletes.",
+      "reason": "Water polo training load study; not direct running evidence"
+    },
+    {
+      "request": "c3-api-15-response",
+      "id": "30732892",
+      "title": "Reduction of hemoglobin, not iron, inhibited maturation of red blood cells in male rats exposed to high intensity endurance exercises.",
+      "reason": "Rat red-cell maturation, not adolescent athletic maturation"
+    },
+    {
+      "request": "c3-api-18-response",
+      "reason": "Failed or incomplete API response"
+    }
+  ],
+  "screening": "Host AI screened title relevance only; no evidence-quality review or release"
+}

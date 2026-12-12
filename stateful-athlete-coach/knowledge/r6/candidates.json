@@ -1,0 +1,716 @@
+{
+  "schema_version": 1,
+  "status": "candidate_on_import",
+  "nodes": [
+    {
+      "id": "r6-bakken-revisited",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "Bakken: The Norwegian Model Revisited",
+      "url": "https://www.mariusbakken.com/norwegian-model-revisited.html",
+      "authors": [
+        "Marius Bakken"
+      ],
+      "published": "2025-04-21",
+      "retrieved_at": "2026-11-21T16:43:19.242685+08:00",
+      "source_type": "Coach-athlete retrospective",
+      "population": [
+        "Elite adult distance runner, author self-report"
+      ],
+      "locator": "Returned article prose; handwritten diary images not inspected",
+      "statement": "Bakken describes moving from harder winter sessions toward lactate-guided threshold work, split sessions and more even loading. Competition preparation retains aerobic work while introducing faster running; muscular recovery influences adjustment.",
+      "statement_kind": "ai_extraction",
+      "quality": "Source-specific account; methodological and applicability review remains pending",
+      "applicability": "Research candidate only; no personal prescription or clinical clearance",
+      "uncertainty": [
+        "Retrospective individual experience, not a controlled comparison",
+        "No universal lactate target or youth dose follows",
+        "Diary images and independently verified results remain unread"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "excerpt",
+        "processed_scope": "Returned article prose; handwritten diary images not inspected",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "content_hash": "079d08175ab335a91d6f03028c16e6534167ee90863b70b6d3f30a7ff5257f7b"
+    },
+    {
+      "id": "r6-rubio-guide",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "Joe Rubio: Middle Distance Guide",
+      "url": "https://img.runningwarehouse.com.au/lc/middle_distance_guide.pdf",
+      "authors": [
+        "Joe Rubio"
+      ],
+      "published": "unknown",
+      "retrieved_at": "2026-11-21T16:43:19.242685+08:00",
+      "source_type": "Coaching manual excerpts",
+      "population": [
+        "Experienced post-collegiate middle-distance runners, approximately 4–8 years training"
+      ],
+      "locator": "Returned PDF text pp. 1–15, 45–52 and 60–66; remaining pages not reviewed",
+      "statement": "Rubio organizes multi-year development around aerobic preparation, recurring speed exposure and increasing event specificity. The competition discussion progresses repetition demands, protects important races with recovery, and warns against racing workouts.",
+      "statement_kind": "ai_extraction",
+      "quality": "Source-specific account; methodological and applicability review remains pending",
+      "applicability": "Research candidate only; no personal prescription or clinical clearance",
+      "uncertainty": [
+        "Not intended as a beginner or generic adolescent programme",
+        "Older physiological and medication claims require independent review",
+        "No claim of full-manual reading or validated individual response"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "excerpt",
+        "processed_scope": "Returned PDF text pp. 1–15, 45–52 and 60–66; remaining pages not reviewed",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "content_hash": "e19ff47d21b1694f9ee3ea8eb7b6b11a573009368fe0ffd201d6456a33b542e2"
+    },
+    {
+      "id": "r6-lydiard-principles",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "Lydiard Foundation: principles",
+      "url": "https://www.lydiardfoundation.org/about-us/",
+      "authors": [
+        "Lydiard Foundation",
+        "Lorraine Moller"
+      ],
+      "published": "unknown",
+      "retrieved_at": "2026-11-21T16:43:19.242685+08:00",
+      "source_type": "Foundation interpretation",
+      "population": [
+        "Distance runners; individualized population boundaries not established"
+      ],
+      "locator": "About-us page prose on principles and phases; images not inspected",
+      "statement": "The foundation describes aerobic conditioning, feedback from perceived response, recovery and sequential preparation toward a target race.",
+      "statement_kind": "ai_extraction",
+      "quality": "Source-specific account; methodological and applicability review remains pending",
+      "applicability": "Research candidate only; no personal prescription or clinical clearance",
+      "uncertainty": [
+        "Foundation interpretation is not the entire original corpus",
+        "Fixed adaptation timelines and mechanistic explanations need checking",
+        "Detailed dose, progression and exceptions not established"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "excerpt",
+        "processed_scope": "About-us page prose on principles and phases; images not inspected",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "content_hash": "b2c58b1b1d455284f7f49e8d560dcf26ed3ec042bc2261ecba46dce5c704385e"
+    },
+    {
+      "id": "r6-daniels-middle",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "Jack Daniels: Become a Faster Middle Distance Runner",
+      "url": "https://news.vdoto2.com/2014/04/become-a-faster-middle-distance-runner/",
+      "authors": [
+        "VDOT O2",
+        "Jack Daniels"
+      ],
+      "published": "2014-04-02",
+      "retrieved_at": "2026-11-21T16:43:19.242685+08:00",
+      "source_type": "Publisher article quoting coach",
+      "population": [
+        "Middle-distance runners; article does not establish individual eligibility"
+      ],
+      "locator": "Article prose; linked paid plans not accessed",
+      "statement": "Daniels distinguishes repetition work for efficient mechanics and speed from aerobic interval work relevant to racing and recovery between efforts.",
+      "statement_kind": "ai_extraction",
+      "quality": "Source-specific account; methodological and applicability review remains pending",
+      "applicability": "Research candidate only; no personal prescription or clinical clearance",
+      "uncertainty": [
+        "Commercial overview, not a complete periodized plan",
+        "No full Running Formula book or paid plan read"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "excerpt",
+        "processed_scope": "Article prose; linked paid plans not accessed",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "content_hash": "43b20e6a60782ffa21baf7409065e43f7e94e2d60eab12f09ccf8d67daf82837"
+    },
+    {
+      "id": "r6-painter-interview",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "Trevor Painter and Keely Hodgkinson: interview account",
+      "url": "https://www.runblogrun.com/2024/08/keely-on-keely-keely-hodgkinson-in-her-own-words-and-those-of-her-coach-trevor-painter.html",
+      "authors": [
+        "Stuart Weir",
+        "Trevor Painter",
+        "Keely Hodgkinson"
+      ],
+      "published": "2024-08-07",
+      "retrieved_at": "2026-11-21T16:43:19.242685+08:00",
+      "source_type": "Journalist report of athlete and coach media statements",
+      "population": [
+        "Elite adult female 800 m athlete, Hodgkinson"
+      ],
+      "locator": "Article interview quotations and surrounding reporting; original media recording not accessed",
+      "statement": "Painter describes emphasizing speed and a 400 m background while leaving room for later aerobic development in Hodgkinson’s preparation.",
+      "statement_kind": "ai_extraction",
+      "quality": "Source-specific account; methodological and applicability review remains pending",
+      "applicability": "Research candidate only; no personal prescription or clinical clearance",
+      "uncertainty": [
+        "One athlete and time period; no general female 800 m template",
+        "Complete microcycles and progression unavailable",
+        "World Athletics primary page returned 403"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "excerpt",
+        "processed_scope": "Article interview quotations and surrounding reporting; original media recording not accessed",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "content_hash": "b6963917dae4a947222515eaae1a531a7e324d67d6c529a48c2a94ed38c012b2"
+    },
+    {
+      "id": "r6-newbury-school",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "Newbury Park: Cross Country welcomes new coach",
+      "url": "https://pantherprowler.org/cross-country-welcomes-new-coach/",
+      "authors": [
+        "Isabelle Cipriano"
+      ],
+      "published": "2023-10-30",
+      "retrieved_at": "2026-11-21T16:43:19.242685+08:00",
+      "source_type": "School newspaper interviews",
+      "population": [
+        "High-school varsity and JV runners"
+      ],
+      "locator": "Article paragraphs quoting Karsten and sophomore JV runner Zoe Maturo",
+      "statement": "Karsten describes gradual development and late-season racing goals. Maturo reports two weekly workouts, a long run and a change to shared after-school strengthening.",
+      "statement_kind": "ai_extraction",
+      "quality": "Source-specific account; methodological and applicability review remains pending",
+      "applicability": "Research candidate only; no personal prescription or clinical clearance",
+      "uncertainty": [
+        "No individual race marks or exact training dose",
+        "Reported routine is not verified execution",
+        "Other seasons and coaches must not be merged"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "excerpt",
+        "processed_scope": "Article paragraphs quoting Karsten and sophomore JV runner Zoe Maturo",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "practice": {
+        "kind": "session_account",
+        "reading_scope": "Article paragraphs quoting Karsten and sophomore JV runner Zoe Maturo",
+        "items": [
+          {
+            "topic": "athlete_level",
+            "text": "Sophomore girls JV runner Zoe Maturo, as identified by the article; exact performance unknown",
+            "basis": "source_statement",
+            "locator": "Maturo interview paragraph",
+            "attributed_to": "Isabelle Cipriano",
+            "as_of": "2023-10-30"
+          },
+          {
+            "topic": "purpose",
+            "text": "Coach aims for best varsity races at the November state meet",
+            "basis": "source_statement",
+            "locator": "Final Karsten quotation",
+            "attributed_to": "Kris Karsten",
+            "as_of": "2023-10-30"
+          }
+        ],
+        "unknowns": [
+          "No individual race marks or exact training dose",
+          "Reported routine is not verified execution",
+          "Other seasons and coaches must not be merged"
+        ]
+      },
+      "content_hash": "f6d90c340ed44479903d388ba226bcd6416280e4d734935b91c146e0799c2c2e"
+    },
+    {
+      "id": "r6-newbury-camp-video",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "Newbury Park 2021 altitude camp video",
+      "url": "https://www.youtube.com/watch?v=xpMZ_dT8dME",
+      "authors": [
+        "unknown; verify original publisher"
+      ],
+      "published": "2021; title only",
+      "retrieved_at": "2026-11-21T16:43:19.242685+08:00",
+      "source_type": "Video discovery metadata",
+      "population": [
+        "US high-school team, individual level unknown"
+      ],
+      "locator": "Search title/description only; no frames or transcript watched",
+      "statement": "Search metadata identifies a Newbury Park preseason camp video; footage and coaching explanations were not accessed.",
+      "statement_kind": "ai_extraction",
+      "quality": "Source-specific account; methodological and applicability review remains pending",
+      "applicability": "Research candidate only; no personal prescription or clinical clearance",
+      "uncertainty": [
+        "Original publisher identity and permission",
+        "Workout date and cycle context",
+        "Contemporaneous athlete results",
+        "Exact prescription versus execution",
+        "Coach explanation and timestamp",
+        "Independent corroboration"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Search title/description only; no frames or transcript watched",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "practice": {
+        "kind": "video",
+        "reading_scope": "Search title/description only; no frames or transcript watched",
+        "items": [
+          {
+            "topic": "background",
+            "text": "Search metadata identifies a Newbury Park preseason camp video; footage and coaching explanations were not accessed.",
+            "basis": "source_statement",
+            "locator": "Search metadata",
+            "attributed_to": "unknown; verify original publisher"
+          }
+        ],
+        "unknowns": [
+          "Original publisher identity and permission",
+          "Workout date and cycle context",
+          "Contemporaneous athlete results",
+          "Exact prescription versus execution",
+          "Coach explanation and timestamp",
+          "Independent corroboration"
+        ]
+      },
+      "content_hash": "f234d58cb9d6a535e2b9a052468b8601846773f8969aeb74b1ba5b0da729bbe9"
+    },
+    {
+      "applicability": "Research candidate only; no personal prescription or clinical clearance",
+      "authors": [
+        "美高的小凡"
+      ],
+      "content_hash": "e020db5d2fcdef3f3eae8d1094d2e3b38b35274f5b46949374a46e1e1eeaad00",
+      "id": "r6-school-core-video",
+      "intake": {
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted.",
+        "processed_scope": "Search title/description only; no frames or transcript watched",
+        "reading_state": "metadata_only"
+      },
+      "layers": [
+        "practice"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "locator": "Search title/description only; no frames or transcript watched",
+      "namespace": "public",
+      "population": [
+        "Uploader describes a US high-school distance team"
+      ],
+      "practice": {
+        "items": [
+          {
+            "attributed_to": "美高的小凡",
+            "basis": "source_statement",
+            "locator": "Search metadata",
+            "text": "The description calls this a post-run school-team routine and links a YouTube source; authorship and source relationship still need verification.",
+            "topic": "background"
+          }
+        ],
+        "kind": "video",
+        "reading_scope": "Search title/description only; no frames or transcript watched",
+        "unknowns": [
+          "Original publisher identity and permission",
+          "Workout date and cycle context",
+          "Contemporaneous athlete results",
+          "Exact prescription versus execution",
+          "Coach explanation and timestamp",
+          "Independent corroboration"
+        ]
+      },
+      "published": "2022-12-26",
+      "quality": "Source-specific account; methodological and applicability review remains pending",
+      "redistribution": "metadata_only",
+      "retrieved_at": "2026-11-21T16:43:19.242685+08:00",
+      "source_type": "Video discovery metadata",
+      "statement": "The description calls this a post-run school-team routine and links a YouTube source; authorship and source relationship still need verification.",
+      "statement_kind": "ai_extraction",
+      "tags": [
+        "source"
+      ],
+      "title": "每天5分钟，美国中长跑运动员的核心训练！",
+      "uncertainty": [
+        "Original publisher identity and permission",
+        "Workout date and cycle context",
+        "Contemporaneous athlete results",
+        "Exact prescription versus execution",
+        "Coach explanation and timestamp",
+        "Independent corroboration"
+      ],
+      "url": "https://www.bilibili.com/video/BV1C44y1o79M/",
+      "version": 1
+    },
+    {
+      "id": "r6-school-core-video",
+      "version": 2,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "每天5分钟，美国中长跑运动员的核心训练！",
+      "url": "https://www.bilibili.com/video/BV1C44y1o79M/",
+      "authors": [
+        "美高的小凡"
+      ],
+      "published": "2022-12-26",
+      "retrieved_at": "2026-11-21T16:47:28.311328+08:00",
+      "source_type": "Video discovery metadata",
+      "population": [
+        "Uploader describes a US high-school distance team"
+      ],
+      "locator": "Search title/description only; no frames or transcript watched",
+      "statement": "The description calls this a post-run school-team routine and links a YouTube source; authorship and source relationship still need verification.",
+      "statement_kind": "ai_extraction",
+      "quality": "Source-specific account; methodological and applicability review remains pending",
+      "applicability": "Research candidate only; no personal prescription or clinical clearance",
+      "uncertainty": [
+        "Original publisher identity and permission",
+        "Workout date and cycle context",
+        "Contemporaneous athlete results",
+        "Exact prescription versus execution",
+        "Coach explanation and timestamp",
+        "Independent corroboration",
+        "Unverified linked source: https://www.youtube.com/watch?v=bhjtGRZX8j0 ; not opened, authorship and repost relationship unresolved"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Search title/description only; no frames or transcript watched",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "practice": {
+        "kind": "video",
+        "reading_scope": "Search title/description only; no frames or transcript watched",
+        "items": [
+          {
+            "topic": "background",
+            "text": "The description calls this a post-run school-team routine and links a YouTube source; authorship and source relationship still need verification.",
+            "basis": "source_statement",
+            "locator": "Search metadata",
+            "attributed_to": "美高的小凡"
+          }
+        ],
+        "unknowns": [
+          "Original publisher identity and permission",
+          "Workout date and cycle context",
+          "Contemporaneous athlete results",
+          "Exact prescription versus execution",
+          "Coach explanation and timestamp",
+          "Independent corroboration"
+        ]
+      },
+      "content_hash": "4da8d04c0f04c58bcd3d6fb7f23cbf42385f145644a502d1e77e29ea88144d24"
+    },
+    {
+      "id": "r6-hangzhou-video",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "冬训日常跑动技术课分享",
+      "url": "https://www.bilibili.com/video/BV1RP1vBiEiy/",
+      "authors": [
+        "unknown; verify uploader"
+      ],
+      "published": "unknown",
+      "retrieved_at": "2026-11-21T16:43:19.242685+08:00",
+      "source_type": "Video discovery metadata",
+      "population": [
+        "Description mentions Hangzhou Normal University distance training; affiliation unverified"
+      ],
+      "locator": "Search title/description only; no frames or transcript watched",
+      "statement": "Search description identifies university distance-training practice; opening the page returned HTTP 412.",
+      "statement_kind": "ai_extraction",
+      "quality": "Source-specific account; methodological and applicability review remains pending",
+      "applicability": "Research candidate only; no personal prescription or clinical clearance",
+      "uncertainty": [
+        "Original publisher identity and permission",
+        "Workout date and cycle context",
+        "Contemporaneous athlete results",
+        "Exact prescription versus execution",
+        "Coach explanation and timestamp",
+        "Independent corroboration"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Search title/description only; no frames or transcript watched",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "practice": {
+        "kind": "video",
+        "reading_scope": "Search title/description only; no frames or transcript watched",
+        "items": [
+          {
+            "topic": "background",
+            "text": "Search description identifies university distance-training practice; opening the page returned HTTP 412.",
+            "basis": "source_statement",
+            "locator": "Search metadata",
+            "attributed_to": "unknown; verify uploader"
+          }
+        ],
+        "unknowns": [
+          "Original publisher identity and permission",
+          "Workout date and cycle context",
+          "Contemporaneous athlete results",
+          "Exact prescription versus execution",
+          "Coach explanation and timestamp",
+          "Independent corroboration"
+        ]
+      },
+      "content_hash": "c1d7bb8edcbf2eb7c4ee018c12cf1607e25db4757d8764d65b62c6efbd060a25"
+    },
+    {
+      "id": "r6-lactate-disposal",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Disposal of blood [1-13C]lactate in humans during rest and exercise",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3080398/",
+      "authors": [
+        "R S Mazzeo",
+        "G A Brooks",
+        "D A Schoeller",
+        "T F Budinger"
+      ],
+      "published": "1986",
+      "retrieved_at": "2026-11-21T16:43:19.242685+08:00",
+      "source_type": "Human tracer study, search excerpt",
+      "population": [
+        "Humans; sample details not reviewed"
+      ],
+      "locator": "PubMed search-returned conclusion only; full abstract and methods not inspected",
+      "statement": "The indexed conclusion distinguishes blood lactate concentration from lactate turnover and oxidation during exercise.",
+      "statement_kind": "ai_extraction",
+      "quality": "Source-specific account; methodological and applicability review remains pending",
+      "applicability": "Research candidate only; no personal prescription or clinical clearance",
+      "uncertainty": [
+        "Cannot validate double-threshold scheduling or a fixed concentration target",
+        "Sample, methods and effect estimates require full reading"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "excerpt",
+        "processed_scope": "PubMed search-returned conclusion only; full abstract and methods not inspected",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "content_hash": "5e425a1c5be2652a2bc77fc8411218276edbafe7ea47fdb40efa4179ca83ec1f"
+    },
+    {
+      "id": "r6-lactate-emhoff",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Direct and indirect lactate oxidation in trained and untrained men",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23788576/",
+      "authors": [
+        "Chi-An W Emhoff",
+        "Laurent A Messonnier",
+        "Michael A Horning",
+        "Jill A Fattor",
+        "Thomas J Carlson",
+        "George A Brooks"
+      ],
+      "published": "2013",
+      "retrieved_at": "2026-11-21T16:43:19.242685+08:00",
+      "source_type": "Human tracer-study discovery",
+      "population": [
+        "Trained and untrained men"
+      ],
+      "locator": "PubMed search metadata; page open returned only HHS footer, not the abstract",
+      "statement": "Candidate study examining training status, intensity and blood lactate in relation to oxidation; results await reading.",
+      "statement_kind": "ai_extraction",
+      "quality": "Source-specific account; methodological and applicability review remains pending",
+      "applicability": "Research candidate only; no personal prescription or clinical clearance",
+      "uncertainty": [
+        "Page fetch completion did not establish content access",
+        "Study design and applicability not yet reviewed"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "PubMed search metadata; page open returned only HHS footer, not the abstract",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "content_hash": "f512493680bc84be551f74690997a1e78aabd6321da5706625cba1e7cdd91e3f"
+    },
+    {
+      "id": "r6-strength-economy",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Effects of strength training on running economy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18975259/",
+      "authors": [
+        "unknown; bibliographic author list pending"
+      ],
+      "published": "unknown; DOI 10.1055/s-2008-1038792",
+      "retrieved_at": "2026-11-21T16:43:19.242685+08:00",
+      "source_type": "Randomized two-group human intervention, abstract",
+      "population": [
+        "16 well-trained adult runners"
+      ],
+      "locator": "Complete abstract returned by PubMed search; full article not inspected",
+      "statement": "A four-week comparison of heavy and explosive strength training reported improved running economy in the heavy-training group. The small two-group study does not establish a universal programme or a race-performance effect.",
+      "statement_kind": "ai_extraction",
+      "quality": "Source-specific account; methodological and applicability review remains pending",
+      "applicability": "Research candidate only; no personal prescription or clinical clearance",
+      "uncertainty": [
+        "Small sample and short intervention",
+        "No non-strength control described in abstract",
+        "No direct evidence for school-team core routines",
+        "Authors, full methods and risk of bias pending"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "abstract",
+        "processed_scope": "Complete abstract returned by PubMed search; full article not inspected",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "content_hash": "f757b26182b87eb4a8043cb52569b8ae9681c136687a3e60aaba28b62d1ed5b6"
+    },
+    {
+      "id": "r6-youth-consensus",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Youth running consensus: minimising risk of injury and illness",
+      "url": "https://bjsm.bmj.com/content/55/6/305",
+      "authors": [
+        "Brian J Krabak",
+        "William O Roberts",
+        "Adam S Tenforde",
+        "et al."
+      ],
+      "published": "2021",
+      "retrieved_at": "2026-11-21T16:43:19.242685+08:00",
+      "source_type": "Expert consensus with literature synthesis",
+      "population": [
+        "Youth runners; development stages differ"
+      ],
+      "locator": "Search-returned abstract, selected discussion and disclaimer; not full systematic reading",
+      "statement": "The consensus highlights limited youth-running evidence, developmental differences, nutrition and injury risk. Adolescent findings cannot automatically be transferred to younger children.",
+      "statement_kind": "ai_extraction",
+      "quality": "Source-specific account; methodological and applicability review remains pending",
+      "applicability": "Research candidate only; no personal prescription or clinical clearance",
+      "uncertainty": [
+        "Consensus is not a clinical clearance or individual safe-mileage threshold",
+        "Underlying studies and newer evidence require review"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "excerpt",
+        "processed_scope": "Search-returned abstract, selected discussion and disclaimer; not full systematic reading",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "content_hash": "12bceba278656d2e034f396bea80eda08d3c365b8697dd52bae0e7c9b65433c8"
+    }
+  ]
+}

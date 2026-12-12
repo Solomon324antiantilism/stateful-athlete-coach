@@ -1,0 +1,416 @@
+{
+  "date": "2026-11-21",
+  "status": "first_batch_candidates_not_R6_acceptance",
+  "rounds": [
+    {
+      "number": 1,
+      "status": "closed",
+      "budget": {
+        "bytes": 2000000,
+        "questions": 5,
+        "requests": 30,
+        "seconds": 900,
+        "tokens": 40000
+      },
+      "requests": [
+        {
+          "id": "r1-bakken",
+          "question_id": "r6-bakken",
+          "operation": "page",
+          "source": "{\"open\":[{\"ref_id\":\"https://www.mariusbakken.com/the-norwegian-model.html\"}],\"response_length\":\"long\"}",
+          "outcome": "completed",
+          "bytes_used": 247,
+          "estimated_tokens": 81
+        },
+        {
+          "id": "r1-rubio",
+          "question_id": "r6-rubio",
+          "operation": "page",
+          "source": "{\"open\":[{\"ref_id\":\"https://img.runningwarehouse.com.au/lc/middle_distance_guide.pdf\"}],\"response_length\":\"long\"}",
+          "outcome": "completed",
+          "bytes_used": 31667,
+          "estimated_tokens": 10521
+        }
+      ],
+      "requests_used": 2,
+      "bytes_used": 31914,
+      "estimated_tokens": 10602
+    },
+    {
+      "number": 2,
+      "status": "closed",
+      "budget": {
+        "bytes": 2000000,
+        "questions": 5,
+        "requests": 30,
+        "seconds": 900,
+        "tokens": 40000
+      },
+      "requests": [
+        {
+          "id": "r2-bakken",
+          "question_id": "r6-bakken",
+          "operation": "page",
+          "source": "{\"open\":[{\"ref_id\":\"https://www.mariusbakken.com/the-norwegian-model.html\",\"lineno\":120}],\"response_length\":\"short\"}",
+          "outcome": "failed",
+          "bytes_used": 246,
+          "estimated_tokens": 80
+        },
+        {
+          "id": "r2-bakken-home",
+          "question_id": "r6-bakken",
+          "operation": "page",
+          "source": "{\"open\":[{\"ref_id\":\"https://www.mariusbakken.com/\"}],\"response_length\":\"short\"}",
+          "outcome": "completed",
+          "bytes_used": 6020,
+          "estimated_tokens": 1930
+        },
+        {
+          "id": "r2-bakken-new",
+          "question_id": "r6-bakken",
+          "operation": "page",
+          "source": "{\"click\":[{\"ref_id\":\"turn8view0\",\"id\":3}],\"response_length\":\"long\"}",
+          "outcome": "completed",
+          "bytes_used": 26775,
+          "estimated_tokens": 8741
+        },
+        {
+          "id": "r2-daniels",
+          "question_id": "r6-daniels",
+          "operation": "page",
+          "source": "{\"open\":[{\"ref_id\":\"https://news.vdoto2.com/2014/04/become-a-faster-middle-distance-runner/\"}],\"response_length\":\"short\"}",
+          "outcome": "completed",
+          "bytes_used": 7547,
+          "estimated_tokens": 2352
+        },
+        {
+          "id": "r2-lydiard",
+          "question_id": "r6-lydiard",
+          "operation": "page",
+          "source": "{\"open\":[{\"ref_id\":\"https://www.lydiardfoundation.org/about-us/\",\"lineno\":20}],\"response_length\":\"long\"}",
+          "outcome": "completed",
+          "bytes_used": 13778,
+          "estimated_tokens": 4515
+        },
+        {
+          "id": "r2-painter",
+          "question_id": "r6-painter",
+          "operation": "page",
+          "source": "{\"open\":[{\"ref_id\":\"https://worldathletics.org/news/news/duplantis-painter-coaches-club-tokyo\",\"lineno\":85}],\"response_length\":\"short\"}",
+          "outcome": "failed",
+          "bytes_used": 279,
+          "estimated_tokens": 91
+        },
+        {
+          "id": "r2-painter-interview",
+          "question_id": "r6-painter",
+          "operation": "page",
+          "source": "{\"open\":[{\"ref_id\":\"https://www.runblogrun.com/2024/08/keely-on-keely-keely-hodgkinson-in-her-own-words-and-those-of-her-coach-trevor-painter.html\"}],\"response_length\":\"short\"}",
+          "outcome": "completed",
+          "bytes_used": 15661,
+          "estimated_tokens": 5051
+        },
+        {
+          "id": "r2-painter-search",
+          "question_id": "r6-painter",
+          "operation": "search",
+          "source": "{\"search_query\":[{\"q\":\"Trevor Painter Jenny Meadows training 800m M11 Track Club coach interview speed\"}],\"response_length\":\"short\"}",
+          "outcome": "completed",
+          "bytes_used": 16733,
+          "estimated_tokens": 5506
+        },
+        {
+          "id": "r2-rubio-competition",
+          "question_id": "r6-rubio",
+          "operation": "page",
+          "source": "{\"open\":[{\"ref_id\":\"turn6view0\",\"lineno\":1890}],\"response_length\":\"short\"}",
+          "outcome": "completed",
+          "bytes_used": 10628,
+          "estimated_tokens": 3498
+        },
+        {
+          "id": "r2-rubio-phases",
+          "question_id": "r6-rubio",
+          "operation": "page",
+          "source": "{\"open\":[{\"ref_id\":\"turn6view0\",\"lineno\":1470}],\"response_length\":\"short\"}",
+          "outcome": "completed",
+          "bytes_used": 11947,
+          "estimated_tokens": 3957
+        }
+      ],
+      "requests_used": 10,
+      "bytes_used": 109614,
+      "estimated_tokens": 35721
+    },
+    {
+      "number": 3,
+      "status": "closed",
+      "budget": {
+        "bytes": 2000000,
+        "questions": 5,
+        "requests": 30,
+        "seconds": 900,
+        "tokens": 40000
+      },
+      "requests": [
+        {
+          "id": "r3-college-video",
+          "question_id": "r6-school-cn",
+          "operation": "page",
+          "source": "{\"open\":[{\"ref_id\":\"https://www.bilibili.com/video/BV1RP1vBiEiy/\"}],\"response_length\":\"short\"}",
+          "outcome": "failed",
+          "bytes_used": 233,
+          "estimated_tokens": 76
+        },
+        {
+          "id": "r3-lactate-paper",
+          "question_id": "r6-metabolism",
+          "operation": "page",
+          "source": "{\"open\":[{\"ref_id\":\"https://pubmed.ncbi.nlm.nih.gov/23788576/\"}],\"response_length\":\"short\"}",
+          "outcome": "completed",
+          "bytes_used": 305,
+          "estimated_tokens": 97
+        },
+        {
+          "id": "r3-metabolism",
+          "question_id": "r6-metabolism",
+          "operation": "search",
+          "source": "{\"search_query\":[{\"q\":\"site.pubmed.ncbi.nlm.nih.gov lactate oxidation exercise human tracer Brooks endurance training\"}],\"response_length\":\"short\"}",
+          "outcome": "completed",
+          "bytes_used": 17545,
+          "estimated_tokens": 5801
+        },
+        {
+          "id": "r3-school-cn",
+          "question_id": "r6-school-cn",
+          "operation": "search",
+          "source": "{\"search_query\":[{\"q\":\"高中 大学 校队 中长跑 训练 视频 教练 site.bilibili.com\"}],\"response_length\":\"short\"}",
+          "outcome": "completed",
+          "bytes_used": 13037,
+          "estimated_tokens": 2620
+        },
+        {
+          "id": "r3-school-en",
+          "question_id": "r6-school-en",
+          "operation": "search",
+          "source": "{\"search_query\":[{\"q\":\"site.youtube.com high school cross country workout coach Newbury Park training\"}],\"response_length\":\"short\"}",
+          "outcome": "completed",
+          "bytes_used": 17058,
+          "estimated_tokens": 5594
+        },
+        {
+          "id": "r3-school-report",
+          "question_id": "r6-school-en",
+          "operation": "page",
+          "source": "{\"open\":[{\"ref_id\":\"https://pantherprowler.org/cross-country-welcomes-new-coach/\"}],\"response_length\":\"short\"}",
+          "outcome": "completed",
+          "bytes_used": 4935,
+          "estimated_tokens": 1575
+        },
+        {
+          "id": "r3-strength",
+          "question_id": "r6-strength",
+          "operation": "search",
+          "source": "{\"search_query\":[{\"q\":\"maximal strength training improves running economy distance runners Storen 2008\",\"domains\":[\"pubmed.ncbi.nlm.nih.gov\"]}],\"response_length\":\"short\"}",
+          "outcome": "completed",
+          "bytes_used": 16492,
+          "estimated_tokens": 5466
+        },
+        {
+          "id": "r3-youth",
+          "question_id": "r6-youth",
+          "operation": "search",
+          "source": "{\"search_query\":[{\"q\":\"youth running consensus statement 2021\",\"domains\":[\"bjsm.bmj.com\"]}],\"response_length\":\"short\"}",
+          "outcome": "completed",
+          "bytes_used": 18079,
+          "estimated_tokens": 5981
+        }
+      ],
+      "requests_used": 8,
+      "bytes_used": 87684,
+      "estimated_tokens": 27210
+    }
+  ],
+  "accounting": "Each recorded request contains one query or one page. UTF-8 returned text bytes; tokens estimated as characters / 3. These are not full-page or video-reading claims.",
+  "corrections": [
+    "r1-bakken receipt said completed although fetch timed out; immutable original retained, effective source access failed.",
+    "Round 1 exceeded a per-request reservation on the Rubio response and stopped. No reset; rounds 2 and 3 used remaining approved round slots.",
+    "r3-lactate-paper returned only footer: completed transport, no usable article text.",
+    "Runtime timestamps are retained verbatim; clock drift was observed. Do not infer monotonic elapsed time from event timestamps."
+  ],
+  "questions": [
+    {
+      "id": "r6-bakken",
+      "question": "What does Bakken's own account establish about training organization and its limits?",
+      "public_terms": [
+        "Marius Bakken Norwegian model training original"
+      ],
+      "private_context_excluded": true,
+      "reference_ids": [
+        "public:r6-bakken-revisited@1"
+      ],
+      "priority": "normal",
+      "priority_reason": "Approved R6 coverage expansion",
+      "status": "open",
+      "due_at": "2026-11-28T16:43:19.540942+08:00",
+      "research_ids": [],
+      "reason": "R6 first batch: sources retained as candidates. Next pass must resolve: Retrospective individual experience, not a controlled comparison; No universal lactate target or youth dose follows; Diary images and independently verified results remain unread"
+    },
+    {
+      "id": "r6-rubio",
+      "question": "What are the population, phases and progression in Rubio's original manual?",
+      "public_terms": [
+        "Joe Rubio fundamental training principles 1500 runner"
+      ],
+      "private_context_excluded": true,
+      "reference_ids": [
+        "public:r6-rubio-guide@1"
+      ],
+      "priority": "normal",
+      "priority_reason": "Approved R6 coverage expansion",
+      "status": "open",
+      "due_at": "2026-11-28T16:43:19.558524+08:00",
+      "research_ids": [],
+      "reason": "R6 first batch: sources retained as candidates. Next pass must resolve: Not intended as a beginner or generic adolescent programme; Older physiological and medication claims require independent review; No claim of full-manual reading or validated individual response"
+    },
+    {
+      "id": "r6-painter",
+      "question": "What can Painter's original talks establish beyond isolated sessions?",
+      "public_terms": [
+        "Trevor Painter middle distance training coach"
+      ],
+      "private_context_excluded": true,
+      "reference_ids": [
+        "public:r6-painter-interview@1"
+      ],
+      "priority": "normal",
+      "priority_reason": "Approved R6 coverage expansion",
+      "status": "open",
+      "due_at": "2026-11-28T16:43:19.577547+08:00",
+      "research_ids": [],
+      "reason": "R6 first batch: sources retained as candidates. Next pass must resolve: One athlete and time period; no general female 800 m template; Complete microcycles and progression unavailable; World Athletics primary page returned 403"
+    },
+    {
+      "id": "r6-lydiard",
+      "question": "How are Lydiard principles and phases described by the foundation?",
+      "public_terms": [
+        "Lydiard foundation training principles phases"
+      ],
+      "private_context_excluded": true,
+      "reference_ids": [
+        "public:r6-lydiard-principles@1"
+      ],
+      "priority": "normal",
+      "priority_reason": "Approved R6 coverage expansion",
+      "status": "open",
+      "due_at": "2026-11-28T16:43:19.593550+08:00",
+      "research_ids": [],
+      "reason": "R6 first batch: sources retained as candidates. Next pass must resolve: Foundation interpretation is not the entire original corpus; Fixed adaptation timelines and mechanistic explanations need checking; Detailed dose, progression and exceptions not established"
+    },
+    {
+      "id": "r6-daniels",
+      "question": "What public original sources establish Daniels training purposes and population?",
+      "public_terms": [
+        "Jack Daniels middle distance training principles"
+      ],
+      "private_context_excluded": true,
+      "reference_ids": [
+        "public:r6-daniels-middle@1"
+      ],
+      "priority": "normal",
+      "priority_reason": "Approved R6 coverage expansion",
+      "status": "open",
+      "due_at": "2026-11-28T16:43:19.608062+08:00",
+      "research_ids": [],
+      "reason": "R6 first batch: sources retained as candidates. Next pass must resolve: Commercial overview, not a complete periodized plan; No full Running Formula book or paid plan read"
+    },
+    {
+      "id": "r6-school-en",
+      "question": "What original school and university practice sources disclose training purpose and athlete context?",
+      "public_terms": [
+        "high school university cross country workout video coach training"
+      ],
+      "private_context_excluded": true,
+      "reference_ids": [
+        "public:r6-newbury-school@1",
+        "public:r6-newbury-camp-video@1"
+      ],
+      "priority": "normal",
+      "priority_reason": "Approved R6 coverage expansion",
+      "status": "open",
+      "due_at": "2026-11-28T16:43:41.875982+08:00",
+      "research_ids": [],
+      "reason": "R6 first batch: sources retained as candidates. Next pass must resolve: No individual race marks or exact training dose; Reported routine is not verified execution; Other seasons and coaches must not be merged; Original publisher identity and permission; Workout date and cycle context; Contemporaneous athlete results; Exact prescription versus execution; Coach explanation and timestamp; Independent corroboration"
+    },
+    {
+      "id": "r6-school-cn",
+      "question": "Which Chinese school sources disclose purpose and training context?",
+      "public_terms": [
+        "高中 大学 校队 中长跑 训练 视频 教练"
+      ],
+      "private_context_excluded": true,
+      "reference_ids": [
+        "public:r6-school-core-video@2",
+        "public:r6-hangzhou-video@1"
+      ],
+      "priority": "normal",
+      "priority_reason": "Approved R6 coverage expansion",
+      "status": "open",
+      "due_at": "2026-11-28T16:43:41.892983+08:00",
+      "research_ids": [],
+      "reason": "R6 first batch: sources retained as candidates. Next pass must resolve: Original publisher identity and permission; Workout date and cycle context; Contemporaneous athlete results; Exact prescription versus execution; Coach explanation and timestamp; Independent corroboration; Original publisher identity and permission; Workout date and cycle context; Contemporaneous athlete results; Exact prescription versus execution; Coach explanation and timestamp; Independent corroboration Preserve unverified original-source lead https://www.youtube.com/watch?v=bhjtGRZX8j0 for next pass."
+    },
+    {
+      "id": "r6-metabolism",
+      "question": "What human research constrains lactate and mitochondrial mechanism claims?",
+      "public_terms": [
+        "human exercise lactate mitochondrial adaptation endurance training study"
+      ],
+      "private_context_excluded": true,
+      "reference_ids": [
+        "public:r6-lactate-disposal@1",
+        "public:r6-lactate-emhoff@1"
+      ],
+      "priority": "normal",
+      "priority_reason": "Approved R6 coverage expansion",
+      "status": "open",
+      "due_at": "2026-11-28T16:43:41.906983+08:00",
+      "research_ids": [],
+      "reason": "R6 first batch: sources retained as candidates. Next pass must resolve: Cannot validate double-threshold scheduling or a fixed concentration target; Sample, methods and effect estimates require full reading; Page fetch completion did not establish content access; Study design and applicability not yet reviewed"
+    },
+    {
+      "id": "r6-strength",
+      "question": "What controlled evidence supports strength and running economy claims?",
+      "public_terms": [
+        "strength training running economy randomized trial distance runners"
+      ],
+      "private_context_excluded": true,
+      "reference_ids": [
+        "public:r6-strength-economy@1"
+      ],
+      "priority": "normal",
+      "priority_reason": "Approved R6 coverage expansion",
+      "status": "open",
+      "due_at": "2026-11-28T16:43:41.922987+08:00",
+      "research_ids": [],
+      "reason": "R6 first batch: sources retained as candidates. Next pass must resolve: Small sample and short intervention; No non-strength control described in abstract; No direct evidence for school-team core routines; Authors, full methods and risk of bias pending"
+    },
+    {
+      "id": "r6-youth",
+      "question": "What evidence constrains transfer of adult elite loads to adolescent runners?",
+      "public_terms": [
+        "youth running consensus training adolescent athletes load energy availability"
+      ],
+      "private_context_excluded": true,
+      "reference_ids": [
+        "public:r6-youth-consensus@1"
+      ],
+      "priority": "normal",
+      "priority_reason": "Approved R6 coverage expansion",
+      "status": "open",
+      "due_at": "2026-11-28T16:43:41.937855+08:00",
+      "research_ids": [],
+      "reason": "R6 first batch: sources retained as candidates. Next pass must resolve: Consensus is not a clinical clearance or individual safe-mileage threshold; Underlying studies and newer evidence require review"
+    }
+  ]
+}

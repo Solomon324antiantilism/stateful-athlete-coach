@@ -1,0 +1,1967 @@
+{
+  "schema_version": 1,
+  "status": "candidate_on_import",
+  "nodes": [
+    {
+      "id": "r6-epmc-med-29617642",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "The Science and Translation of Lactate Shuttle Theory.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29617642/",
+      "authors": [
+        "Brooks GA."
+      ],
+      "published": "2018-04-01",
+      "retrieved_at": "2026-11-21T21:21:37.098561+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1016/j.cmet.2018.03.008"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "bdfa6f268cf7efa8a51ac2072217ebeb788ab652e8d33056ac8ab8c4721301ce"
+    },
+    {
+      "id": "r6-epmc-med-33480444",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Contributions by the Cologne group to the development of lactate exercise testing and anaerobic threshold concepts in the 1970s and 1980s.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33480444/",
+      "authors": [
+        "Wackerhage H."
+      ],
+      "published": "2021-01-27",
+      "retrieved_at": "2026-11-21T21:21:37.098561+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1113/jp281142"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "6a6cce9a6912a4906d6076a7fc76a5df19e765e2353b2c0b7dfc78e0688f40ce"
+    },
+    {
+      "id": "r6-epmc-med-42586158",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Comparison of Modelled Maximal Lactate Steady State with Critical Power in Elite Cyclists.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42586158/",
+      "authors": [
+        "Habets ISJ, Jong J, Groot S, Hesselink MKC, Sanders D."
+      ],
+      "published": "2026-08-12",
+      "retrieved_at": "2026-11-21T21:21:37.099569+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Elite cyclists per title; running transfer remains unverified"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1055/a-2917-0233"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "14ddb6756f3ace2aac1da71013bfccf5d5a0b7ff1129a33a7744307265516979"
+    },
+    {
+      "id": "r6-epmc-med-42267259",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Cross-training between running and cycling: effects on VO<sub>2</sub>max and running performance-a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42267259/",
+      "authors": [
+        "Menges T, Dindorf C, Dully J, Fröhlich M."
+      ],
+      "published": "2026-05-25",
+      "retrieved_at": "2026-11-21T21:21:37.099569+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.3389/fspor.2026.1843803"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "c37cd8c5eacf37611e4f3adfc23bc520b3cccb60b1b33f62aa08d084d89f84f0"
+    },
+    {
+      "id": "r6-epmc-med-30702359",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Implementing Anaerobic Speed Reserve Testing in the Field: Validation of vVO2max Prediction From 1500-m Race Performance in Elite Middle-Distance Runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30702359/",
+      "authors": [
+        "Sandford GN, Rogers SA, Sharma AP, Kilding AE, Ross A, Laursen PB."
+      ],
+      "published": "2019-09-01",
+      "retrieved_at": "2026-11-21T21:21:37.099569+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1123/ijspp.2018-0553"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "e876dc7ef76beeb9bd4e5ed2912efbfacd42e1ecebe5213741279df7a3e873fa"
+    },
+    {
+      "id": "r6-epmc-med-29952662",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Polarized Versus High-Intensity Multimodal Training in Recreational Runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29952662/",
+      "authors": [
+        "Carnes AJ, Mahoney SE."
+      ],
+      "published": "2019-01-01",
+      "retrieved_at": "2026-11-21T21:21:37.099569+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1123/ijspp.2018-0040"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "3571f34aff3ceb59fd8dfea80a46ec622386796b302aa03c7cdba4c614ca7d27"
+    },
+    {
+      "id": "r6-epmc-med-42071214",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Emerging sports footwear technologies and their effects on running economy, biomechanics, and performance: a systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42071214/",
+      "authors": [
+        "Alexe CI, Choudhary PK, Choudhary S, Saha S, Panaet EA, Alexe DI."
+      ],
+      "published": "2026-05-04",
+      "retrieved_at": "2026-11-21T21:21:37.100567+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1186/s13102-026-01721-w"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "da1799b5c0d44da6ddbc6864a45982d426d8d772a4430147626ef2b668da712b"
+    },
+    {
+      "id": "r6-epmc-med-36370207",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Heavy Resistance Training Versus Plyometric Training for Improving Running Economy and Running Time Trial Performance: A Systematic Review and Meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36370207/",
+      "authors": [
+        "Eihara Y, Takao K, Sugiyama T, Maeo S, Terada M, Kanehisa H, Isaka T."
+      ],
+      "published": "2022-11-12",
+      "retrieved_at": "2026-11-21T21:21:37.100567+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1186/s40798-022-00511-1"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "2e3cff1519280047a37ea451bcc07f548e7bafb404747f9057c67a9c40e1476f"
+    },
+    {
+      "id": "r6-epmc-med-40643403",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Strength training for middle-distance running: a neuromuscular pathway to breaking the women's sub-4-min mile.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40643403/",
+      "authors": [
+        "Wang B, Zanini M, Blagrove RC."
+      ],
+      "published": "2025-07-01",
+      "retrieved_at": "2026-11-21T21:21:37.100567+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1152/japplphysiol.00442.2025"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "e34c9eec204391f4c2106acf44f6f2fedd06af8bfb6911134117555d9bdccd51"
+    },
+    {
+      "id": "r6-epmc-med-41768138",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Effects of lower extremity neuromuscular and mechanical characteristics on running economy and sports performance of long-distance runners under different relative paces.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41768138/",
+      "authors": [
+        "Tan Z, Li Z, Ding Y, Wang D, Wang Y."
+      ],
+      "published": "2026-02-12",
+      "retrieved_at": "2026-11-21T21:21:37.100567+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.3389/fbioe.2026.1752244"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "d65b841c5021e5333bb6a35bb1bdf154a2244283f5d37509f6253ee656122688"
+    },
+    {
+      "id": "r6-epmc-med-37752011",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37752011/",
+      "authors": [
+        "Mountjoy M, Ackerman KE, Bailey DM, Burke LM, Constantini N, Hackney AC, Heikura IA, Melin A, Pensgaard AM, Stellingwerff T, Sundgot-Borgen JK, Torstveit MK, Jacobsen AU, Verhagen E, Budgett R, Engebretsen L, Erdener U."
+      ],
+      "published": "2023-09-01",
+      "retrieved_at": "2026-11-21T21:21:37.101566+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1136/bjsports-2023-106994"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "3fee6683982fec596126542fb97e3fae7ff958af6ec895ea5a83f7f15dcfcfe9"
+    },
+    {
+      "id": "r6-epmc-med-41474493",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "2025 Update to the Female Athlete Triad Coalition Consensus Statement Part 1: State of the Science and Introduction of a New Adolescent Model.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41474493/",
+      "authors": [
+        "De Souza MJ, Williams NI, Misra M, Nattiv A, Joy E, Barrack M, Ricker EA, Gorrell S, Koltun KJ, O'Donnell E, Mallinson RJ, Salamunes ACC, Woodruff K, Fredericson M, Plessow F."
+      ],
+      "published": "2025-12-31",
+      "retrieved_at": "2026-11-21T21:21:37.101566+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1007/s40279-025-02333-z"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "160b7fed3c2184033d0854695a08146847ce140aa1f21f290cf6afba2c6337c9"
+    },
+    {
+      "id": "r6-epmc-med-37949516",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Sleep in the Athlete.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37949516/",
+      "authors": [
+        "Day C, Nishino N, Tsukahara Y."
+      ],
+      "published": "2023-07-18",
+      "retrieved_at": "2026-11-21T21:21:37.101566+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1016/j.csm.2023.06.007"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "111b86ae8d86fb3c7132e786cabef1d8ef945ed6db5e094afbdb38cb9d33f00d"
+    },
+    {
+      "id": "r6-epmc-med-30838211",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Sport Nutrigenomics: Personalized Nutrition for Athletic Performance.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30838211/",
+      "authors": [
+        "Guest NS, Horne J, Vanderhout SM, El-Sohemy A."
+      ],
+      "published": "2019-02-19",
+      "retrieved_at": "2026-11-21T21:21:37.101566+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.3389/fnut.2019.00008"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "6974ad86ae3125ec97637eb32c0e1dd49e6d11c070c492cec382e5fc88b217c3"
+    },
+    {
+      "id": "r6-epmc-med-42105036",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Iron Deficiency in Vegetarian Athletes: A Narrative Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42105036/",
+      "authors": [
+        "Luna F, Rossi EV, Moreno ML, Heim T, Arrieta EM."
+      ],
+      "published": "2026-05-09",
+      "retrieved_at": "2026-11-21T21:21:37.101566+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1007/s13668-026-00765-1"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "c8b33cd5b25942e41cea9af35eff3574e18419a25151965b7d52cb62e78e580c"
+    },
+    {
+      "id": "r6-epmc-med-36237652",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "A Comparison of Factors Associated with Running-Related Injuries between Adult and Adolescent Runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36237652/",
+      "authors": [
+        "DeJong Lempke AF, Collins SE, Whitney KE, D'Hemecourt PA, Meehan WP."
+      ],
+      "published": "2022-10-02",
+      "retrieved_at": "2026-11-21T21:21:37.101566+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.26603/001c.38045"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "6f6cea76268fd3e130fc3ff2123e5c65ea287f6e51fc7a0e4b409fca6103f59d"
+    },
+    {
+      "id": "r6-epmc-med-39209526",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Associations between growth, maturation and injury in youth athletes engaged in elite pathways: a scoping review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39209526/",
+      "authors": [
+        "Parry GN, Williams S, McKay CD, Johnson DJ, Bergeron MF, Cumming SP."
+      ],
+      "published": "2024-09-04",
+      "retrieved_at": "2026-11-21T21:21:37.102570+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1136/bjsports-2024-108233"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "408ae8e30274c9e27feae1e7265b6d9b9607c81e3fe5c482d597b02383ad0345"
+    },
+    {
+      "id": "r6-epmc-med-37163550",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Effects of tapering on performance in endurance athletes: A systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37163550/",
+      "authors": [
+        "Wang Z, Wang YT, Gao W, Zhong Y."
+      ],
+      "published": "2023-05-10",
+      "retrieved_at": "2026-11-21T21:21:37.151587+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1371/journal.pone.0282838"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "b7016a14414b5cdf79aea3807e65283ca934eec8cb73eb8dba64575aab4dfcf8"
+    },
+    {
+      "id": "r6-epmc-med-40705076",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Maximizing muscle deoxygenation during interval training in middle-distance runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40705076/",
+      "authors": [
+        "Bellinger P, Morris W, Roberts L."
+      ],
+      "published": "2025-07-24",
+      "retrieved_at": "2026-11-21T21:21:37.151587+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1007/s00421-025-05903-1"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "68f97a13350acceb65839d44b85805010ce530902d0363930d40b4431fb03e05"
+    },
+    {
+      "id": "r6-epmc-med-36900796",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Does Lactate-Guided Threshold Interval Training within a High-Volume Low-Intensity Approach Represent the \"Next Step\" in the Evolution of Distance Running Training?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36900796/",
+      "authors": [
+        "Casado A, Foster C, Bakken M, Tjelta LI."
+      ],
+      "published": "2023-02-21",
+      "retrieved_at": "2026-11-21T21:21:37.151587+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.3390/ijerph20053782"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "3b63beabc6e1ef4968e5ab969663138a1ec379d5efda6953520c54c3258d63ff"
+    },
+    {
+      "id": "r6-epmc-med-42969971",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Physiological adaptations to controlled work rate heat acclimation do not differ between highly trained male and female endurance runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42969971/",
+      "authors": [
+        "Keefe MS, Dunn RA, Levitt DE, Vellers HL, Benjamin CL, Sekiguchi Y."
+      ],
+      "published": "2026-11-02",
+      "retrieved_at": "2026-11-21T21:21:37.152587+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1152/japplphysiol.90119.2026"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "61c5bef06aa246bc4d83627858e44f005030f6058c2ff935f418e156ff56f1a2"
+    },
+    {
+      "id": "r6-epmc-med-11509506",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "\"Living high-training low\" altitude training improves sea level performance in male and female elite runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11509506/",
+      "authors": [
+        "Stray-Gundersen J, Chapman RF, Levine BD."
+      ],
+      "published": "2001-09-01",
+      "retrieved_at": "2026-11-21T21:21:37.152587+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1152/jappl.2001.91.3.1113"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "c5f9721ee8f8b294f9c37713632a861af1b4be10c706a9ce8783346b38c3740a"
+    },
+    {
+      "id": "r6-epmc-med-42056640",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "The Effects of Shoe Sole Thickness on Running Biomechanics and Economy: A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42056640/",
+      "authors": [
+        "Kettner C, Krapp F, Stein T."
+      ],
+      "published": "2026-04-29",
+      "retrieved_at": "2026-11-21T21:21:37.152587+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1186/s40798-026-01020-1"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "6b73c94b80fa6c9aafbf7e8eb84e8b96849bfb7c8845fd6c3e9b963bcd01e93b"
+    },
+    {
+      "id": "r6-epmc-med-35837015",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Not Lower-Limb Joint Strength and Stiffness but Vertical Stiffness and Isometric Force-Time Characteristics Correlate With Running Economy in Recreational Male Runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35837015/",
+      "authors": [
+        "Zhang Q, Nassis GP, Chen S, Shi Y, Li F."
+      ],
+      "published": "2022-06-28",
+      "retrieved_at": "2026-11-21T21:21:37.152587+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.3389/fphys.2022.940761"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "ce7fff171a3c7e982d9642ff1cbd8163a26acb461139a53ff3b7bb041c386213"
+    },
+    {
+      "id": "r6-epmc-med-41992483",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Classifying Endurance Runners by Kinematics Strengthens Relationships of Muscle-Tendon Unit Function with Running Economy and Performance.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41992483/",
+      "authors": [
+        "Eihara Y, Kinoshita M, Jotoku K, Maeo S, Kanehisa H, Isaka T."
+      ],
+      "published": "2026-04-17",
+      "retrieved_at": "2026-11-21T21:21:37.153588+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1249/mss.0000000000004008"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "87feba1ea31e918d39014d474dec7d137238a0e04daff3036f6ad167bf1c8e45"
+    },
+    {
+      "id": "r6-epmc-med-24055781",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Position statement on youth resistance training: the 2014 International Consensus.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24055781/",
+      "authors": [
+        "Lloyd RS, Faigenbaum AD, Stone MH, Oliver JL, Jeffreys I, Moody JA, Brewer C, Pierce KC, McCambridge TM, Howard R, Herrington L, Hainline B, Micheli LJ, Jaques R, Kraemer WJ, McBride MG, Best TM, Chu DA, Alvar BA, Myer GD."
+      ],
+      "published": "2013-09-20",
+      "retrieved_at": "2026-11-21T21:21:37.153588+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1136/bjsports-2013-092952"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "8268e4f6ea566ca6c3b05da207331484ea1e13e970405d728e4262d56d2d036a"
+    },
+    {
+      "id": "r6-epmc-med-35201416",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Acute intense fatigue does not modify the effect of EVA and TPU custom foot orthoses on running mechanics, running economy and perceived comfort.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35201416/",
+      "authors": [
+        "Van Alsenoy K, Ryu JH, Girard O."
+      ],
+      "published": "2022-02-24",
+      "retrieved_at": "2026-11-21T21:21:37.153588+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1007/s00421-022-04903-9"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "026f17368d6bb25f8e800d82fb69044de7fda5a5fabeb621cc5746ee9e4a3f44"
+    },
+    {
+      "id": "r6-epmc-med-30374943",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Maximal Sprint Speed and the Anaerobic Speed Reserve Domain: The Untapped Tools that Differentiate the World's Best Male 800 m Runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30374943/",
+      "authors": [
+        "Sandford GN, Kilding AE, Ross A, Laursen PB."
+      ],
+      "published": "2019-06-01",
+      "retrieved_at": "2026-11-21T21:21:37.153588+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.1007/s40279-018-1010-5"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "47fa081101a74469c82611835a7b574ae9dd7195dbbf1745d8a036d10bd00fbd"
+    },
+    {
+      "id": "r6-epmc-med-32103643",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Bone Stress Injuries in Runners: a Review for Raising Interest in Stress Fractures in Korea.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32103643/",
+      "authors": [
+        "Song SH, Koo JH."
+      ],
+      "published": "2020-03-02",
+      "retrieved_at": "2026-11-21T21:21:37.153588+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.3346/jkms.2020.35.e38"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "c2ec2e4101f26e4aac2501ea6e67248cd56d3e4d9ed3fc985435462310beb21c"
+    },
+    {
+      "id": "r6-epmc-med-41634956",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Carbohydrate restriction drives greater perturbations in circulating metabolites than low energy availability in elite male athletes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41634956/",
+      "authors": [
+        "Dunlop KA, Lawler NG, Whitfield J, McKay AKA, Tee N, Ross ML, Reinke SN, Hawley JA, Broadhurst D, Burke LM."
+      ],
+      "published": "2026-02-01",
+      "retrieved_at": "2026-11-21T21:21:37.154588+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.14814/phy2.70752"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "9f6512c5598a121c77b998c66915bc16e81373cc7cbd20651165f4d1c33aa43f"
+    },
+    {
+      "id": "r6-epmc-med-36554486",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "High Prevalence of Iron Deficiency Exhibited in Internationally Competitive, Non-Professional Female Endurance Athletes-A Case Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36554486/",
+      "authors": [
+        "Sims ST, Mackay K, Leabeater A, Clarke A, Schofield K, Driller M."
+      ],
+      "published": "2022-12-10",
+      "retrieved_at": "2026-11-21T21:21:37.154588+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.3390/ijerph192416606"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "b055fe0ea9b2d75fe3b4cdf08eca1464537a4731398288bd7b1cd6461ed5ad46"
+    },
+    {
+      "id": "r6-epmc-med-42500255",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Acute caffeine ingestion and exercise performance in women: a systematic review and meta-analysis of menstrual-cycle phase and hormonal contraceptive status.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42500255/",
+      "authors": [
+        "Zhu J, Zhang Y, Li M, Fan X, Liu P, Deng H."
+      ],
+      "published": "2026-07-10",
+      "retrieved_at": "2026-11-21T21:21:37.154588+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.3389/fnut.2026.1876198"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "43265278cdd3f01e89da2543be1b891fd533796bde5c8dd31384e69c60f0ef1a"
+    },
+    {
+      "id": "r6-epmc-ppr-PPR1371837",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Youth Running Performance Foreshadows Senior Outcomes in Males and Females",
+      "url": "https://europepmc.org/article/PPR/PPR1371837",
+      "authors": [
+        "Blödorn W, Döring F."
+      ],
+      "published": "2026-11-19",
+      "retrieved_at": "2026-11-21T21:21:37.154588+08:00",
+      "source_type": "Europe PMC indexed preprint metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.21203/rs.3.rs-11604278/v1",
+        "Preprint: peer review and subsequent publication status must be checked"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "2f93eb9029895e14341719cb9be1967268f7c055af711884342bcfa67336a653"
+    },
+    {
+      "id": "r6-epmc-med-41312139",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "mechanisms"
+      ],
+      "title": "Effect of complex training on lower limb strength and running economy in adolescent distance runners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41312139/",
+      "authors": [
+        "Yu S, Zhou S, Peng D, Jie D."
+      ],
+      "published": "2025-11-12",
+      "retrieved_at": "2026-11-21T21:21:37.154588+08:00",
+      "source_type": "Europe PMC citation metadata",
+      "population": [
+        "Unverified; title and indexing information require source-level population verification"
+      ],
+      "locator": "Bibliographic metadata only; abstract and article not yet evaluated",
+      "statement": "Catalogued research lead; no substantive training claim extracted.",
+      "statement_kind": "ai_extraction",
+      "license": "Citation metadata and original notes only; source text rights retained",
+      "redistribution": "metadata_only",
+      "quality": "Unreviewed candidate; title relevance screen only",
+      "applicability": "Unknown pending source verification",
+      "uncertainty": [
+        "Population, methods, effects, bias, conflicts and corrections remain to be verified",
+        "DOI: https://doi.org/10.3389/fphys.2025.1718150"
+      ],
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Bibliographic metadata only; no source-content evaluation",
+        "hash_basis": "metadata",
+        "permission_basis": "Metadata and original cataloguing note only; no source-text redistribution permission asserted"
+      },
+      "content_hash": "c5871740aa2668224b62633d17fb8254b9eb844006a23392c0ea5cee08b3c443"
+    },
+    {
+      "id": "r6-nfhs-week",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "Structuring the 14-Workout Week in High School Cross Country",
+      "url": "https://nfhs.org/stories/structuring-the-14-workout-week-in-high-school-cross-country",
+      "authors": [
+        "NFHS; article author pending"
+      ],
+      "published": "unknown",
+      "retrieved_at": "2026-11-21T21:21:36.961171+08:00",
+      "source_type": "Primary publisher or uploader search-returned metadata",
+      "population": [
+        "High-school cross-country programmes"
+      ],
+      "locator": "Search-returned publisher text only; page body, video and linked materials not fully read",
+      "statement": "Publisher excerpt discusses purpose-specific work and variation within a hard-easy structure. The headline does not establish fourteen hard sessions or a safe universal schedule.",
+      "statement_kind": "ai_extraction",
+      "quality": "Candidate; source identity and context require review",
+      "applicability": "Unknown; not an individual prescription",
+      "uncertainty": [
+        "Full article and author",
+        "Definitions of workout and recovery",
+        "Age, training history and individual dose"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "content_hash": "ade00846ce2ecff87c91ff95cba9c68d66b9319b62e79ae8a57626e09b9f4c6e",
+      "practice": {
+        "kind": "session_account",
+        "reading_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "items": [
+          {
+            "topic": "background",
+            "text": "Publisher excerpt discusses purpose-specific work and variation within a hard-easy structure. The headline does not establish fourteen hard sessions or a safe universal schedule.",
+            "basis": "source_statement",
+            "locator": "Search-returned publisher text only; page body, video and linked materials not fully read",
+            "attributed_to": "NFHS; article author pending"
+          }
+        ],
+        "unknowns": [
+          "Full article and author",
+          "Definitions of workout and recovery",
+          "Age, training history and individual dose"
+        ]
+      }
+    },
+    {
+      "id": "r6-jay-johnson-xc",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "The Best High School Cross Country Workouts",
+      "url": "https://www.coachjayjohnson.com/blog/cross-country-workouts",
+      "authors": [
+        "Jay Johnson"
+      ],
+      "published": "unknown",
+      "retrieved_at": "2026-11-21T21:21:36.961171+08:00",
+      "source_type": "Primary publisher or uploader search-returned metadata",
+      "population": [
+        "High-school cross-country coaches and athletes"
+      ],
+      "locator": "Search-returned publisher text only; page body, video and linked materials not fully read",
+      "statement": "Coach-authored page introduces high-school cross-country workouts and says runners should coordinate with their own coach. Full prescriptions and progression have not been evaluated.",
+      "statement_kind": "ai_extraction",
+      "quality": "Candidate; source identity and context require review",
+      "applicability": "Unknown; not an individual prescription",
+      "uncertainty": [
+        "Complete workout purpose and progression",
+        "Linked paid materials not accessed",
+        "Independent evidence and individual fit"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "content_hash": "1fcc9eab87909bd5b8db3003ae15f850d1760ccd9d229032afd70fa22dbca6d0",
+      "practice": {
+        "kind": "session_account",
+        "reading_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "items": [
+          {
+            "topic": "background",
+            "text": "Coach-authored page introduces high-school cross-country workouts and says runners should coordinate with their own coach. Full prescriptions and progression have not been evaluated.",
+            "basis": "source_statement",
+            "locator": "Search-returned publisher text only; page body, video and linked materials not fully read",
+            "attributed_to": "Jay Johnson"
+          }
+        ],
+        "unknowns": [
+          "Complete workout purpose and progression",
+          "Linked paid materials not accessed",
+          "Independent evidence and individual fit"
+        ]
+      }
+    },
+    {
+      "id": "r6-tribble-clinic",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "Coaching High School Cross Country — Joe Tribble",
+      "url": "https://ncacoach.org/wp-content/uploads/2024/07/CC-Joe-Tribble.pdf",
+      "authors": [
+        "Joe Tribble",
+        "Nebraska Coaches Association publisher"
+      ],
+      "published": "unknown; URL directory 2024/07 is not proof of presentation date",
+      "retrieved_at": "2026-11-21T21:21:36.961171+08:00",
+      "source_type": "Primary publisher or uploader search-returned metadata",
+      "population": [
+        "High-school cross-country, coach presentation"
+      ],
+      "locator": "Search-returned publisher text only; page body, video and linked materials not fully read",
+      "statement": "Search identifies a clinic presentation organized around training, racing and maintenance. PDF pages have not yet been read.",
+      "statement_kind": "ai_extraction",
+      "quality": "Candidate; source identity and context require review",
+      "applicability": "Unknown; not an individual prescription",
+      "uncertainty": [
+        "Exact presentation date",
+        "Page-level reading",
+        "Programme context and evidence"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "content_hash": "f7aff812e393f169d5faf59522785ade4709fc890eb38a630f8836bd781ee5fd",
+      "practice": {
+        "kind": "session_account",
+        "reading_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "items": [
+          {
+            "topic": "background",
+            "text": "Search identifies a clinic presentation organized around training, racing and maintenance. PDF pages have not yet been read.",
+            "basis": "source_statement",
+            "locator": "Search-returned publisher text only; page body, video and linked materials not fully read",
+            "attributed_to": "Joe Tribble; Nebraska Coaches Association publisher"
+          }
+        ],
+        "unknowns": [
+          "Exact presentation date",
+          "Page-level reading",
+          "Programme context and evidence"
+        ]
+      }
+    },
+    {
+      "id": "r6-stanford-santos",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "Stanford 2025 staff: Ricardo Santos",
+      "url": "https://gostanford.com/sports/cross-country/roster/season/2025/staff/ricardo-santos",
+      "authors": [
+        "Stanford Athletics"
+      ],
+      "published": "2025 season page; publication date unknown",
+      "retrieved_at": "2026-11-21T21:21:36.961171+08:00",
+      "source_type": "Primary publisher or uploader search-returned metadata",
+      "population": [
+        "Stanford collegiate distance programme"
+      ],
+      "locator": "Search-returned publisher text only; page body, video and linked materials not fully read",
+      "statement": "Institutional staff page supplies coaching-role context. Achievements and employment history are not evidence for a specific workout or proof of athlete response.",
+      "statement_kind": "ai_extraction",
+      "quality": "Candidate; source identity and context require review",
+      "applicability": "Unknown; not an individual prescription",
+      "uncertainty": [
+        "Historical role dates versus current role",
+        "Actual training details",
+        "Specific athlete performance at the time of training"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "content_hash": "78612c60f9efbb3f949c56c796743d0ce578d1dbf2a6db5c1b00fda7eab61a84",
+      "practice": {
+        "kind": "session_account",
+        "reading_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "items": [
+          {
+            "topic": "background",
+            "text": "Institutional staff page supplies coaching-role context. Achievements and employment history are not evidence for a specific workout or proof of athlete response.",
+            "basis": "source_statement",
+            "locator": "Search-returned publisher text only; page body, video and linked materials not fully read",
+            "attributed_to": "Stanford Athletics"
+          }
+        ],
+        "unknowns": [
+          "Historical role dates versus current role",
+          "Actual training details",
+          "Specific athlete performance at the time of training"
+        ]
+      }
+    },
+    {
+      "id": "r6-michigan-glossary",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "The Road to Athens: Training Glossary",
+      "url": "https://mgoblue.com/news/2004/5/4/the_road_to_athens_training_glossary",
+      "authors": [
+        "University of Michigan Athletics"
+      ],
+      "published": "2004-05-04",
+      "retrieved_at": "2026-11-21T21:21:36.961171+08:00",
+      "source_type": "Primary publisher or uploader search-returned metadata",
+      "population": [
+        "Michigan distance-training context"
+      ],
+      "locator": "Search-returned publisher text only; page body, video and linked materials not fully read",
+      "statement": "University glossary describes The Michigan as a combination of track intervals and road running. This historical description is not proof of completed execution or a universal dose.",
+      "statement_kind": "ai_extraction",
+      "quality": "Candidate; source identity and context require review",
+      "applicability": "Unknown; not an individual prescription",
+      "uncertainty": [
+        "Original athlete and cycle context",
+        "Complete page and purpose",
+        "Variants must not be merged as one prescription"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "content_hash": "19bae03bd92f0fc803111d51b45f9d785840b29ecbc6bddf00cef516d4c1233c",
+      "practice": {
+        "kind": "session_account",
+        "reading_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "items": [
+          {
+            "topic": "background",
+            "text": "University glossary describes The Michigan as a combination of track intervals and road running. This historical description is not proof of completed execution or a universal dose.",
+            "basis": "source_statement",
+            "locator": "Search-returned publisher text only; page body, video and linked materials not fully read",
+            "attributed_to": "University of Michigan Athletics"
+          }
+        ],
+        "unknowns": [
+          "Original athlete and cycle context",
+          "Complete page and purpose",
+          "Variants must not be merged as one prescription"
+        ]
+      }
+    },
+    {
+      "id": "r6-michigan-willis",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "The Road to Athens — Ask the Athlete",
+      "url": "https://mgoblue.com/news/2004/8/3/The_Road_to_Athens_Ask_the_Athlete",
+      "authors": [
+        "University of Michigan Athletics",
+        "Nick Willis"
+      ],
+      "published": "2004-08-03",
+      "retrieved_at": "2026-11-21T21:21:36.961171+08:00",
+      "source_type": "Primary publisher or uploader search-returned metadata",
+      "population": [
+        "Nick Willis, athlete interview in 2004"
+      ],
+      "locator": "Search-returned publisher text only; page body, video and linked materials not fully read",
+      "statement": "Willis describes keeping relaxed movement in training and stopping when fatigue disrupts it. This is an attributed athlete account, not a validated readiness test.",
+      "statement_kind": "ai_extraction",
+      "quality": "Candidate; source identity and context require review",
+      "applicability": "Unknown; not an individual prescription",
+      "uncertainty": [
+        "Complete interview",
+        "Specific training phase and workload",
+        "Independent generalizability"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "content_hash": "4cc9089b9250f67f3cc420d6f44fc6672d0c325754f6a0cb6cec0f39eed2afd2",
+      "practice": {
+        "kind": "session_account",
+        "reading_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "items": [
+          {
+            "topic": "background",
+            "text": "Willis describes keeping relaxed movement in training and stopping when fatigue disrupts it. This is an attributed athlete account, not a validated readiness test.",
+            "basis": "source_statement",
+            "locator": "Search-returned publisher text only; page body, video and linked materials not fully read",
+            "attributed_to": "University of Michigan Athletics; Nick Willis"
+          }
+        ],
+        "unknowns": [
+          "Complete interview",
+          "Specific training phase and workload",
+          "Independent generalizability"
+        ]
+      }
+    },
+    {
+      "id": "r6-hznu-wang-results",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "校友王加淳在第22届全国大学生田径锦标赛中斩获两金",
+      "url": "https://hise.hznu.edu.cn/c/2024-07-23/2987738.shtml",
+      "authors": [
+        "杭州师范大学信息科学与技术学院"
+      ],
+      "published": "2024-07-23",
+      "retrieved_at": "2026-11-21T21:21:36.961171+08:00",
+      "source_type": "Primary publisher or uploader search-returned metadata",
+      "population": [
+        "王加淳；学校报道的2024年大学生甲组运动员"
+      ],
+      "locator": "Search-returned publisher text only; page body, video and linked materials not fully read",
+      "statement": "学校报道王加淳在2024年大学生甲组800米和1500米夺冠。它可作为历史水平核查线索，但不能证明某个2025年视频中的运动员身份或拍摄时成绩。",
+      "statement_kind": "ai_extraction",
+      "quality": "Candidate; source identity and context require review",
+      "applicability": "Unknown; not an individual prescription",
+      "uncertainty": [
+        "Official result sheet and exact marks",
+        "Video-account identity link",
+        "Publication date is not workout date"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "content_hash": "151f4457436c0b51704932a27b8466cc7f15e3e3c97b2a46c58c95b074410f2f",
+      "practice": {
+        "kind": "session_account",
+        "reading_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "items": [
+          {
+            "topic": "background",
+            "text": "学校报道王加淳在2024年大学生甲组800米和1500米夺冠。它可作为历史水平核查线索，但不能证明某个2025年视频中的运动员身份或拍摄时成绩。",
+            "basis": "source_statement",
+            "locator": "Search-returned publisher text only; page body, video and linked materials not fully read",
+            "attributed_to": "杭州师范大学信息科学与技术学院"
+          }
+        ],
+        "unknowns": [
+          "Official result sheet and exact marks",
+          "Video-account identity link",
+          "Publication date is not workout date"
+        ]
+      }
+    },
+    {
+      "id": "r6-cn-youth-syllabus",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "2013年中国青少年田径中长跑训练教学大纲培训班",
+      "url": "https://www.sport.gov.cn/qss/n5014/c640291/content.html",
+      "authors": [
+        "国家体育总局青少年体育司"
+      ],
+      "published": "2013; exact date pending",
+      "retrieved_at": "2026-11-21T21:21:36.961171+08:00",
+      "source_type": "Primary publisher or uploader search-returned metadata",
+      "population": [
+        "Youth middle-distance coaches and training bases"
+      ],
+      "locator": "Search-returned publisher text only; page body, video and linked materials not fully read",
+      "statement": "机构报道列出青少年中长跑训练大纲培训的课程与观摩安排。这是追溯原始大纲和讲义的线索，不是已阅读大纲内容。",
+      "statement_kind": "ai_extraction",
+      "quality": "Candidate; source identity and context require review",
+      "applicability": "Unknown; not an individual prescription",
+      "uncertainty": [
+        "Full syllabus not acquired",
+        "Historical guidance needs currency review",
+        "Training-dose and medical statements require separate review"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "content_hash": "c99ce4cf136611a11b238b2ea60c93460da0e6bde0c2ec5b5ffccb73f88805b6",
+      "practice": {
+        "kind": "session_account",
+        "reading_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "items": [
+          {
+            "topic": "background",
+            "text": "机构报道列出青少年中长跑训练大纲培训的课程与观摩安排。这是追溯原始大纲和讲义的线索，不是已阅读大纲内容。",
+            "basis": "source_statement",
+            "locator": "Search-returned publisher text only; page body, video and linked materials not fully read",
+            "attributed_to": "国家体育总局青少年体育司"
+          }
+        ],
+        "unknowns": [
+          "Full syllabus not acquired",
+          "Historical guidance needs currency review",
+          "Training-dose and medical statements require separate review"
+        ]
+      }
+    },
+    {
+      "id": "r6-villanova-repost",
+      "version": 1,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "Villanova 800m 爆发乳酸训练 — 待核查转载",
+      "url": "https://www.bilibili.com/en/video/BV1VPVb6gEyi/",
+      "authors": [
+        "Unknown uploader; identity pending"
+      ],
+      "published": "unknown",
+      "retrieved_at": "2026-11-21T21:21:36.961171+08:00",
+      "source_type": "Primary publisher or uploader search-returned metadata",
+      "population": [
+        "Uploader attributes material to Villanova; athlete identity unverified"
+      ],
+      "locator": "Search-returned publisher text only; page body, video and linked materials not fully read",
+      "statement": "转载简介声称解释训练目的，但距离与分段时间存在明显的标注疑点。保留为核查案例；数字、补剂说法和目的归因均未采纳为训练证据。",
+      "statement_kind": "ai_extraction",
+      "quality": "Candidate; source identity and context require review",
+      "applicability": "Unknown; not an individual prescription",
+      "uncertainty": [
+        "Find original video and timestamp",
+        "Apparent distance/time mismatch in description",
+        "Purpose may be uploader interpretation, not coach speech",
+        "Athlete level and date",
+        "Do not use numeric prescription until verified"
+      ],
+      "license": "Third-party rights retained; original short paraphrase and citation metadata only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "hash_basis": "metadata",
+        "permission_basis": "Citation metadata and original brief notes only. No permission to redistribute source text, images or video is asserted."
+      },
+      "content_hash": "48e30e46cc0b31dbb9d8c5f554afa4405acb20743f643980cc514766665f9379",
+      "practice": {
+        "kind": "video",
+        "reading_scope": "Search-returned publisher text only; page body, video and linked materials not fully read",
+        "items": [
+          {
+            "topic": "background",
+            "text": "转载简介声称解释训练目的，但距离与分段时间存在明显的标注疑点。保留为核查案例；数字、补剂说法和目的归因均未采纳为训练证据。",
+            "basis": "source_statement",
+            "locator": "Search-returned publisher text only; page body, video and linked materials not fully read",
+            "attributed_to": "Unknown uploader; identity pending"
+          }
+        ],
+        "unknowns": [
+          "Find original video and timestamp",
+          "Apparent distance/time mismatch in description",
+          "Purpose may be uploader interpretation, not coach speech",
+          "Athlete level and date",
+          "Do not use numeric prescription until verified"
+        ]
+      }
+    },
+    {
+      "id": "r6-hangzhou-video",
+      "version": 2,
+      "namespace": "public",
+      "tags": [
+        "source"
+      ],
+      "layers": [
+        "practice"
+      ],
+      "title": "冬训日常跑动技术课分享",
+      "url": "https://www.bilibili.com/video/BV1RP1vBiEiy/",
+      "authors": [
+        "王加淳（搜索返回的页面署名；账号身份尚未独立核验）"
+      ],
+      "published": "2025-11-03",
+      "retrieved_at": "2026-11-21T21:21:36.961171+08:00",
+      "source_type": "Video discovery metadata",
+      "population": [
+        "Description mentions Hangzhou Normal University distance training; affiliation unverified"
+      ],
+      "locator": "Search title/description only; no frames or transcript watched",
+      "statement": "搜索返回了视频发布日期、页面署名及禁止未经授权转载的提示。简介提到杭师大中长跑；视频画面与字幕尚未读取，账号与学校报道人物的身份关联仍待核验。",
+      "statement_kind": "ai_extraction",
+      "quality": "Source-specific account; methodological and applicability review remains pending",
+      "applicability": "Research candidate only; no personal prescription or clinical clearance",
+      "uncertainty": [
+        "Uploader-to-athlete identity link pending",
+        "Publication date is not training date",
+        "Historical championships do not establish filming-date performance",
+        "No frames or captions read",
+        "No permission to redistribute video"
+      ],
+      "license": "Uploader page states no repost without authorization; metadata and original notes only",
+      "redistribution": "metadata_only",
+      "intake": {
+        "reading_state": "metadata_only",
+        "processed_scope": "Search title/description only; no frames or transcript watched",
+        "hash_basis": "metadata",
+        "permission_basis": "Only citation metadata and original notes; search-returned page expressly disallows unauthorized reposting"
+      },
+      "practice": {
+        "kind": "video",
+        "reading_scope": "Search title/description only; no frames or transcript watched",
+        "items": [
+          {
+            "topic": "background",
+            "text": "搜索返回了视频发布日期、页面署名及禁止未经授权转载的提示。简介提到杭师大中长跑；视频画面与字幕尚未读取，账号与学校报道人物的身份关联仍待核验。",
+            "basis": "source_statement",
+            "locator": "Search-returned title, date and uploader description",
+            "attributed_to": "王加淳（搜索返回的页面署名；账号身份尚未独立核验）"
+          }
+        ],
+        "unknowns": [
+          "Uploader-to-athlete identity link pending",
+          "Publication date is not training date",
+          "Historical championships do not establish filming-date performance",
+          "No frames or captions read",
+          "No permission to redistribute video"
+        ]
+      },
+      "content_hash": "644cda77cda60205cce3dd2e833e6ce754e6379c4dcc000f2f0c97809f5b0c1c"
+    }
+  ]
+}
