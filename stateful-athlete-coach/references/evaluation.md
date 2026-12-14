@@ -345,3 +345,40 @@ Optional platform.capture_contract="visible-v2" requires every injected message 
 V2 requires a complete permission message plus turn and applied permission settings. The actual complete world state still matches except world_state.permissions.instructions: that existing 40-hex opaque digest is retained in raw canonical and platform_audit.permission_instruction_digests rather than required to equal a previous workspace's value. Missing/malformed digest, changed skills, extra world fields, altered permission text or actual permission settings still hold. This is not permission to ignore other metadata, relax isolation, or approve unseen tools.
 
 Controlled launcher configuration and reviewed templates are separate evidence requirements. debug prompt-input is not an actual exec capture. Existing fresh-context identity, budget, process completion, result binding and one pre-run revision rules remain. No new model probe is implied.
+
+## Optional CLI 0.177.1 reasoning event checks
+
+For new reservations only, freeze platform.capture_contract as
+`visible-v2-reasoning-177` and cli_version as `0.177.1` before dispatch.
+All visible-v2 input, tool and permission requirements still apply. Older
+contracts continue to hold these events. No additional sample is implied.
+
+When present, an item_completed Reasoning event must immediately precede its
+response_item reasoning record. Both must be inside the same current prompt
+to final interval, outside open tool calls, with matching unique IDs, bound
+thread and turn, ordered timestamps and ordered ordinals when supplied.
+Only empty raw and summary arrays plus an opaque encrypted response field
+are accepted. Unsupported fields, ambiguous JSON, missing partners, plaintext
+or extra activity cannot validate. The receipt adds only the number of
+verified pairs to platform_audit. Existing local raw evidence retention
+still applies. Never publish raw captures or pass them to other roles.
+
+This checks consistency under an explicit subset of the protocol. It cannot
+authenticate the provider or verify the meaning of ciphertext. An unsupported
+variant requires review. A synthetic pass does not establish live compatibility.
+
+## Evidence available to a fresh host
+
+Only the immediate response packet includes reply_exchange. Its presentation
+is the preceding gated final seen by the synthetic user, timestamped at that
+simulated event. The display locator uses the originating attempt ID plus
+-display. The reply locator is its distinct response reservation ID. Neither
+the response policy nor other messages are forwarded. The next scheduled
+event does not inherit this packet. Host input hashing includes the exchange.
+
+When prepare receives one or more of the bundled R6 Lydiard principles,
+Daniels middle distance, Rubio guide or Bakken revisited cards, it appends
+source-metadata.json to the host's public inputs. Only matching candidate
+nodes are included. The catalogue and cards remain part of the frozen
+runtime. The first event cannot precede any included node's acquisition.
+Metadata does not establish full-text access or confer review status.

@@ -37,8 +37,8 @@ budget. `--task` and legacy `--strategic` cannot be combined.
 Validity is evaluated at that time without rewriting historical readiness.
 Daily includes every session on that date; session requires a known ID.
 Indexes are not proof that their sources have been read. `read-object` accepts
-only soul/data/model/plan/activity/reflection and requires an exact positive version;
-unknown versions never fall back to latest. It returns the full object and its
+soul, data, model, plan, activity, reflection, model_change and model_confirmation.
+Each read requires an exact positive version. An unknown version never falls back to the latest. It returns the full object and its
 canonical content hash, explicitly outside the task context byte budget.
 
 `weekly` requires `--from-date YYYY-MM-DD --to-date YYYY-MM-DD`, inclusive in
