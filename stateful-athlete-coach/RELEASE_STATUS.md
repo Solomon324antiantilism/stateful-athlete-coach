@@ -1,11 +1,16 @@
-# Experimental source status
+# Stateful Athlete Coach 1.0.0
 
-Distribution candidate: `1.0.0-experimental.1`, prepared 2026-12-12 from runtime baseline `3cd62ee`. Runtime version remains 1.0.0; the candidate label is not stable coaching acceptance.
+这份 Skill 用于维护训练记录、阶段计划、个体训练模型和资料索引。Python 工具负责校验、保存和查询。训练判断由宿主 AI 完成，具体安排由使用者决定。
 
-P6 remains hold, zero of six real pilot runs. Capture and content preflight blockers remain unresolved. No coaching, longitudinal or safety score is claimed. New independent role review was not performed during open-source preparation.
+## 使用范围
 
-R6/R7 is bundled as source indexes, original short notes and historical summaries with original reading/rights/uncertainty limits. See [third-party scope](THIRD_PARTY_NOTICES.md). All examples are synthetic.
+- 运行环境需要 Python 3.10+ 和 SQLite FTS5。软件包附带虚构数据示例。宿主发现和授权方式取决于所用平台。
+- 训练数据请放在 Skill 之外的私人工作区。SQLite 文件没有内置加密，宿主可能向其服务发送读取的内容。更正会保留历史，删除本地工作区、备份和宿主记录需要分别处理。
+- 资料检索可向 Crossref 发送公开查询。请勿在查询或问题报告中包含私人信息。
+- 随包保留 R6/R7 的来源索引、原创短笔记和研究摘要。原有阅读范围、适用性限制和[第三方权利声明](THIRD_PARTY_NOTICES.md)继续有效。
 
-Keep private workspaces outside the Skill and public repository. The host AI may receive data it reads; local SQLite does not imply offline AI or encrypted storage. Explicit research sends reviewed public queries to Crossref. Never include private details in queries or support reports. Corrections retain history; deleting a workspace, backups and host-side records requires separate user-controlled actions.
+## 验证范围
 
-Requirements: Python 3.10+ and SQLite FTS5. This preparation checked Windows/Python 3.12.14/SQLite 3.53.1 only. Other IANA zones beyond UTC/modern Asia/Shanghai need system timezone data. Live host discovery and cross-platform compatibility remain unverified.
+本版本的发布范围是训练管理软件。教练行为评估尚未通过，六周试跑完成 0/6。没有长期指导表现、训练效果或安全性评分。使用者应独立核实建议，按实际情况决定是否采纳。
+
+[完整验证说明](https://github.com/Solomon324antiantilism/stateful-athlete-coach/blob/v1.0.0/VALIDATION.md)

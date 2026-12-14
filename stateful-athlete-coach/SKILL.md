@@ -5,9 +5,9 @@ description: Maintain an athlete's persistent training model, current phase plan
 
 # Stateful Athlete Coach
 
-Experimental distribution: read [release status](RELEASE_STATUS.md) and
-[third-party scope](THIRD_PARTY_NOTICES.md). P6 remains hold with 0/6 real pilot
-runs; installing this Skill is not validated coaching behavior.
+Read the [usage and validation scope](RELEASE_STATUS.md) and
+[third-party notices](THIRD_PARTY_NOTICES.md) before using this Skill.
+Keep software checks separate from judgments about coaching outcomes.
 
 Use an explicit private athlete workspace outside this skill directory. Do not
 infer that a demonstration athlete is the user. All example athlete data and

@@ -2,7 +2,7 @@
 
 Original project code, instructions, synthetic examples and original research notes are MIT. External works retain their own rights. MIT does not license external articles, books, training manuals, photographs, video, transcripts or publisher full text.
 
-The first experimental edition retains R6/R7. The knowledge directory contains 114 files and 110 source-version entries across 96 source identities, including two historical seed entries. Exact paths, hashes, titles, URLs and rights declarations are in [THIRD_PARTY_INVENTORY.json](THIRD_PARTY_INVENTORY.json); authors and reading scopes remain in the linked node records. Counts describe inventory, not quality or permission approval.
+This edition retains R6/R7. The knowledge directory contains 114 files and 110 source-version entries across 96 source identities, including two historical seed entries. Exact paths, hashes, titles, URLs and rights declarations are in [THIRD_PARTY_INVENTORY.json](THIRD_PARTY_INVENTORY.json); authors and reading scopes remain in the linked node records. Counts describe inventory, not quality or permission approval.
 
 All inventoried nodes declare `redistribution: metadata_only`. Their distributed content consists of bibliographic metadata and brief original notes, not copied source works. Some source cards point to PDFs or videos; links do not embed those works or authorize their reproduction. The Hangzhou video entry retains the uploader's no-repost warning; no video, frames or captions are included.
 
