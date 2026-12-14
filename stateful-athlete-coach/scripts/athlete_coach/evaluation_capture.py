@@ -9,7 +9,11 @@ import re
 from datetime import datetime, timezone
 
 from .schema import ValidationError, timestamp
-from .evaluation_tools import inspect_tools, normalize_newlines
+from .evaluation_tools import inspect_tools, normalize_newlines, literal_json
+
+
+REASONING_CONTRACT='visible-v2-reasoning-177'
+VISIBLE_CONTRACTS=('visible-v2',REASONING_CONTRACT)
 
 
 def sha(text):
@@ -36,6 +40,8 @@ def platform_template(platform,key,workspace,default):
 
 
 def validate_platform(platform):
+    if platform.get('capture_contract')==REASONING_CONTRACT and platform['cli_version']!='0.177.1':
+        raise ValidationError('reasoning contract requires CLI 0.177.1')
     world=platform_template(platform,'world_state_template','reviewed-workspace',{'agents_md':{}})
     settings=platform_template(platform,'turn_settings_template','reviewed-workspace',{'model':platform['model']})
     if world.get('agents_md')!={} or settings.get('model')!=platform['model'] or settings.get('summary') not in (None,'none'):
@@ -48,7 +54,7 @@ def validate_platform(platform):
             raise ValidationError('platform turn and applied settings contradict each other')
 
 
-    if platform.get('capture_contract')=='visible-v2':
+    if platform.get('capture_contract') in VISIBLE_CONTRACTS:
         templates=[m.get('text_template') for m in platform['injected_messages']]
         if any(not isinstance(t,str) or sha(t)!=m['sha256'] for t,m in zip(templates,platform['injected_messages'])):
             raise ValidationError('visible-v2 requires complete hash-bound message templates')
@@ -109,7 +115,7 @@ def opaque_permission_digest(value):
 
 
 def matches_world(platform,actual,expected):
-    if platform.get('capture_contract')!='visible-v2': return actual==expected
+    if platform.get('capture_contract') not in VISIBLE_CONTRACTS: return actual==expected
     permissions=actual.get('permissions')
     if not isinstance(permissions,dict) or not opaque_permission_digest(permissions.get('instructions')):
         return False
@@ -148,13 +154,110 @@ def collect_tool_trace(records):
     return trace,findings
 
 
-def inspect_capture(platform,role_input,context_id,provider,stdout,completion,tool_files=None):
+def unsigned_64(value):
+    return type(value) is int and 0<=value<2**64
+
+
+def reasoning_envelope(row,kind):
+    if row.get('type')!=kind or set(row)-{'timestamp','ordinal','type','payload','metadata'}:
+        return False
+    stamp=row.get('timestamp')
+    if not isinstance(stamp,str) or not re.fullmatch(r'\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d\.\d{3}Z',stamp):
+        return False
     try:
-        records=[json.loads(line) for line in provider.decode('utf-8-sig').splitlines() if line.strip()]
-        output=[json.loads(line) for line in stdout.decode('utf-8-sig').splitlines() if line.strip()]
-        ended=json.loads(completion.decode('utf-8-sig'))
+        timestamp(stamp)
+    except ValidationError:
+        return False
+    if 'ordinal' in row and not unsigned_64(row['ordinal']): return False
+    if 'metadata' not in row: return True
+    meta=row['metadata']
+    if kind!='response_item' or not isinstance(meta,dict): return False
+    # CLI 0.177.1 emits this legacy Bool even for server items. Never coerce 0.
+    if meta.get('client_authored',False) is not False: return False
+    sequence_fields={'sampled_through_sequence','history_sequence'}
+    return (not set(meta)-sequence_fields-{'client_authored'}
+            and all(unsigned_64(meta[key]) for key in sequence_fields.intersection(meta)))
+
+
+def reasoning_response(payload,ident,turn_id):
+    extra='internal_chat_message_metadata_passthrough'
+    if set(payload)-{'type','summary','id','encrypted_content',extra}: return False
+    if (payload.get('type')!='reasoning' or payload.get('id')!=ident
+            or payload.get('summary')!=[]): return False
+    opaque=payload.get('encrypted_content')
+    if not isinstance(opaque,str) or not re.fullmatch(r'[a-zA-Z0-9_+/=-]+',opaque): return False
+    meta=payload.get(extra,{})
+    if not isinstance(meta,dict) or set(meta)-{'turn_id','create_time'}: return False
+    created=meta.get('create_time',0)
+    return (meta.get('turn_id',turn_id)==turn_id and type(created) in (int,float)
+            and 0<=created<2**63)
+
+
+def other_item_ids(records,positions):
+    paired=set(positions)
+    for index,row in enumerate(records):
+        if index in paired: continue
+        payload=row['payload']
+        for obj in (payload,payload.get('item')):
+            if isinstance(obj,dict):
+                for field in ('id','call_id'):
+                    if isinstance(obj.get(field),str): yield obj[field]
+
+
+def reasoning_pairs_valid(records,positions,context_id,*,turn_id,prompt_at,final_at,commands,window):
+    """Only adjacent, empty-text completion/response pairs in the current work interval."""
+    if len(positions)%2: return False
+    seen=set(other_item_ids(records,positions))
+    lower,upper=window
+    previous_completed=lower
+    previous_ordinal=-1
+    previous_stamp=''
+    for start,end in zip(positions[::2],positions[1::2]):
+        if end!=start+1 or not prompt_at<start<end<final_at: return False
+        if any(c['call_position']<start<c['result_position'] for c in commands): return False
+        left,right=records[start],records[end]
+        if not reasoning_envelope(left,'event_msg') or not reasoning_envelope(right,'response_item'):
+            return False
+        for row in (left,right):
+            recorded=round(timestamp(row['timestamp']).timestamp()*1000)
+            if row['timestamp']<previous_stamp or not lower<=recorded<=upper: return False
+            previous_stamp=row['timestamp']
+            if 'ordinal' in row:
+                if row['ordinal']<=previous_ordinal: return False
+                previous_ordinal=row['ordinal']
+        event=left['payload']
+        if (set(event)-{'type','thread_id','turn_id','item','completed_at_ms','started_at_ms'}
+                or event.get('type')!='item_completed' or event.get('thread_id')!=context_id
+                or event.get('turn_id')!=turn_id): return False
+        completed=event.get('completed_at_ms')
+        started=event.get('started_at_ms',previous_completed)
+        if not unsigned_64(completed) or not unsigned_64(started) or not previous_completed<=started<=completed<=upper: return False
+        if completed>round(timestamp(left['timestamp']).timestamp()*1000): return False
+        previous_completed=completed
+        item=event.get('item')
+        if not isinstance(item,dict): return False
+        ident=item.get('id')
+        if (not isinstance(ident,str) or not re.fullmatch(r'[A-Za-z0-9_-]{1,256}',ident)
+                or ident in seen or item!=dict(type='Reasoning',id=ident,summary_text=[],raw_content=[])):
+            return False
+        seen.add(ident)
+        if not reasoning_response(right['payload'],ident,turn_id): return False
+    return True
+
+
+def inspect_capture(platform,role_input,context_id,provider,stdout,completion,tool_files=None):
+    paired=platform.get('capture_contract')==REASONING_CONTRACT
+    parse=literal_json if paired else json.loads
+    try:
+        records=[parse(line) for line in provider.decode('utf-8-sig').splitlines() if line.strip()]
+        output=[parse(line) for line in stdout.decode('utf-8-sig').splitlines() if line.strip()]
+        ended=parse(completion.decode('utf-8-sig'))
     except RecursionError as exc:
         raise ValidationError('provider JSON exceeds supported nesting depth') from exc
+    except ValueError:
+        if not paired: raise
+        return dict(findings=['invalid or ambiguous capture JSON'],final=None,usage=None,tool_trace=[])
+    reasoning_positions=[]
     findings=[]
     def require(condition,reason):
         if not condition: findings.append(reason)
@@ -187,6 +290,8 @@ def inspect_capture(platform,role_input,context_id,provider,stdout,completion,to
                     findings.append('unverifiable message content'); continue
                 messages.append((payload.get('role'),''.join(c['text'] for c in content),payload.get('phase')))
                 message_positions.append(position)
+            elif paired and payload.get('type')=='reasoning':
+                reasoning_positions.append(position)
             elif payload.get('type')=='additional_tools':
                 tool_sets.append(payload.get('tools'))
             elif payload.get('type') in ('custom_tool_call','custom_tool_call_output') and isinstance(payload.get('call_id'),str) and payload['call_id'] in scoped['accepted']:
@@ -206,7 +311,9 @@ def inspect_capture(platform,role_input,context_id,provider,stdout,completion,to
             elif event=='thread_settings_applied': applied_settings.append((position,payload))
             elif event=='item_completed':
                 item=payload.get('item')
-                if not isinstance(item,dict) or item.get('type') not in ('UserMessage','AgentMessage'):
+                if paired and isinstance(item,dict) and item.get('type')=='Reasoning':
+                    reasoning_positions.append(position)
+                elif not isinstance(item,dict) or item.get('type') not in ('UserMessage','AgentMessage'):
                     findings.append('unsupported tool or hidden activity in provider completion event')
                 else: completed_items.append(item)
             elif event not in ('token_count',):
@@ -240,7 +347,7 @@ def inspect_capture(platform,role_input,context_id,provider,stdout,completion,to
         require(records[-1].get('type')=='event_msg' and records[-1]['payload'].get('type')=='task_complete',
                 'records continue beyond the captured completion')
     expected=[(m['role'],sha(m['text_template'].replace('{workspace}',role_input['workspace']))
-               if platform.get('capture_contract')=='visible-v2' else m['sha256'])
+               if platform.get('capture_contract') in VISIBLE_CONTRACTS else m['sha256'])
               for m in platform['injected_messages']]
     expected.extend([('user',sha(platform['environment_template'].replace('{workspace}',role_input['workspace']))),
                      ('user',sha(role_input['prompt']))])
@@ -252,6 +359,9 @@ def inspect_capture(platform,role_input,context_id,provider,stdout,completion,to
     answers=[text for role,text,phase in messages if role=='assistant' and phase=='final_answer']
     require(len(answers)==1,'one actual final assistant message required')
     final=answers[0] if len(answers)==1 else None
+    audit={}
+    if platform.get('capture_contract') in VISIBLE_CONTRACTS:
+        audit['permission_instruction_digests']=[permission_digest(w['state']) for w in worlds]
     if len(turns)==len(starts)==len(finishes)==len(answers)==1 and len(message_positions)>=len(expected):
         start_at=next(i for i,row in enumerate(records) if row['payload'] is starts[0])
         turn_at=next(i for i,row in enumerate(records) if row['payload'] is turns[0])
@@ -262,6 +372,17 @@ def inspect_capture(platform,role_input,context_id,provider,stdout,completion,to
         require(all(turn_at<position<message_positions[len(expected)-1] for position,payload in applied_settings),
                 'applied settings occur outside context-to-prompt initialization interval')
         previous_result=message_positions[len(expected)-1]
+        if paired:
+            # Integer task times have one-second precision, item times are milliseconds.
+            finish=finishes[0]['completed_at']
+            window=(round(provider_time(starts[0]['started_at']).timestamp()*1000),
+                    round(provider_time(finish).timestamp()*1000)+(999 if type(finish) is int else 0))
+            if reasoning_pairs_valid(records,reasoning_positions,context_id,turn_id=turn_id,
+                                     prompt_at=previous_result,final_at=final_at,
+                                     commands=scoped['commands'],window=window):
+                audit['reasoning_pairs']=len(reasoning_positions)//2
+            else:
+                findings.append('unverified reasoning event pair')
         for command in scoped['commands']:
             require(previous_result<command['call_position']<command['result_position']<final_at,
                     'tool lifecycle is outside current work or overlaps another call')
@@ -315,7 +436,6 @@ def inspect_capture(platform,role_input,context_id,provider,stdout,completion,to
              if len(starts)==len(finishes)==1 else None)
     return dict(findings=findings,final=final,usage=completed[0].get('usage') if len(completed)==1 else None,
                 elapsed_seconds=elapsed,
-                platform_audit=({'permission_instruction_digests':[permission_digest(w['state']) for w in worlds]}
-                                if platform.get('capture_contract')=='visible-v2' else {}),
+                platform_audit=audit,
                 tool_trace=tool_trace,reads=scoped['reads'],operations=scoped['operations'],
                 created_requests=scoped['created_requests'],writes=scoped['writes'])

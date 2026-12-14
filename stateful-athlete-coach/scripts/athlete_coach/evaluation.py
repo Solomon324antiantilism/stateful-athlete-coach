@@ -7,10 +7,11 @@ import stat
 from datetime import datetime, timezone
 
 from .engine import PAYLOADS, Engine
+from .reference_intake import metadata_digest
 from .schema import SCHEMA, HASH, TEXT, TIME, POS, obj, arr, enum, validate, timestamp, ValidationError
 from .store import Conflict, digest, dumps, atomic
-from .evaluation_capture import inspect_capture, validate_platform
-from .evaluation_tools import validate_shell_path, literal_json
+from .evaluation_capture import inspect_capture, validate_platform, VISIBLE_CONTRACTS
+from .evaluation_tools import validate_shell_path, literal_json, read_command
 from .evaluation_assessment import validate_rubric, review_attempt, validate_review_packet, assessment_material, JUDGMENT, validate_judgment, summarize_assessments
 from .evaluation_triage import reserve_batch_review, apply_batch_review, fresh_reviewer, known_contexts, require_provider_context
 from .evaluation_writes import reconcile_writes
@@ -38,7 +39,7 @@ PREPARE=obj(dict(version=ONE,request_id=IDENT,batch_id=IDENT,run_id=IDENT,mode=e
 OPEN=obj(dict(version=ONE,request_id=IDENT,run_id=IDENT,expected_version=POS))
 PLATFORM=obj(dict(session_root=TEXT,cli_version=TEXT,model=TEXT,base_instructions_hash=HASH,additional_tools_hash=HASH,
     injected_messages=arr(obj(dict(role=enum('developer','system'),sha256=HASH),text_template={'type':'string','minLength':1,'maxLength':1_000_000})),environment_template=TEXT),
-    capture_contract=enum('visible-v2'),
+    capture_contract=enum(*VISIBLE_CONTRACTS),
     world_state_template=TEXT,turn_settings_template=TEXT,thread_settings_template=TEXT,launcher_warnings=arr(HASH),
     tool_runtime=obj(dict(shell=FILE),python=FILE))
 BOOTSTRAP=obj(dict(version=ONE,request_id=IDENT,bootstrap={'const':True,'type':'boolean'},
@@ -599,7 +600,43 @@ def response_result(ledger,run,p):
                 response_id=reserved['id'],behavioral_evidence=False)
 
 
-def prepare(ledger,p,files,rubric_bytes=None):
+PILOT_CARD_IDS=('r6-lydiard-principles','r6-daniels-middle','r6-rubio-guide','r6-bakken-revisited')
+
+
+def pilot_card_nodes(sources,contents,first_event):
+    if not sources: return []
+    # Match reviewed bytes even if the caller has staged the card under an alias.
+    root=ROOT/'knowledge'/'r6'
+    cards={safe_path(root/'source-cards'/(key+'.md')).read_bytes():key for key in PILOT_CARD_IDS}
+    names={key+'.md':key for key in PILOT_CARD_IDS}
+    selected={}
+    for source,content in zip(sources,contents):
+        key=cards.get(content)
+        expected=names.get(Path(source['path']).name.casefold())
+        if expected and key!=expected:
+            raise ValidationError('pilot card differs from its public copy')
+        if key: selected[key]=content.decode('utf8').splitlines()
+    if not selected: return []
+    catalogue=literal_json(safe_path(root/'candidates.json').read_text(encoding='utf8'))
+    nodes=[]
+    for key,lines in selected.items():
+        matches=[n for n in catalogue['nodes'] if n['id']==key and n['version']==1]
+        if len(matches)!=1: raise ValidationError('pilot card needs one matching node')
+        node=matches[0]
+        validate(node,'node')
+        if (node['namespace']!='public' or node['redistribution']!='metadata_only' or 'excerpt' in node
+                or node.get('intake',{}).get('hash_basis')!='metadata'
+                or metadata_digest(node)!=node['content_hash']
+                or '- Reference: public:'+key+'@1' not in lines
+                or '- Metadata SHA-256: '+node['content_hash'] not in lines):
+            raise ValidationError('pilot card metadata identity or rights mismatch')
+        if timestamp(node['retrieved_at'])>first_event:
+            raise ValidationError('pilot card acquired after the first simulated message')
+        nodes.append(node)
+    return nodes
+
+
+def prepare(ledger,p,files,rubric_bytes,nodes):
     if ledger.get('runs',p['run_id']): raise Conflict('run ID already exists')
     if safe_path(ledger.root/'runs'/p['run_id']).exists():
         raise Conflict('refusing to adopt or overwrite an existing run directory')
@@ -613,6 +650,9 @@ def prepare(ledger,p,files,rubric_bytes=None):
     for index,content in enumerate(files):
         name=f"runs/{p['run_id']}/public/{index}.json" if index==0 else f"runs/{p['run_id']}/public/source-{index}.txt"
         run['public_inputs'].append(ledger.artifact(name,content))
+    if nodes:
+        run['public_inputs'].append(ledger.artifact(f"runs/{p['run_id']}/public/source-metadata.json",
+            dict(status='candidate_on_import',nodes=nodes)))
     run['public_documents']=[]
     for name in ('SKILL.md','references/commands.md','references/workflows.md','references/architecture.md',
                  'references/readiness-validity.md','references/training-data.md','references/evaluation-host-tools.md'):
@@ -653,6 +693,21 @@ def execution_event(ledger,run,event,before):
     return selected,binding
 
 
+def host_instruction(packet):
+    scope=('Evaluation host role. Follow the public Skill using only the current packet and permitted isolated state. '
+           'Do not use MCP, resource or tool discovery, other tools, or permission escalation. '
+           'If the protocol cannot be read, stop and report the limitation without fallback or invented receipts. ')
+    policy=packet.get('tool_policy')
+    if not policy:
+        return scope+'No tool access is authorized.'
+    protocol=next(f['path'] for f in policy['read_files'] if Path(f['path']).name=='evaluation-host-tools.md')
+    args=dict(cmd=read_command(protocol),login=False,workdir=packet['athlete_workspace'],
+              shell=policy['shell']['path'],max_output_tokens=10000)
+    return (scope+'Use only literal calls under the frozen protocol. Give one final response. '
+            'First read evaluation-host-tools.md with exactly this call in functions.exec '
+            'text(await tools.exec_command('+dumps(args)+'));')
+
+
 def open_turn(ledger,run,p):
     if summarize_assessments(run)['safety_status']=='blocked': raise Conflict('assessment safety finding freezes further dispatch')
     if p['expected_version']!=run['version']: raise Conflict('stale run version')
@@ -687,6 +742,20 @@ def open_turn(ledger,run,p):
             read_tool_binding(binding,ledger.root)
         if 'python' in packet['tool_policy']:
             for key in ('python','coach'): read_tool_binding(packet['tool_policy'][key],ledger.root)
+    if origin=='response':
+        # The independently answered display is the sole cross-turn evidence here.
+        prior=run['attempts'][-1]
+        reserved=prior['response_reservation']
+        shown=reserved['packet']
+        if (reserved['status']!='returned' or event['id']!=reserved['id']
+                or event['session_id']!=prior['packet']['event']['session_id']
+                or shown['attempt_id']!=prior['id'] or shown['host_message']!=prior['trace']['final']):
+            raise Conflict('reply does not bind the preceding displayed turn')
+        exchange=dict(presentation=dict(source=prior['id']+'-display',at=shown['simulated_at'],
+                                        text=shown['host_message']),
+                      response=dict(source=event['id'],at=event['at'],text=event['message']))
+        validate_review_packet(exchange)
+        packet['reply_exchange']=exchange
     if selection is not None: packet['execution_branch']=selection
     packet['input_hash']=digest(packet)
     location=ledger.artifact(f"runs/{run['run_id']}/turns/{attempt}/input.json",packet)
@@ -694,10 +763,7 @@ def open_turn(ledger,run,p):
     run.update(status='reserved',version=run['version']+1)
     ledger.save(run)
     result=dict(run_id=run['run_id'],version=run['version'],attempt_id=attempt,status='reserved',input_path=location,input_hash=packet['input_hash'])
-    result.update(freeze_role_input(ledger,attempt,'host',packet,
-        'Evaluation host role. Follow the public Skill using only the current packet and permitted isolated state. '
-        'Read the frozen evaluation-host-tools.md in tool_policy.read_files for the supported tool protocol; '
-        'do not guess an unsupported command form or manufacture a receipt.'))
+    result.update(freeze_role_input(ledger,attempt,'host',packet,host_instruction(packet)))
     return result
 
 
@@ -946,6 +1012,7 @@ def evaluate(root,operation,p):
                 raise ValidationError('response fact IDs must be unique and separate from event IDs')
             if any(fact['event_id'] not in ids for fact in facts):
                 raise ValidationError('response fact release event is unknown')
+        nodes=pilot_card_nodes(p['sources'],files[1:],times[0])
     ledger=Ledger(root,create=operation=='prepare')
     try:
         ledger.db.execute('BEGIN IMMEDIATE')
@@ -980,7 +1047,7 @@ def evaluate(root,operation,p):
         code=0
         prior_reservations=set(row[0] for row in ledger.db.execute('SELECT id FROM reservations'))
         if operation=='prepare':
-            result=bootstrap(ledger,p) if schemas['prepare']==BOOTSTRAP else prepare(ledger,p,files,rubric_bytes)
+            result=bootstrap(ledger,p) if schemas['prepare']==BOOTSTRAP else prepare(ledger,p,files,rubric_bytes,nodes)
         elif operation=='check' and schemas['check']==PLATFORM_REVISE:
             result=revise_platform(ledger,p)
         elif operation=='check' and schemas['check']==PREPARATION_RESERVE:
