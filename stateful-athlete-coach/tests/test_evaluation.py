@@ -49,6 +49,42 @@ class EvaluationTests(unittest.TestCase):
         self.assertEqual(result.returncode,code,result.stderr.decode('utf-8',errors='replace'))
         return json.loads(result.stdout) if result.stdout else None
 
+    def card_request(self):
+        request=self.prepare()
+        for event in request['events']:
+            event['at']=event['at'].replace('2026-','2027-')
+        ids=('r6-lydiard-principles','r6-daniels-middle','r6-rubio-guide','r6-bakken-revisited')
+        request['sources']=[dict(self.file(ROOT/'knowledge/r6/source-cards'/(name+'.md')),
+            license='Third-party rights retained',reading_scope='Local summary only',public=True) for name in ids]
+        return request
+
+    def test_pilot_cards_have_exact_offline_import_nodes(self):
+        request=self.card_request()
+        self.cli('prepare',request)
+        opened=self.cli('open-turn',dict(version=1,request_id='cards',run_id='run-one',expected_version=1))
+        packet=json.loads(Path(opened['input_path']).read_text(encoding='utf8'))
+        inputs=[Path(name) for name in packet['public_inputs']]
+        self.assertEqual(len(inputs),6)
+        nodes=json.loads(inputs[-1].read_text(encoding='utf8'))['nodes']
+        catalogue=json.loads((ROOT/'knowledge/r6/candidates.json').read_text(encoding='utf8'))
+        expected={(item['id'],item['version']):item for item in catalogue['nodes']}
+        self.assertEqual(nodes,[expected[Path(src['path']).stem,1] for src in request['sources']])
+        for card,node in zip(inputs[1:5],nodes):
+            self.assertIn(node['content_hash'],card.read_text(encoding='utf8'))
+            self.assertEqual(node['redistribution'],'metadata_only')
+            self.assertNotIn('excerpt',node)
+
+    def test_source_cards_cannot_be_used_before_acquisition_or_substituted(self):
+        request=self.card_request()
+        request['events'][0]['at']='2026-11-21T16:43:19+08:00'
+        self.cli('prepare',request,2)
+        request=self.card_request()
+        fake=self.root/Path(request['sources'][0]['path']).name
+        fake.write_text('Unverified replacement',encoding='utf8')
+        request['sources'][0].update(self.file(fake))
+        self.cli('prepare',request,2)
+        self.assertFalse(self.experiment.exists())
+
     def test_prepare_releases_only_current_event_and_replay_does_not_spend_twice(self):
         prepared=self.cli('prepare',self.prepare())
         self.assertEqual(prepared['status'],'ready')
@@ -404,6 +440,8 @@ class EvaluationTests(unittest.TestCase):
         next_turn=self.cli('open-turn',dict(version=1,request_id='scheduled-next',run_id='run-one',expected_version=allowed['version']))
         next_packet=json.loads(Path(next_turn['input_path']).read_text(encoding='utf-8'))
         self.assertEqual(next_packet['event']['id'],'day-two')
+        self.assertNotIn('reply_exchange',next_packet)
+        self.assertEqual(reply_packet['reply_exchange']['presentation']['text'],packet['host_message'])
 
     def test_response_dispatch_rechecks_state_before_spending_budget(self):
         self.cli('prepare',self.prepare())
@@ -564,6 +602,7 @@ class EvaluationTests(unittest.TestCase):
         packet=json.loads(prompt.split('\n',1)[1])
         self.assertEqual(packet['event']['message'],'Current fact')
         self.assertEqual(packet['attempt_id'],opened['attempt_id'])
+        self.assertNotIn('tools.exec_command(',prompt)
         self.assertNotIn('SECRET FUTURE FACT',prompt)
         self.assertEqual(opened,self.cli('open-turn',request))
         self.assertEqual(self.cli('check',dict(version=1,run_id='run-one'),code=1)['usage']['host'],1)
@@ -685,6 +724,16 @@ class EvaluationTests(unittest.TestCase):
         packet=json.loads(Path(opened['input_path']).read_text(encoding='utf-8'))
         self.assertEqual(packet['event_origin'],'response')
         self.assertEqual(packet['event']['message'],receipt['response']['message'])
+        exchange=packet['reply_exchange']
+        self.assertEqual(exchange['presentation'],dict(source=self.host_opened['attempt_id']+'-display',
+            at='2026-10-01T10:00:00+08:00',text='PREPARED'))
+        self.assertEqual(exchange['response'],dict(source=receipt['response']['reservation_id'],
+            at=receipt['response']['at'],text=receipt['response']['message']))
+        prompt=Path(opened['prompt_path']).read_text(encoding='utf8')
+        self.assertEqual(json.loads(prompt.split('\n',1)[1])['reply_exchange'],exchange)
+        self.assertNotIn('SECRET FUTURE FACT',prompt)
+        self.assertNotIn('fact_ids',exchange['response'])
+        self.assertNotIn('reply_exchange',json.loads(Path(self.host_opened['input_path']).read_text(encoding='utf8')))
 
     def test_provider_response_cannot_replace_reply_with_fabricated_confirmation(self):
         receipt=self.provider_response_fixture()
@@ -700,16 +749,29 @@ class EvaluationTests(unittest.TestCase):
         receipt['response']['context']['id']='22222222-2222-2222-2222-222222222222'
         self.cli('check',receipt,code=2)
 
-    def public_read_capture_fixture(self):
+    def public_read_capture_fixture(self,first_call=False):
         request,log,rows=self.provider_capture_fixture(host=True,read_tools=True)
         opened=self.host_opened
         packet=json.loads(Path(opened['input_path']).read_text(encoding='utf-8'))
-        path=packet['public_inputs'][1]
+        if first_call:
+            path=str(self.experiment/'runs'/'run-one'/'public'/'docs'/'references'/'evaluation-host-tools.md')
+        else:
+            path=packet['public_inputs'][1]
         command="Get-Content -Raw -Encoding UTF8 -LiteralPath '"+path.replace("'","''")+"'"
         args=dict(cmd=command,login=False,workdir=opened['workspace'],
                   shell=packet['tool_policy']['shell']['path'],max_output_tokens=10000)
-        call=dict(type='custom_tool_call',call_id='public-read',name='exec',
-                  input='text(await tools.exec_command('+json.dumps(args)+'));')
+        wrapper='text(await tools.exec_command('+json.dumps(args)+'));'
+        if first_call:
+            prompt=Path(opened['prompt_path']).read_text(encoding='utf-8')
+            instruction,body=prompt.split('\n',1)
+            self.assertEqual(json.loads(body)['input_hash'],opened['input_hash'])
+            self.assertNotIn('SECRET FUTURE FACT',prompt)
+            prefix='text(await tools.exec_command('
+            self.assertIn(prefix,instruction)
+            wrapper=instruction[instruction.index(prefix):]
+            self.assertTrue(wrapper.endswith('));'))
+            self.assertEqual(json.loads(wrapper[len(prefix):-3]),args)
+        call=dict(type='custom_tool_call',call_id='public-read',name='exec',input=wrapper)
         returned=Path(path).read_text(encoding='utf-8')+'\n'
         inner=dict(exit_code=0,output=returned,wall_time_seconds=0.01)
         result=dict(type='custom_tool_call_output',call_id='public-read',output=[
@@ -724,6 +786,32 @@ class EvaluationTests(unittest.TestCase):
         stdout.write_text(''.join(json.dumps(event)+'\n' for event in events),encoding='utf-8')
         request['capture_context'].update(provider_log=self.file(log),stdout=self.file(stdout))
         return request,log,rows,path
+
+    def test_host_can_use_frozen_first_call_to_read_only_the_public_protocol(self):
+        self.experiment=self.root/"athlete's trial"
+        request,_,_,path=self.public_read_capture_fixture(first_call=True)
+        verified=self.cli('check',request)
+        self.assertEqual(verified['status'],'verified')
+        self.assertEqual(verified['reads'],[path])
+        self.assertEqual(verified['operations'],[])
+        self.assertEqual(self.close_captured_host(verified['context_id'],reads=[path])['status'],'pending-gate')
+
+    def test_first_protocol_read_does_not_authorize_mcp_discovery(self):
+        request,log,rows,_=self.public_read_capture_fixture(first_call=True)
+        rows.insert(-1,dict(type='event_msg',payload=dict(type='item_completed',
+            item=dict(type='McpToolCall',server='codex',tool='list_mcp_resources'))))
+        self.assertEqual(self.capture_rewritten_rows(request,log,rows)['status'],'hold')
+
+    def test_first_protocol_read_cannot_absorb_an_extra_command_start(self):
+        request,_,_,_=self.public_read_capture_fixture(first_call=True)
+        stdout=Path(request['capture_context']['stdout']['path'])
+        events=[json.loads(line) for line in stdout.read_text(encoding='utf-8').splitlines()]
+        events.insert(2,dict(type='item.started',item=dict(type='command_execution',id='other-command')))
+        stdout.write_text(''.join(json.dumps(event)+'\n' for event in events),encoding='utf-8')
+        request['capture_context']['stdout']=self.file(stdout)
+        result=self.cli('check',request,code=1)
+        self.assertEqual(result['status'],'hold')
+        self.assertTrue(any('unaccounted launcher event' in reason for reason in result['findings']))
 
     def test_frozen_public_read_is_verified_with_complete_matching_tool_results(self):
         request,_,_,path=self.public_read_capture_fixture()
