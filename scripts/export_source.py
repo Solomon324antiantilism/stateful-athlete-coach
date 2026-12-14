@@ -19,8 +19,8 @@ def export(output):
     content['.gitattributes'] = b'* -text\n'
     receipt = {
         'format': 'public-source-v1',
-        'candidate': '1.0.0-experimental.1',
-        'runtime_baseline': '3cd62ee2064cd2740cc401094f3298b67dc2069f',
+        'candidate': '1.0.0',
+        'runtime_baseline': '78317ee777407d198ab0ede2583fc169a5afee27',
         'p6_status': 'hold',
         'real_pilot_runs': '0/6',
         'sha256': {name: hashlib.sha256(data).hexdigest() for name, data in content.items()},
