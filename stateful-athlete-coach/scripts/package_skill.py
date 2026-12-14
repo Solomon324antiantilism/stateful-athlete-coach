@@ -12,12 +12,19 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def reject_link(path):
+    info = path.lstat()
+    if (stat.S_ISLNK(info.st_mode)
+            or getattr(info, 'st_file_attributes', 0) & stat.FILE_ATTRIBUTE_REPARSE_POINT
+            or (stat.S_ISREG(info.st_mode) and info.st_nlink != 1)):
+        raise ValueError('linked public input')
+
+
 def public_content(root):
     """Read only canonical manifest entries; links are not release inputs."""
     root = Path(root).resolve()
     manifest = root / 'PUBLIC_FILES.json'
-    if manifest.is_symlink() or getattr(manifest.lstat(), 'st_file_attributes', 0) & stat.FILE_ATTRIBUTE_REPARSE_POINT:
-        raise ValueError('linked public manifest')
+    reject_link(manifest)
     specification = json.loads(manifest.read_text(encoding='utf-8'))
     if set(specification) != {'schema_version', 'files'} or specification['schema_version'] != 1:
         raise ValueError('unsupported public manifest')
@@ -36,9 +43,7 @@ def public_content(root):
         path = root
         for part in name.split('/'):
             path = path / part
-            attributes = path.lstat()
-            if path.is_symlink() or getattr(attributes, 'st_file_attributes', 0) & stat.FILE_ATTRIBUTE_REPARSE_POINT:
-                raise ValueError('linked public artifact')
+            reject_link(path)
         if not path.resolve().is_relative_to(root) or not path.is_file():
             raise ValueError('public artifact must be a regular file within root')
         content[name] = path.read_bytes()
