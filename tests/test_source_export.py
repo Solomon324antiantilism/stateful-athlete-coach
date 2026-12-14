@@ -28,6 +28,16 @@ class SourceExportTests(unittest.TestCase):
                 self.assertIn('stateful-athlete-coach/knowledge/r6/systems/nodes.json', names)
                 self.assertIn('stateful-athlete-coach/knowledge/r7/daniels-population.json', names)
                 receipt = json.loads(archive.read('RELEASE_MANIFEST.json'))
+                self.assertEqual(receipt['candidate'], '1.0.0')
+                self.assertEqual(receipt['runtime_baseline'], '78317ee777407d198ab0ede2583fc169a5afee27')
+                self.assertEqual((receipt['p6_status'], receipt['real_pilot_runs']), ('hold', '0/6'))
+                for path in ('README.md', 'RELEASE_NOTES.md', 'stateful-athlete-coach/SKILL.md',
+                             'stateful-athlete-coach/RELEASE_STATUS.md'):
+                    self.assertNotIn(b'1.0.0-experimental.1', archive.read(path), path)
+                self.assertIn(b'0/6', archive.read('VALIDATION.md'))
+                self.assertIn(b'0/6', archive.read('stateful-athlete-coach/RELEASE_STATUS.md'))
+                self.assertIn('stateful-athlete-coach/THIRD_PARTY_NOTICES.md', names)
+                self.assertIn('stateful-athlete-coach/THIRD_PARTY_INVENTORY.json', names)
                 self.assertEqual(set(receipt['sha256']), set(expected) | {'.gitattributes'})
                 for name, digest in receipt['sha256'].items():
                     self.assertEqual(hashlib.sha256(archive.read(name)).hexdigest(), digest, name)
