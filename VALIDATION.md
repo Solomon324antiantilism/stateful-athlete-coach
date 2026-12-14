@@ -1,52 +1,37 @@
-# Validation scope
+# Stateful Athlete Coach 1.0.0 验证范围
 
-## Baseline evidence
+## 软件功能
 
-Sanitized local evidence for `3cd62ee` records 197 matching files and 391 unique passing test IDs for both source and clean package, assembled from an interrupted discovery run and same-byte resumed runs; final recovery exit 0. Baseline archive SHA-256: `be9010c7c8bc08c70e0a6b2ee908a470a4b61221a9e5fc7f18ef5dc63f662772`.
+本次检查使用 Windows、Python 3.12.14 和 SQLite 3.53.1，启用了 FTS5。示例数据与示例决定均为虚构。检查范围包括以下内容。
 
-The full suite was not rerun for this preparation, and internal evidence is not published. Baseline independent review covered its Windows projection fixes, not this new patch.
+| 项目 | 核对内容 |
+| --- | --- |
+| 安装包 | 202 个文件，根目录为 `stateful-athlete-coach/`。从解压后的文件运行示例、日常状态查询和历史核验。 |
+| 源码包 | 215 个清单文件和两个自动生成文件。核对路径和摘要，使用解压后的源码重建两个 ZIP 并逐字节比对。 |
+| 资料库 | 核对 114 个知识文件与随附清单的摘要。保留 R6/R7 的来源、阅读范围和第三方权利声明。 |
 
-## Behavior gate
+`RELEASE_MANIFEST.json` 的 `runtime_baseline` 指向前一版公开源码提交。当前包中各文件的摘要以 `sha256` 字段为准。两个发行附件的整体摘要见 `SHA256SUMS-V1.0.0.txt`。
 
-As of 2026-12-12, P6 capture and content preflights are hold. Real pilot runs 0/6; host/gate/response/scoring execution counts are zero for that batch. A process exit 0 did not establish verified capture or acceptable content. No model evaluation or training-effectiveness claim is added.
+## 教练行为
 
-## Preparation checks
+AI 教练的长期行为评估尚未通过。三组场景各计划进行两次六周试跑，目前完成 **0/6**。没有可用于评分的完整记录。软件检查不能证明训练建议的有效性、连续性或安全性。
 
-```sh
-python -B -X utf8 -m unittest discover -s stateful-athlete-coach/tests -p test_public_package.py -v
-python -B -X utf8 -m unittest discover -s tests -v
-python -B -X utf8 stateful-athlete-coach/scripts/package_skill.py dist/skill.zip
-python -B -X utf8 scripts/export_source.py dist/source.zip
-```
+Python 3.10 是声明的最低版本。本次未覆盖该最低版本、其他操作系统、不同宿主的自动发现或所有时区。检查只覆盖本页列出的软件路径，未对本版重新运行全部回归测试。
 
-Completed 2026-12-12 on the environment below:
+## 本机复核
 
-| Check | Actual result |
-|---|---|
-| New Skill packaging tests | 3 passed, exit 0; 4.740 seconds |
-| Source-export test | 1 passed, exit 0; 3.327 seconds; checks exact names/hashes and byte-preserving Git attributes, rebuilds Skill, reproduces source ZIP byte-for-byte, runs extracted synthetic demo |
-| Existing affected integrity packaging test | 1 passed, exit 0; 1.238 seconds |
-| Existing affected Reference package installation test | 1 passed, exit 0; 9.787 seconds |
-| Public file syntax, links and rights inventory | 215 selected files; Python/JSON parsed; no unshipped Markdown links; all 114 knowledge-file hashes matched |
-| Limited content pattern scan | No user-home paths, private-key headers or common GitHub/OpenAI token patterns found; not a complete privacy proof |
-
-The two affected existing checks were run as:
+在源码根目录运行以下命令。源码导出测试会在临时目录中解包、重建并运行示例。
 
 ```sh
-# From stateful-athlete-coach/tests:
-python -B -X utf8 -m unittest test_integrity.IntegrityTests.test_package_contains_only_public_artifacts_and_executes -v
-# From repository root:
-python -B -X utf8 -m unittest discover -s stateful-athlete-coach/tests -p test_reference_package.py -v
+python -B -X utf8 tests/test_source_export.py -v
+python -B -X utf8 stateful-athlete-coach/scripts/package_skill.py dist/Stateful-Athlete-Coach-V1.0.0.zip
+python -B -X utf8 scripts/export_source.py dist/Stateful-Athlete-Coach-Source-V1.0.0.zip
 ```
 
-Red/green evidence: an unlisted synthetic private note entered the old archive and is now excluded; a missing approved input previously replaced an existing archive with partial bytes and now preserves it; noncanonical/duplicate paths previously succeeded and are now rejected. The source-export test first failed because no exporter existed, then passed through extraction and rebuilding. A later assertion exposed missing Git byte-preservation rules; the exporter now generates `.gitattributes` and includes it in the hash receipt.
+在 `stateful-athlete-coach/tests` 目录中可复核安装和资料库路径。
 
-One initial integrity-test attempt failed before execution because the sandbox could not create its synthetic temporary directory. Repeating that affected test with the needed filesystem permission passed. An intermediate test invocation had a child-process output-decoding warning; child commands now explicitly use UTF-8, and the final run above had no warning.
+```sh
+python -B -X utf8 -m unittest -v test_integrity.IntegrityTests.test_package_contains_only_public_artifacts_and_executes test_reference_package.ReferencePackageTests.test_clean_package_routes_to_reference_and_archives_without_an_athlete
+```
 
-These checks use disposable synthetic workspaces, never personal records or original platform logs. No full runtime regression was rerun.
-
-## Limits
-
-Checked environment: Windows, Python 3.12.14, SQLite 3.53.1, FTS5. Python 3.10 is the declared minimum, not separately tested here. Linux/macOS, extra timezone data, host discovery, live behavior and GitHub CI are not verified. No independent type checker is configured.
-
-Independent Standards/Spec review of this patch was not performed. Self-review and automated checks do not substitute for it.
+更多说明见[安装指南](INSTALL.md)、[隐私说明](PRIVACY.md)和[第三方权利声明](stateful-athlete-coach/THIRD_PARTY_NOTICES.md)。

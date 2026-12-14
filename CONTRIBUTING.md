@@ -1,10 +1,10 @@
 # Contributing
 
-This project is experimental. Keep changes narrow; explain observable behavior, validation and limitations. A feature proposal is not implementation or coaching-effectiveness evidence.
+Keep changes narrow. Explain observable behavior, validation and limitations. A feature proposal is not implementation or coaching-effectiveness evidence.
 
 Use synthetic data. Preserve SQLite authority, immutable history and the distinctions among planned work, execution, device estimates, historical reports and unknowns.
 
-For a defect, reproduce it through an existing public interface before the minimal fix. Run relevant tests from README and report wider baseline evidence separately from live model evaluation. Claim independent review only when it actually occurred.
+For a defect, reproduce it through an existing public interface before the minimal fix. Run the relevant checks in [VALIDATION.md](VALIDATION.md) and report wider baseline evidence separately from live model evaluation. Claim independent review only when it actually occurred.
 
 New public files require an explicit PUBLIC_FILES.json change. Rebuild and inspect both archives. File selection does not prove arbitrary changed content is safe.
 
